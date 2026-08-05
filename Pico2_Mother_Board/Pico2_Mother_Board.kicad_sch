@@ -4851,38 +4851,6 @@
 	(rule_area
 		(polyline
 			(pts
-				(xy 146.05 12.7) (xy 146.05 59.69) (xy 80.01 59.69) (xy 80.01 12.7)
-			)
-			(stroke
-				(width 0.5)
-				(type dash)
-				(color 142 0 0 1)
-			)
-			(fill
-				(type none)
-			)
-			(uuid 231681f4-0e3c-4c4d-8bb2-9ea129946a16)
-		)
-	)
-	(rule_area
-		(polyline
-			(pts
-				(xy 12.7 59.69) (xy 284.48 59.69) (xy 284.48 12.7) (xy 12.7 12.7)
-			)
-			(stroke
-				(width 0.5)
-				(type dash)
-				(color 149 18 20 1)
-			)
-			(fill
-				(type none)
-			)
-			(uuid 264ae8bb-3218-4059-9918-04381ffc53fa)
-		)
-	)
-	(rule_area
-		(polyline
-			(pts
 				(xy 205.74 114.3) (xy 284.48 114.3) (xy 284.48 165.1) (xy 205.74 165.1)
 			)
 			(stroke
@@ -4893,7 +4861,7 @@
 			(fill
 				(type none)
 			)
-			(uuid 633f005c-f1b9-43b6-8508-882f7116b373)
+			(uuid 38daaa34-7aa2-46c2-bac5-5170a9f49f36)
 		)
 	)
 	(rule_area
@@ -4909,7 +4877,39 @@
 			(fill
 				(type none)
 			)
-			(uuid b5a14477-73a9-4d56-84ad-f600710a1edf)
+			(uuid 60a56344-d00f-4d68-b1e3-ced466226351)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 12.7 59.69) (xy 284.48 59.69) (xy 284.48 12.7) (xy 12.7 12.7)
+			)
+			(stroke
+				(width 0.5)
+				(type dash)
+				(color 149 18 20 1)
+			)
+			(fill
+				(type none)
+			)
+			(uuid 912bb78d-0d18-476f-a59f-f8e8b79a5877)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 146.05 12.7) (xy 146.05 59.69) (xy 80.01 59.69) (xy 80.01 12.7)
+			)
+			(stroke
+				(width 0.5)
+				(type dash)
+				(color 142 0 0 1)
+			)
+			(fill
+				(type none)
+			)
+			(uuid d3dec54b-32e4-456f-87a9-36c629288778)
 		)
 	)
 	(symbol
@@ -5397,7 +5397,7 @@
 				)
 			)
 		)
-		(property "Value" "FerriteBead"
+		(property "Value" "600R/500mA"
 			(at 245.0592 31.75 90)
 			(effects
 				(font
@@ -5405,7 +5405,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
 			(at 245.11 38.608 90)
 			(effects
 				(font
@@ -6640,7 +6640,7 @@
 				)
 			)
 		)
-		(property "Value" "Crystal_GND24"
+		(property "Value" "25MHz"
 			(at 33.02 30.4098 90)
 			(effects
 				(font
@@ -6648,7 +6648,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm"
 			(at 45.72 34.29 0)
 			(effects
 				(font
