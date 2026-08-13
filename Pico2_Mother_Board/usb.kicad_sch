@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "d6f298c5-0a1d-4ff4-a9c4-da2e2aae1834")
+	(uuid "83caf121-0f33-4988-a7f3-679f8c9b146d")
 	(paper "A4")
 	(lib_symbols
 		(symbol "Connector:Conn_01x04_Pin"
@@ -1816,181 +1816,180 @@
 		)
 	)
 	(no_connect
-		(at 83.82 109.22)
-		(uuid "5a866e24-cd8a-402b-ae9a-92b855929f94")
+		(at 99.06 114.3)
+		(uuid "308b6eb7-8dd0-483c-8836-158e807734c5")
 	)
 	(no_connect
-		(at 60.96 119.38)
-		(uuid "af13abbb-937c-46fd-90b2-0794295ad198")
+		(at 121.92 106.68)
+		(uuid "8b8a886c-64a3-4311-ba0c-a5736b5fc421")
 	)
 	(no_connect
-		(at 83.82 111.76)
-		(uuid "df55279b-9d92-48c2-8a49-4b022894f6ed")
-	)
-	(label "USB_DM"
-		(at 127 96.52 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "07080aa9-1b03-4baf-a79a-eb35144f1ef5")
-	)
-	(label "USB_DM"
-		(at 110.49 96.52 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "155759e5-0bfe-4a39-930e-2060b8e32289")
-	)
-	(label "USB_DP"
-		(at 83.82 101.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "261cda66-a82e-4b9d-b0ae-29693eceec18")
+		(at 121.92 104.14)
+		(uuid "96061870-bcff-49b1-816a-35feff50b1b7")
 	)
 	(label "VBUS"
-		(at 105.41 88.9 90)
+		(at 121.92 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "27ffb86b-2702-467e-a753-7ca48faf6411")
-	)
-	(label "GND"
-		(at 105.41 101.6 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "4e46ea6f-5654-485b-bc24-967e9eff324c")
+		(uuid "0b071795-8ba1-4635-ae88-f849094116fe")
 	)
 	(label "USB_DP"
-		(at 110.49 93.98 0)
+		(at 148.59 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "56f235cd-862c-429f-8e80-b33aad75b91b")
+		(uuid "3466d5a0-875e-4d6e-aa6b-ebf573006fa0")
 	)
 	(label "USB_DM"
-		(at 83.82 96.52 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "67cc878e-aaee-46d6-913f-d7e81a434213")
-	)
-	(label "USB_DM"
-		(at 100.33 96.52 180)
+		(at 138.43 91.44 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "7cfff24f-983a-4fb7-a047-593bcbe5da46")
-	)
-	(label "USB_DP"
-		(at 83.82 99.06 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "916d4ce5-f626-4bf1-87b2-994dff2ee451")
+		(uuid "37a7e7ff-212b-4417-a5be-ab4044dd3c9e")
 	)
 	(label "GND"
-		(at 68.58 119.38 270)
+		(at 165.1 93.98 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "a6606440-904e-4e5d-8a2a-dc49a4faf671")
+		(uuid "453fc91d-7c61-4506-8190-4947bbdb4109")
+	)
+	(label "GND"
+		(at 106.68 114.3 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "462ef484-c314-46d3-b38e-104f9d1b753f")
+	)
+	(label "GND"
+		(at 143.51 96.52 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4e6301b5-f08e-4a17-ab3b-b8740fef8b0e")
+	)
+	(label "USB_DP"
+		(at 121.92 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "55800ccb-86af-48ec-a07b-74ff0eab45ee")
 	)
 	(label "VBUS"
-		(at 83.82 81.28 0)
+		(at 143.51 83.82 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "b65a12f4-8503-46e2-a318-f1624ea9b8ec")
-	)
-	(label "GND"
-		(at 127 99.06 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d5cfdadb-a893-444d-8c95-0cc9aed6d839")
-	)
-	(label "USB_DP"
-		(at 100.33 93.98 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e0a1347c-7890-43ed-a0f8-6e191ab844fd")
-	)
-	(label "USB_DP"
-		(at 127 93.98 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e12511f6-c1ac-406e-bc9c-7f288f0c1287")
-	)
-	(label "VBUS"
-		(at 127 91.44 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ede9cbc0-e4f7-4df6-9fe2-657e93429a76")
+		(uuid "80c2ef73-7bbb-4a58-aa76-25d46e091424")
 	)
 	(label "USB_DM"
-		(at 83.82 93.98 0)
+		(at 165.1 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "855008bd-c485-4818-9abc-77375d465673")
+	)
+	(label "VBUS"
+		(at 165.1 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a7eb1f17-1616-4efa-8221-5b1e88bbfc95")
+	)
+	(label "USB_DP"
+		(at 138.43 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c0f9bd4d-1e58-459a-9baa-dab1b701aec1")
+	)
+	(label "USB_DM"
+		(at 121.92 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "ef675921-b9f1-4a5f-82f1-69b855724a9e")
+		(uuid "cf6d44df-2daa-4d92-afb3-8ad0687665d2")
+	)
+	(label "USB_DP"
+		(at 121.92 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d7cc856e-831f-4da1-9fa8-46df65061b8b")
+	)
+	(label "USB_DM"
+		(at 148.59 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e2e0b301-0f11-4c81-8bd5-815776f9d7ad")
+	)
+	(label "USB_DM"
+		(at 121.92 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e77fc8f7-6077-4726-a30d-2c276f4245b0")
+	)
+	(label "USB_DP"
+		(at 165.1 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e9895f5b-aa15-4b55-b1d3-199dff51d717")
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x04_Pin")
-		(at 132.08 93.98 0)
-		(mirror y)
+		(lib_id "power:PWR_FLAG")
+		(at 143.51 96.52 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1998,9 +1997,11 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "033988b5-2d59-47d3-8e8d-2046bb3f33e1")
-		(property "Reference" "PICO2-USB1"
-			(at 133.35 86.36 0)
+		(fields_autoplaced yes)
+		(uuid "0f7f20b1-6a2d-4e5c-8bc8-7d2a230792ca")
+		(property "Reference" "#FLG05"
+			(at 145.415 96.52 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2009,18 +2010,19 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x04_Pin"
-			(at 136.144 88.392 0)
+		(property "Value" "PWR_FLAG"
+			(at 147.32 96.5199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 132.08 93.98 0)
+			(at 143.51 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2031,7 +2033,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 93.98 0)
+			(at 143.51 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2041,8 +2043,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 132.08 93.98 0)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 143.51 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2051,23 +2053,20 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "2"
-			(uuid "8e08c246-0aec-40f4-b7c2-d4b4e35b16df")
-		)
-		(pin "3"
-			(uuid "ca6f8754-c3d4-4751-b265-d0efa707e435")
-		)
-		(pin "4"
-			(uuid "f4dc9cf2-13a0-4b4d-8e5b-690ce9df1974")
 		)
 		(pin "1"
-			(uuid "b9f321af-6aae-49fb-bb68-352487d76f56")
+			(uuid "aaabdd55-1727-4ab1-b957-436233802bb6")
 		)
 		(instances
-			(project "USB"
-				(path "/d6f298c5-0a1d-4ff4-a9c4-da2e2aae1834"
-					(reference "PICO2-USB1")
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/c0572467-d5eb-4154-9564-4f345b769a8e"
+					(reference "#FLG05")
+					(unit 1)
+				)
+			)
+			(project "untitled"
+				(path "/83caf121-0f33-4988-a7f3-679f8c9b146d"
+					(reference "#FLG05")
 					(unit 1)
 				)
 			)
@@ -2075,7 +2074,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 87.63 88.9 90)
+		(at 125.73 81.28 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2083,9 +2082,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "0d618284-dcbe-442b-aa0f-0c64780c4e80")
-		(property "Reference" "R2"
-			(at 89.662 91.186 90)
+		(uuid "15aeb61d-7c81-440c-a616-773e2f05d40f")
+		(property "Reference" "R3"
+			(at 127.762 78.994 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2095,7 +2094,7 @@
 			)
 		)
 		(property "Value" "5.1k"
-			(at 86.36 91.186 90)
+			(at 124.46 78.994 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2105,7 +2104,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 87.63 90.678 90)
+			(at 125.73 79.502 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2116,7 +2115,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 87.63 88.9 0)
+			(at 125.73 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2127,7 +2126,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 87.63 88.9 0)
+			(at 125.73 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2138,23 +2137,29 @@
 			)
 		)
 		(pin "2"
-			(uuid "12ff0f5c-0dd7-4014-bcf4-42d768881d9c")
+			(uuid "597760c0-fae9-4bdd-8103-1026f4ad3497")
 		)
 		(pin "1"
-			(uuid "40d94a3e-dcf0-41e4-bc1f-385c147d3f7f")
+			(uuid "1d2126bd-ebde-427f-aae8-ebf5311b8d3d")
 		)
 		(instances
-			(project "USB"
-				(path "/d6f298c5-0a1d-4ff4-a9c4-da2e2aae1834"
-					(reference "R2")
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/c0572467-d5eb-4154-9564-4f345b769a8e"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+			(project "untitled"
+				(path "/83caf121-0f33-4988-a7f3-679f8c9b146d"
+					(reference "R4")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 91.44 86.36 90)
+		(lib_id "Device:R")
+		(at 125.73 83.82 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2162,11 +2167,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3d9c0020-63b0-47b0-9de8-965595dc7e92")
-		(property "Reference" "#PWR03"
-			(at 97.79 86.36 0)
-			(hide yes)
+		(uuid "33e196f2-45b9-4daa-a476-50a1de9771f0")
+		(property "Reference" "R4"
+			(at 127.762 86.106 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2175,20 +2178,18 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 95.25 86.3599 90)
-			(hide yes)
+		(property "Value" "5.1k"
+			(at 124.46 86.106 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 91.44 86.36 0)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+			(at 125.73 85.598 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2199,7 +2200,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 86.36 0)
+			(at 125.73 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2209,8 +2210,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 91.44 86.36 0)
+		(property "Description" "Resistor"
+			(at 125.73 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2219,14 +2220,23 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(pin "2"
+			(uuid "59453e5c-85f7-4b7b-aa7a-8e727ce49831")
 		)
 		(pin "1"
-			(uuid "b6fe7fde-69fe-4803-bcef-144b0dfddf69")
+			(uuid "927bde81-cc85-435e-9102-68daf67d4316")
 		)
 		(instances
-			(project "USB"
-				(path "/d6f298c5-0a1d-4ff4-a9c4-da2e2aae1834"
-					(reference "#PWR03")
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/c0572467-d5eb-4154-9564-4f345b769a8e"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+			(project "untitled"
+				(path "/83caf121-0f33-4988-a7f3-679f8c9b146d"
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -2234,7 +2244,7 @@
 	)
 	(symbol
 		(lib_id "Connector:USB_C_Receptacle_USB2.0_16P")
-		(at 68.58 96.52 0)
+		(at 106.68 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2243,9 +2253,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "5f51390c-becc-4e2e-aa74-26b97b44540a")
+		(uuid "87e29507-3bd5-4bb8-8a0d-b250e7ca166e")
 		(property "Reference" "USBC-DEVICE1"
-			(at 68.58 73.66 0)
+			(at 106.68 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2255,7 +2265,7 @@
 			)
 		)
 		(property "Value" "USB_C_Receptacle_USB2.0_16P"
-			(at 68.58 76.2 0)
+			(at 106.68 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2265,7 +2275,7 @@
 			)
 		)
 		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
-			(at 72.39 96.52 0)
+			(at 110.49 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2276,7 +2286,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
-			(at 72.39 96.52 0)
+			(at 110.49 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2287,7 +2297,7 @@
 			)
 		)
 		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
-			(at 68.58 96.52 0)
+			(at 106.68 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2298,59 +2308,65 @@
 			)
 		)
 		(pin "A6"
-			(uuid "ced7efc1-cc0d-4a99-b25a-c402d21e831d")
+			(uuid "350ce62a-61b7-460e-9287-c191b19cd398")
 		)
 		(pin "A9"
-			(uuid "61b10214-f6c0-41ee-bca6-a3824b094d6c")
+			(uuid "9a3c6dcd-a025-4304-ba69-ccb19e504476")
 		)
 		(pin "A12"
-			(uuid "1ebdc797-3667-46f6-89ee-ec92d7032cca")
+			(uuid "87e0eff6-d8ec-42d8-a625-c22e056dd086")
 		)
 		(pin "B6"
-			(uuid "e414fe61-2ded-4d30-afe4-6ebb06ea14a8")
+			(uuid "6fca51e0-77e9-4f30-b465-7e45a8f983cf")
 		)
 		(pin "A4"
-			(uuid "814bffea-0db9-4099-a15b-f52931753c27")
+			(uuid "a437ed1c-0913-4874-98c8-fa53b92f5817")
 		)
 		(pin "A7"
-			(uuid "2e22d53a-bbb3-4dc4-b7ff-32e842b7bcd9")
+			(uuid "7f70887f-adb5-43f9-837d-8f44d22675c1")
 		)
 		(pin "B12"
-			(uuid "a57e0448-1b6e-40a2-8029-53467315e725")
+			(uuid "73c8d675-f8da-4baa-ae34-02e400f1c445")
 		)
 		(pin "SH"
-			(uuid "485176c2-da94-414c-86c9-be191e72c0e2")
+			(uuid "03cc164d-66bd-48ed-b1ff-3dd9f02d7984")
 		)
 		(pin "A5"
-			(uuid "b48c463d-0d41-4f8d-a344-8bd842edac89")
+			(uuid "ad9e5395-31f7-4cb7-9fd2-8a3ba156b8cb")
 		)
 		(pin "A1"
-			(uuid "a378956c-fc5d-42bb-b301-f3c3ee08d04d")
+			(uuid "d30df426-4ae5-4ff9-adf8-9ddb28617278")
 		)
 		(pin "A8"
-			(uuid "01a7a441-59a2-4ef3-9eab-b5e39d34f255")
+			(uuid "c4f0dc79-36c2-4ab7-9f2c-8a4bace1fcb0")
 		)
 		(pin "B1"
-			(uuid "cacc16b2-fbd4-4802-9e96-0a713a5eb081")
+			(uuid "d8cdd723-f465-4505-9a71-2266ce8eb3b2")
 		)
 		(pin "B4"
-			(uuid "d9a1582b-7a11-402a-815e-897cfcf31d2f")
+			(uuid "b066d0e4-e4d9-43b8-b328-31e1e3fd7604")
 		)
 		(pin "B5"
-			(uuid "fcfe956a-0c87-4d5c-9f66-075ae25c3f95")
+			(uuid "66455a73-8300-4cf1-abdb-e12152bee08e")
 		)
 		(pin "B7"
-			(uuid "35cd3e92-3a28-4ac4-8b9a-41e9e2151e96")
+			(uuid "be3afdbc-ae0d-43fd-9e32-839986e0a9bd")
 		)
 		(pin "B8"
-			(uuid "3fda1d77-26fc-4813-a936-c9499081417a")
+			(uuid "9f5a2dfb-7dbf-4edb-b68c-3809c9253ad8")
 		)
 		(pin "B9"
-			(uuid "2d990025-63b7-4dfa-a590-68a12de9f7e7")
+			(uuid "ad16c0f0-df25-41e1-bd65-c9afcd9c055d")
 		)
 		(instances
-			(project "USB"
-				(path "/d6f298c5-0a1d-4ff4-a9c4-da2e2aae1834"
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/c0572467-d5eb-4154-9564-4f345b769a8e"
+					(reference "USBC-DEVICE1")
+					(unit 1)
+				)
+			)
+			(project "untitled"
+				(path "/83caf121-0f33-4988-a7f3-679f8c9b146d"
 					(reference "USBC-DEVICE1")
 					(unit 1)
 				)
@@ -2358,8 +2374,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 91.44 88.9 90)
+		(lib_id "power:PWR_FLAG")
+		(at 121.92 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2368,9 +2384,93 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "7752b42f-bb0a-46c3-8907-f420c3e9b189")
+		(uuid "a167f163-b6b3-4b8f-ae4e-a337c553d8eb")
+		(property "Reference" "#FLG04"
+			(at 121.92 74.295 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 121.92 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 121.92 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d997d9fb-12dc-4c75-8536-a9b946d4e563")
+		)
+		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/c0572467-d5eb-4154-9564-4f345b769a8e"
+					(reference "#FLG04")
+					(unit 1)
+				)
+			)
+			(project "untitled"
+				(path "/83caf121-0f33-4988-a7f3-679f8c9b146d"
+					(reference "#FLG04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 129.54 83.82 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bd78aedb-185a-4d15-a7ef-7c71d288e0ba")
 		(property "Reference" "#PWR04"
-			(at 97.79 88.9 0)
+			(at 135.89 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2381,7 +2481,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 95.25 88.8999 90)
+			(at 133.35 83.8199 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2393,7 +2493,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 91.44 88.9 0)
+			(at 129.54 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2404,7 +2504,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 88.9 0)
+			(at 129.54 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2415,7 +2515,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 91.44 88.9 0)
+			(at 129.54 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2426,11 +2526,17 @@
 			)
 		)
 		(pin "1"
-			(uuid "12680970-c529-47b6-b136-77d3294c3262")
+			(uuid "39a6ed22-3e64-4c0d-a8af-2abfc7aa1367")
 		)
 		(instances
-			(project "USB"
-				(path "/d6f298c5-0a1d-4ff4-a9c4-da2e2aae1834"
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/c0572467-d5eb-4154-9564-4f345b769a8e"
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+			(project "untitled"
+				(path "/83caf121-0f33-4988-a7f3-679f8c9b146d"
 					(reference "#PWR04")
 					(unit 1)
 				)
@@ -2438,8 +2544,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 87.63 86.36 270)
+		(lib_id "power:GND")
+		(at 129.54 81.28 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2447,9 +2553,11 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "9933b884-c675-45f7-aace-5f95bba04753")
-		(property "Reference" "R1"
-			(at 89.662 84.074 90)
+		(fields_autoplaced yes)
+		(uuid "cd1477bc-01b6-45a3-9239-9e90fcac26e3")
+		(property "Reference" "#PWR03"
+			(at 135.89 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2458,18 +2566,20 @@
 				)
 			)
 		)
-		(property "Value" "5.1k"
-			(at 86.36 84.074 90)
+		(property "Value" "GND"
+			(at 133.35 81.2799 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 87.63 84.582 90)
+		(property "Footprint" ""
+			(at 129.54 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2480,7 +2590,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 87.63 86.36 0)
+			(at 129.54 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2490,8 +2600,91 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 87.63 86.36 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 129.54 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9bd4e461-e158-4441-9b39-1da47fc5c75f")
+		)
+		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/c0572467-d5eb-4154-9564-4f345b769a8e"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+			(project "untitled"
+				(path "/83caf121-0f33-4988-a7f3-679f8c9b146d"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x04_Pin")
+		(at 170.18 88.9 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e35de512-049b-4a12-bffe-37c207759b7e")
+		(property "Reference" "PICO2-USB1"
+			(at 171.45 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x04_Pin"
+			(at 174.244 83.312 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 170.18 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated"
+			(at 170.18 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2502,15 +2695,27 @@
 			)
 		)
 		(pin "2"
-			(uuid "eadfc6c2-4729-4b82-847d-9b71fe46e4ca")
+			(uuid "7c96a79f-da02-4496-959e-8621b412301d")
+		)
+		(pin "3"
+			(uuid "4d5c7b81-feb0-4da4-a58f-2182d50c610a")
+		)
+		(pin "4"
+			(uuid "ab0d97c3-46f4-4c18-841b-3272ce7f65dc")
 		)
 		(pin "1"
-			(uuid "01bb4c83-418e-4c2f-b52a-f612c650c5da")
+			(uuid "5cf51aba-6ec7-420e-ba38-d06e5ecda97c")
 		)
 		(instances
-			(project "USB"
-				(path "/d6f298c5-0a1d-4ff4-a9c4-da2e2aae1834"
-					(reference "R1")
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/c0572467-d5eb-4154-9564-4f345b769a8e"
+					(reference "PICO2-USB1")
+					(unit 1)
+				)
+			)
+			(project "untitled"
+				(path "/83caf121-0f33-4988-a7f3-679f8c9b146d"
+					(reference "PICO2-USB1")
 					(unit 1)
 				)
 			)
@@ -2518,7 +2723,7 @@
 	)
 	(symbol
 		(lib_id "Power_Protection:USBLC6-2SC6")
-		(at 105.41 93.98 0)
+		(at 143.51 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2526,9 +2731,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "c1b53f69-2dfe-4831-93fb-2d7fdd0a27b2")
+		(uuid "eae2b105-2b63-4f7e-8d9f-2abf0af4b98d")
 		(property "Reference" "USB-ESD1"
-			(at 106.68 86.868 0)
+			(at 144.78 81.788 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2539,7 +2744,7 @@
 			)
 		)
 		(property "Value" "USBLC6-2SC6"
-			(at 106.68 88.646 0)
+			(at 144.78 83.566 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2550,7 +2755,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-			(at 106.68 100.33 0)
+			(at 144.78 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2563,7 +2768,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
-			(at 106.68 102.235 0)
+			(at 144.78 97.155 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2575,7 +2780,7 @@
 			)
 		)
 		(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
-			(at 105.41 93.98 0)
+			(at 143.51 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2586,193 +2791,36 @@
 			)
 		)
 		(pin "3"
-			(uuid "4d804e3e-0855-46df-822d-0b2db28f1d0e")
+			(uuid "77022211-9541-4ab3-8cd6-6c91868c7bea")
 		)
 		(pin "6"
-			(uuid "d4e87f69-a241-4737-a672-04fe3ecb45da")
+			(uuid "a7e120a3-e103-4ed6-9112-4d0bed539e21")
 		)
 		(pin "5"
-			(uuid "12a53619-ff88-4c5f-bdb3-b90ecfbba627")
+			(uuid "fe21900d-582f-490c-8dd9-d463df05754b")
 		)
 		(pin "1"
-			(uuid "45c7f4c8-9218-4e1f-8185-9f33880c3e27")
+			(uuid "9a219979-d5eb-45a4-b44d-60a7a42f78b8")
 		)
 		(pin "4"
-			(uuid "600e1ae8-fc6f-4b53-a226-01eaf4c60fa8")
+			(uuid "fc2241b7-ddb0-4115-837f-18df820b385e")
 		)
 		(pin "2"
-			(uuid "200af994-4005-4bac-8a05-e983c3eee07d")
+			(uuid "7282a1c7-bc03-4a5c-bbd2-0fff1db8afe1")
 		)
 		(instances
-			(project "USB"
-				(path "/d6f298c5-0a1d-4ff4-a9c4-da2e2aae1834"
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/c0572467-d5eb-4154-9564-4f345b769a8e"
+					(reference "USB-ESD1")
+					(unit 1)
+				)
+			)
+			(project "untitled"
+				(path "/83caf121-0f33-4988-a7f3-679f8c9b146d"
 					(reference "USB-ESD1")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 105.41 101.6 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cd0301f5-1349-47ea-92fb-9634c43da1a5")
-		(property "Reference" "#FLG02"
-			(at 107.315 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 109.22 101.5999 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 105.41 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 105.41 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 105.41 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0b19ea84-2117-419c-9423-e75f8d46b0bc")
-		)
-		(instances
-			(project "USB"
-				(path "/d6f298c5-0a1d-4ff4-a9c4-da2e2aae1834"
-					(reference "#FLG02")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 83.82 81.28 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "fb1e68ab-f418-456a-b8b1-b7b1f733be46")
-		(property "Reference" "#FLG01"
-			(at 83.82 79.375 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 83.82 76.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 83.82 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 83.82 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 83.82 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1428fea6-a4d4-43f8-8088-f768b43f299f")
-		)
-		(instances
-			(project "USB"
-				(path "/d6f298c5-0a1d-4ff4-a9c4-da2e2aae1834"
-					(reference "#FLG01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(sheet_instances
-		(path "/"
-			(page "1")
-		)
-	)
-	(embedded_fonts no)
 )
