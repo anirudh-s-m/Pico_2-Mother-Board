@@ -8451,7 +8451,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "mosfet_kill_switch.kicad_sch"
+		(property "Sheetfile" "mosfet kill switch.kicad_sch"
 			(at 332.74 127.5846 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8497,7 +8497,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "usb_c_esd.kicad_sch"
+		(property "Sheetfile" "untitled.kicad_sch"
 			(at 331.47 71.7046 0)
 			(show_name no)
 			(do_not_autoplace no)
