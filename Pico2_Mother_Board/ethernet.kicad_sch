@@ -4868,7 +4868,31 @@
 		)
 		(uuid "ff5ff791-6b48-46e8-a8ef-862301445b77")
 	)
-	(global_label "GP17"
+	(global_label "3V3_VDD"
+		(shape input)
+		(at 236.22 156.21 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.9 0.9)
+			)
+			(justify left)
+		)
+		(uuid "61523d86-bea1-4935-a597-8460c292cffd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 244.078 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "ETH_CS"
 		(shape input)
 		(at 62.23 86.36 180)
 		(fields_autoplaced yes)
@@ -4878,9 +4902,9 @@
 			)
 			(justify right)
 		)
-		(uuid "50d77f7a-761b-4adb-8662-03be11ca2c5d")
+		(uuid "8d8b12ea-451d-4042-bebd-8b88e8a0c08a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 56.6005 86.36 0)
+			(at 55.229 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4892,7 +4916,7 @@
 			)
 		)
 	)
-	(global_label "GP19"
+	(global_label "ETH_MOSI"
 		(shape input)
 		(at 62.23 93.98 180)
 		(fields_autoplaced yes)
@@ -4904,7 +4928,7 @@
 		)
 		(uuid "9376125a-6bdb-44ec-8705-3b25b242e262")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 56.6005 93.98 0)
+			(at 53.7289 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4916,7 +4940,7 @@
 			)
 		)
 	)
-	(global_label "GP18"
+	(global_label "ETH_SCK"
 		(shape input)
 		(at 62.23 88.9 180)
 		(fields_autoplaced yes)
@@ -4926,9 +4950,9 @@
 			)
 			(justify right)
 		)
-		(uuid "acf0b5c6-8e80-4a8e-8521-d212e56ffefb")
+		(uuid "c276566b-9b9b-401f-96b2-dfb67f0d7d7a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 56.6005 88.9 0)
+			(at 54.329 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4940,7 +4964,7 @@
 			)
 		)
 	)
-	(global_label "GP20"
+	(global_label "ETH_INT"
 		(shape input)
 		(at 213.36 160.02 180)
 		(fields_autoplaced yes)
@@ -4952,7 +4976,7 @@
 		)
 		(uuid "c2a25a07-acee-4566-a6b4-7696d13efb81")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 207.7305 160.02 0)
+			(at 206.0589 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4964,7 +4988,7 @@
 			)
 		)
 	)
-	(global_label "GP21"
+	(global_label "ETH_RST"
 		(shape input)
 		(at 62.23 99.06 180)
 		(fields_autoplaced yes)
@@ -4976,7 +5000,7 @@
 		)
 		(uuid "c559b693-743a-42d4-add3-00565ea965ed")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 56.6005 99.06 0)
+			(at 54.5433 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4988,7 +5012,7 @@
 			)
 		)
 	)
-	(global_label "GP16"
+	(global_label "ETH_MISO"
 		(shape input)
 		(at 62.23 91.44 180)
 		(fields_autoplaced yes)
@@ -5000,7 +5024,7 @@
 		)
 		(uuid "f54d5dde-4573-412f-9c72-367f16445b33")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 56.6005 91.44 0)
+			(at 53.7289 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
