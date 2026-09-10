@@ -669,7 +669,7 @@
         "uuid": "5994ccea-9772-4fca-b7c4-ed77d5189564"
       }
     ],
-    "used_designators": "#PWR27-29,R5-8,J2-9,J23,Q1-2",
+    "used_designators": "D1-3,#PWR14,#PWR27-70,R5-10,R25-26,R37,J2-25,A2-4,Q1-2,C7-13,U2-4,PICO2\\-USB1",
     "variants": []
   },
   "sheets": [
@@ -688,6 +688,14 @@
     [
       "44087076-a4eb-481e-99b5-31dea1d785f7",
       "Switching Circuit"
+    ],
+    [
+      "de2a359e-22b8-4e1b-9def-856272f06527",
+      "MCP"
+    ],
+    [
+      "be82c186-7a8b-4804-8fbf-bc44e669c81d",
+      "PCA9685"
     ]
   ],
   "text_variables": {},

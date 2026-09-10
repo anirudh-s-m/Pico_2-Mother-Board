@@ -46,7 +46,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "~"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1837,6 +1837,16 @@
 		)
 		(uuid "0b071795-8ba1-4635-ae88-f849094116fe")
 	)
+	(label "VBUS"
+		(at 170.18 87.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3056a6f3-bac0-4296-93b1-8a0b1a89dd7d")
+	)
 	(label "USB_DP"
 		(at 148.59 88.9 0)
 		(effects
@@ -1857,15 +1867,15 @@
 		)
 		(uuid "37a7e7ff-212b-4417-a5be-ab4044dd3c9e")
 	)
-	(label "GND"
-		(at 165.1 93.98 180)
+	(label "USB_DP"
+		(at 170.18 90.17 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "453fc91d-7c61-4506-8190-4947bbdb4109")
+		(uuid "43d64b13-1c75-44f9-aefd-1dadb41ea98b")
 	)
 	(label "GND"
 		(at 106.68 114.3 270)
@@ -1897,6 +1907,16 @@
 		)
 		(uuid "55800ccb-86af-48ec-a07b-74ff0eab45ee")
 	)
+	(label "USB_DM"
+		(at 170.18 92.71 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "712378ff-11a9-48c5-a5fc-00f426858a8d")
+	)
 	(label "VBUS"
 		(at 143.51 83.82 90)
 		(effects
@@ -1907,25 +1927,15 @@
 		)
 		(uuid "80c2ef73-7bbb-4a58-aa76-25d46e091424")
 	)
-	(label "USB_DM"
-		(at 165.1 91.44 180)
+	(label "GND"
+		(at 170.18 95.25 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "855008bd-c485-4818-9abc-77375d465673")
-	)
-	(label "VBUS"
-		(at 165.1 86.36 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a7eb1f17-1616-4efa-8221-5b1e88bbfc95")
+		(uuid "9ba72e29-4e6d-4c42-9243-169afddacceb")
 	)
 	(label "USB_DP"
 		(at 138.43 88.9 180)
@@ -1977,15 +1987,101 @@
 		)
 		(uuid "e77fc8f7-6077-4726-a30d-2c276f4245b0")
 	)
-	(label "USB_DP"
-		(at 165.1 88.9 180)
+	(global_label "USB_DP"
+		(shape input)
+		(at 175.26 90.17 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 0.75 0.75)
 			)
-			(justify right bottom)
+			(justify left)
 		)
-		(uuid "e9895f5b-aa15-4b55-b1d3-199dff51d717")
+		(uuid "13da51f0-9477-48f6-b650-d735e5d47497")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 181.3446 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 175.26 95.25 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.75 0.75)
+			)
+			(justify left)
+		)
+		(uuid "70a9ea3c-198b-4aa0-841c-e8dba4bb832d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 179.3089 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "USB_DM"
+		(shape input)
+		(at 175.26 92.71 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.75 0.75)
+			)
+			(justify left)
+		)
+		(uuid "868081fe-5637-4b14-937c-516221050675")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 181.4517 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "VBUS"
+		(shape input)
+		(at 175.26 87.63 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.75 0.75)
+			)
+			(justify left)
+		)
+		(uuid "a67595da-2c1b-4062-beae-084b3b01a8ad")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 179.9161 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
@@ -2544,6 +2640,92 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x04_Pin")
+		(at 175.26 90.17 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c13032d1-8ec9-45c6-b56d-78518083dbae")
+		(property "Reference" "PICO2-USB1"
+			(at 174.625 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x04_Pin"
+			(at 174.625 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+			(at 175.26 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 175.26 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated"
+			(at 175.26 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6f4e8957-036e-4af9-abea-021c2ece0916")
+		)
+		(pin "2"
+			(uuid "2cd32684-57a0-4eef-a410-a4dcd4844dc7")
+		)
+		(pin "3"
+			(uuid "82f68856-1814-4068-91c7-319e7284b1aa")
+		)
+		(pin "4"
+			(uuid "4900837a-27aa-47ef-984f-429dc19577df")
+		)
+		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/c0572467-d5eb-4154-9564-4f345b769a8e"
+					(reference "PICO2-USB1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 129.54 81.28 90)
 		(unit 1)
@@ -2624,98 +2806,6 @@
 			(project "untitled"
 				(path "/83caf121-0f33-4988-a7f3-679f8c9b146d"
 					(reference "#PWR03")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x04_Pin")
-		(at 170.18 88.9 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e35de512-049b-4a12-bffe-37c207759b7e")
-		(property "Reference" "PICO2-USB1"
-			(at 171.45 81.28 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x04_Pin"
-			(at 174.244 83.312 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 170.18 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 170.18 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 170.18 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "7c96a79f-da02-4496-959e-8621b412301d")
-		)
-		(pin "3"
-			(uuid "4d5c7b81-feb0-4da4-a58f-2182d50c610a")
-		)
-		(pin "4"
-			(uuid "ab0d97c3-46f4-4c18-841b-3272ce7f65dc")
-		)
-		(pin "1"
-			(uuid "5cf51aba-6ec7-420e-ba38-d06e5ecda97c")
-		)
-		(instances
-			(project "Pico2_Mother_Board"
-				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/c0572467-d5eb-4154-9564-4f345b769a8e"
-					(reference "PICO2-USB1")
-					(unit 1)
-				)
-			)
-			(project "untitled"
-				(path "/83caf121-0f33-4988-a7f3-679f8c9b146d"
-					(reference "PICO2-USB1")
 					(unit 1)
 				)
 			)
