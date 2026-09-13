@@ -3859,7 +3859,7 @@
 	)
 	(global_label "DVL_RX"
 		(shape input)
-		(at 116.84 109.22 180)
+		(at 116.84 119.38 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3869,7 +3869,7 @@
 		)
 		(uuid "0a27d7f6-ac18-4365-bcad-daa9b6570244")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 109.8819 109.22 0)
+			(at 109.8819 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4410,6 +4410,30 @@
 			)
 		)
 	)
+	(global_label "ARM"
+		(shape input)
+		(at 116.84 111.76 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.9 0.9)
+			)
+			(justify right)
+		)
+		(uuid "3f3d6efb-d1c6-4429-b70a-48a6c8f8a3dc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 112.0247 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "USB_DM"
 		(shape input)
 		(at 184.15 110.49 0)
@@ -4875,7 +4899,7 @@
 	)
 	(global_label "DVL_TX"
 		(shape input)
-		(at 116.84 106.68 180)
+		(at 116.84 116.84 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4883,9 +4907,9 @@
 			)
 			(justify right)
 		)
-		(uuid "6a719d04-91ac-455c-968f-f436b1036a5b")
+		(uuid "67cd49ef-431a-4fad-807c-7fb5271244e8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.0962 106.68 0)
+			(at 110.0962 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5006,6 +5030,30 @@
 		(uuid "7caab0bd-6de1-4913-83cd-15f50e2f4800")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 19.6105 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SOLENOID (torpedo)"
+		(shape input)
+		(at 116.84 106.68 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.9 0.9)
+			)
+			(justify right)
+		)
+		(uuid "86c27ae3-6f07-49e1-adaf-378bf12b63af")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 101.1817 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5258,6 +5306,30 @@
 			)
 		)
 	)
+	(global_label "ARM"
+		(shape input)
+		(at 116.84 114.3 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.9 0.9)
+			)
+			(justify right)
+		)
+		(uuid "b5061930-d732-47ee-84d1-3622bd37da0a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 112.0247 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "3V3_VDD"
 		(shape input)
 		(at 144.78 73.66 90)
@@ -5464,6 +5536,30 @@
 		(uuid "df9b2e47-afa1-49de-b242-d9563a610fe2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 18.7533 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "ARM"
+		(shape input)
+		(at 116.84 109.22 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.9 0.9)
+			)
+			(justify right)
+		)
+		(uuid "e9593af4-4ea8-4b47-9209-305176e6d5ad")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 112.0247 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
