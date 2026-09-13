@@ -4756,7 +4756,7 @@
 	)
 	(global_label "USB_DM"
 		(shape input)
-		(at 259.08 106.68 0)
+		(at 259.08 111.76 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4766,7 +4766,7 @@
 		)
 		(uuid "41765c30-066d-48f1-b906-0f74456b38e6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 266.5096 106.68 0)
+			(at 266.5096 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5364,7 +5364,7 @@
 	)
 	(global_label "USB_DP"
 		(shape input)
-		(at 259.08 102.87 0)
+		(at 259.08 107.95 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5374,7 +5374,7 @@
 		)
 		(uuid "c7dc7f8e-d758-4783-b817-990b913b1c14")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 266.381 102.87 0)
+			(at 266.381 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
