@@ -4177,16 +4177,6 @@
 		)
 		(uuid "0ca14887-1d2c-4eee-bab7-668e77e22266")
 	)
-	(text "IMU(VN200)"
-		(exclude_from_sim no)
-		(at 178.054 93.98 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-			)
-		)
-		(uuid "318ce514-39ab-4586-b95e-0e4266ef6b85")
-	)
 	(text "SD_CARD AND DISPLAY SPI\n"
 		(exclude_from_sim no)
 		(at 128.524 44.196 0)
@@ -4658,7 +4648,7 @@
 			)
 		)
 	)
-	(global_label "PICO_RX"
+	(global_label "MEGA_RX"
 		(shape input)
 		(at 231.14 102.87 0)
 		(fields_autoplaced yes)
@@ -4670,7 +4660,7 @@
 		)
 		(uuid "2bceb33e-9f87-482a-b235-16752f4b5d38")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 238.8696 102.87 0)
+			(at 239.2124 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4878,7 +4868,7 @@
 			)
 		)
 	)
-	(global_label "PICO_TX"
+	(global_label "MEGA_TX"
 		(shape input)
 		(at 231.14 100.33 0)
 		(fields_autoplaced yes)
@@ -4890,7 +4880,7 @@
 		)
 		(uuid "522fb9c4-de5c-45e1-a63d-ad5055caa835")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 238.6553 100.33 0)
+			(at 238.9981 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5097,6 +5087,30 @@
 			)
 		)
 	)
+	(global_label "VN_TX"
+		(shape input)
+		(at 185.42 95.25 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.9 0.9)
+			)
+			(justify right)
+		)
+		(uuid "797267f8-b74f-476f-86a7-ed9dab3feefc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 179.3619 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "I2C0_SCL"
 		(shape input)
 		(at 88.9 31.75 180)
@@ -5122,7 +5136,7 @@
 			)
 		)
 	)
-	(global_label "IMU_RX"
+	(global_label "BNO_SDA"
 		(shape input)
 		(at 231.14 105.41 0)
 		(fields_autoplaced yes)
@@ -5134,7 +5148,7 @@
 		)
 		(uuid "8f7aa039-c06e-4add-b34b-e7d4065f1166")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 238.0982 105.41 0)
+			(at 239.2553 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5242,6 +5256,30 @@
 			)
 		)
 	)
+	(global_label "VN_RX"
+		(shape input)
+		(at 185.42 92.71 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.9 0.9)
+			)
+			(justify right)
+		)
+		(uuid "a4b1c293-9440-4065-a5b8-44a35109a8c5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 179.1476 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "DVL_RX"
 		(shape input)
 		(at 185.42 115.57 180)
@@ -5314,7 +5352,7 @@
 			)
 		)
 	)
-	(global_label "IMU_TX"
+	(global_label "BNO_SCL"
 		(shape input)
 		(at 231.14 107.95 0)
 		(fields_autoplaced yes)
@@ -5326,7 +5364,7 @@
 		)
 		(uuid "aabf9e60-0e7e-444a-901d-0f547e04dec7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 237.8839 107.95 0)
+			(at 239.2125 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
