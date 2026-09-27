@@ -669,7 +669,7 @@
         "uuid": "5994ccea-9772-4fca-b7c4-ed77d5189564"
       }
     ],
-    "used_designators": "#PWR42,#PWR51,A2",
+    "used_designators": "D2,D11,#PWR27-28,#PWR36-39,#PWR42,#PWR51,Q1-2,A2,J19-21,#FLG7-9,C21,U2,U5",
     "variants": []
   },
   "sheets": [
@@ -688,6 +688,10 @@
     [
       "44087076-a4eb-481e-99b5-31dea1d785f7",
       "Switching Circuit"
+    ],
+    [
+      "f0952104-0ed5-4979-99b6-8efe532fd3db",
+      "LM5050 Powerboard"
     ],
     [
       "be82c186-7a8b-4804-8fbf-bc44e669c81d",
