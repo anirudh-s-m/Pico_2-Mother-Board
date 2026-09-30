@@ -3999,6 +3999,12 @@
 			(uuid "6572d553-4e9d-425d-8cc0-ea859eae16f3")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "Q5")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "Q5")
@@ -4079,6 +4085,12 @@
 			(uuid "47c232eb-6780-491d-8ee8-bb05348f30a6")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R39")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R39")
@@ -4161,6 +4173,12 @@
 			(uuid "c817e06f-28e8-442d-8ca8-458e3934f718")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "D4")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "D4")
@@ -4242,6 +4260,12 @@
 			(uuid "e21d2de3-555c-4c37-9ca1-7d7827d808f4")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R19")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R19")
@@ -4328,6 +4352,12 @@
 			(uuid "df782832-dca6-4318-8965-ca52138423b6")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "Q4")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "Q4")
@@ -4409,6 +4439,12 @@
 			(uuid "f6014db3-1aa6-482f-b9eb-26ff3581bece")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R24")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R24")
@@ -4492,6 +4528,12 @@
 			(uuid "79c4c1e6-3b0a-4f90-8180-c82019219e0c")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "J7")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "J7")
@@ -4574,6 +4616,12 @@
 			(uuid "1cdcfbb1-5e36-4f56-bc7f-077dbde37777")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "D5")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "D5")
@@ -4652,6 +4700,12 @@
 			(uuid "d071efae-a0fc-466e-9ee1-95d6b2bba418")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "#PWR043")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "#PWR043")
@@ -4734,6 +4788,12 @@
 			(uuid "64a56bf8-a2a8-48a6-ae91-9ea159c69960")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "D7")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "D7")
@@ -4816,6 +4876,12 @@
 			(uuid "cfc5b274-ff2c-481c-8dd2-be0d947b3f17")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R38")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R38")
@@ -4902,6 +4968,12 @@
 			(uuid "5e1b43ba-68c7-4488-8af2-f892b6b5248a")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "Q6")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "Q6")
@@ -4980,6 +5052,12 @@
 			(uuid "19f7e7b7-40bd-447f-9a14-2b5945b32e7d")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "#PWR048")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "#PWR048")
@@ -5062,6 +5140,12 @@
 			(uuid "1b30535d-d8f5-4091-a1e7-db38b6e81fa5")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R31")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R31")
@@ -5148,6 +5232,12 @@
 			(uuid "fabb39c7-bb9b-4e40-a780-fa44b083047f")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "Q3")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "Q3")
@@ -5231,6 +5321,12 @@
 			(uuid "5250c96b-4cf4-48b0-8023-c66a2fcca64c")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "J2")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "J2")
@@ -5309,6 +5405,12 @@
 			(uuid "0f4374dd-8562-43df-be17-59e686430597")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "#PWR044")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "#PWR044")
@@ -5392,6 +5494,12 @@
 			(uuid "9146f605-8a6b-49ed-8767-e6c4ca1be15c")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "J6")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "J6")
@@ -5475,6 +5583,12 @@
 			(uuid "513d2b36-3775-4c6c-bafa-b1081fbe48ab")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "J9")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "J9")
@@ -5553,6 +5667,12 @@
 			(uuid "2887903a-6fc0-463f-b767-48cdcac097a5")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "#PWR029")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "#PWR029")
@@ -5631,6 +5751,12 @@
 			(uuid "234cf43b-9ee4-4da4-87f0-dd579a00a90a")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "#PWR049")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "#PWR049")
@@ -5717,6 +5843,12 @@
 			(uuid "74b222c6-ae33-443e-b21e-d72a43986932")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "Q1")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "Q1")
@@ -5799,6 +5931,12 @@
 			(uuid "9c210927-3456-492d-baf7-a1f912828781")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "D10")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "D10")
@@ -5877,6 +6015,12 @@
 			(uuid "08740245-3b41-4e44-b98e-bd559ca53279")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "#PWR050")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "#PWR050")
@@ -5958,6 +6102,12 @@
 			(uuid "becc29f6-2c44-47ec-b5f7-95f5ef86e7be")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R28")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R28")
@@ -6036,6 +6186,12 @@
 			(uuid "139bc812-232c-4960-85a9-546c4decfd99")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "#PWR047")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "#PWR047")
@@ -6118,6 +6274,12 @@
 			(uuid "be6dacde-dffc-4cca-b406-62df02c84c78")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "D9")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "D9")
@@ -6204,6 +6366,12 @@
 			(uuid "9682e8ae-3dfd-4fdc-a512-a1c8e29092f9")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "Q2")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "Q2")
@@ -6286,6 +6454,12 @@
 			(uuid "bab5d36b-73e5-4506-85ad-c3c5afe2b63f")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R33")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R33")
@@ -6372,6 +6546,12 @@
 			(uuid "06bd2b4a-09ef-460a-a449-5055d9f3c622")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "Q8")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "Q8")
@@ -6453,6 +6633,12 @@
 			(uuid "4a0073c8-bc61-454f-a725-1b8be5abd7aa")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R34")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R34")
@@ -6535,6 +6721,12 @@
 			(uuid "73caedad-107a-4d52-ad52-ed4936543e52")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R27")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R27")
@@ -6618,6 +6810,12 @@
 			(uuid "071b25f8-8950-4692-b6c3-5c4f0ef244c8")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "J5")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "J5")
@@ -6700,6 +6898,12 @@
 			(uuid "6bdd09b4-4e9f-4b85-b4f4-df96c6d911fc")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R35")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R35")
@@ -6782,6 +6986,12 @@
 			(uuid "ca5e48db-e853-4369-8564-e2991e2b5f24")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R23")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R23")
@@ -6860,6 +7070,12 @@
 			(uuid "e568f525-a9a7-4625-8d5f-35a012d2e98d")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "#PWR072")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "#PWR072")
@@ -6938,6 +7154,12 @@
 			(uuid "393628b4-90ee-42e2-9313-6c2840920aa6")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "#PWR045")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "#PWR045")
@@ -7020,6 +7242,12 @@
 			(uuid "bd3ce776-0303-4063-bf33-efe59f30f5b5")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R29")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R29")
@@ -7101,6 +7329,12 @@
 			(uuid "bca22f2d-9391-43a2-8163-d93f2670d0f9")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R32")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R32")
@@ -7183,6 +7417,12 @@
 			(uuid "a1806a00-9844-40ad-ba95-b60dbdba4fe6")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R20")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R20")
@@ -7265,6 +7505,12 @@
 			(uuid "e8548795-d848-4ed7-b06d-8603487b80ee")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R12")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R12")
@@ -7347,6 +7593,12 @@
 			(uuid "46f40694-5dec-4ccf-8e86-6584a59cadfe")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "D8")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "D8")
@@ -7430,6 +7682,12 @@
 			(uuid "cd6c9699-f1d1-4ac9-b304-0cdc2f076654")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "J4")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "J4")
@@ -7511,6 +7769,12 @@
 			(uuid "14f67af4-39b1-4a08-88b7-0fadb3f7fb37")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R30")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R30")
@@ -7594,6 +7858,12 @@
 			(uuid "2979cd21-2122-45c4-939f-9373e8fa7773")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "J8")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "J8")
@@ -7677,6 +7947,12 @@
 			(uuid "b71d6fb1-8667-4afd-a541-15cea5b872b5")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "J3")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "J3")
@@ -7759,6 +8035,12 @@
 			(uuid "21aae4ff-276e-4b33-85a7-0f4d91cfa995")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "D6")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "D6")
@@ -7840,6 +8122,12 @@
 			(uuid "d065fb24-e47d-42aa-9158-b5cdfd053ff8")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R36")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R36")
@@ -7922,6 +8210,12 @@
 			(uuid "d5c57365-91c8-43e5-9737-dad5e9edc958")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "D3")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "D3")
@@ -8000,6 +8294,12 @@
 			(uuid "762a9bf1-4d8c-47e0-8563-991c1efceb28")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "#PWR046")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "#PWR046")
@@ -8086,6 +8386,12 @@
 			(uuid "6067e739-d66d-43f9-9c9e-0e30c22053d8")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "Q7")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "Q7")
@@ -8167,6 +8473,12 @@
 			(uuid "685ce159-0e0b-4d15-b407-9a00b183fa1c")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R22")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R22")
@@ -8285,6 +8597,12 @@
 			(uuid "8657161c-9c27-409a-9421-1bebad51bdc4")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "Q19")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "Q19")
@@ -8298,5 +8616,4 @@
 			(page "1")
 		)
 	)
-	(embedded_fonts no)
 )
