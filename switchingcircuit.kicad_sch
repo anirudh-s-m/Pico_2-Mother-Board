@@ -1451,38 +1451,6 @@
 		(color 0 0 0 0)
 		(uuid "e09b8d7c-c4e6-4508-a7e3-f5302cef284f")
 	)
-	(no_connect
-		(at 257.81 92.71)
-		(uuid "1e43f43c-ec47-4930-a5a9-1b3c7b0cee98")
-	)
-	(no_connect
-		(at 256.54 34.29)
-		(uuid "45fd2f34-ae9b-41d6-a621-ce4bb293e87d")
-	)
-	(no_connect
-		(at 227.33 73.66)
-		(uuid "5c97c3a3-16d5-47e6-8850-a7167bed46ce")
-	)
-	(no_connect
-		(at 257.81 52.07)
-		(uuid "5db23019-31a0-4aaa-b5f2-9679e733d9c3")
-	)
-	(no_connect
-		(at 257.81 73.66)
-		(uuid "659bd61d-851a-4516-87c0-f1e1a43fe357")
-	)
-	(no_connect
-		(at 228.6 92.71)
-		(uuid "85325bbf-49b2-4428-86c0-0198e41c63f4")
-	)
-	(no_connect
-		(at 228.6 52.07)
-		(uuid "b96db239-0a83-474a-83ff-39bcbaa18393")
-	)
-	(no_connect
-		(at 229.87 34.29)
-		(uuid "d737da13-66ee-46f4-893c-4d82fef098b2")
-	)
 	(wire
 		(pts
 			(xy 38.1 153.67) (xy 38.1 167.64)
@@ -2663,86 +2631,6 @@
 		)
 		(uuid "ffc6bedb-ee34-4af7-9053-35a64c76e50a")
 	)
-	(label "GND"
-		(at 252.73 90.17 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "01d69422-57d5-4c7f-9513-210dfbd4d2bb")
-	)
-	(label "GND"
-		(at 223.52 90.17 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "308810c7-3c82-409e-b75c-797d9578264c")
-	)
-	(label "GND"
-		(at 223.52 49.53 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "314d4f36-b6f1-4eed-b2ab-9557e962b07c")
-	)
-	(label "GND"
-		(at 252.73 71.12 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "4e58442d-0f5e-4974-b18e-16176bc26b94")
-	)
-	(label "GND"
-		(at 252.73 49.53 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "5faafbfe-a01a-4ec6-aec6-9cf137b578f5")
-	)
-	(label "GND"
-		(at 222.25 71.12 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "89fdb163-4a52-40ba-86ce-98ce3c9c7a65")
-	)
-	(label "GND"
-		(at 251.46 31.75 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ebc02bd3-0732-4348-9d00-8d0ea108262b")
-	)
-	(label "GND"
-		(at 224.79 31.75 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f8ea0a53-c620-4719-bee9-a5b8e3f6049f")
-	)
 	(global_label "BJT_Ic"
 		(shape input)
 		(at 52.07 39.37 90)
@@ -2841,17 +2729,17 @@
 	)
 	(global_label "ESC7_POWER"
 		(shape input)
-		(at 223.52 92.71 180)
+		(at 228.6 92.71 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 0.9 0.9)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "25bfd6fc-e1b2-40b1-8a86-6eb8080ec082")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 212.7047 92.71 0)
+			(at 239.4153 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2859,7 +2747,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
@@ -2961,17 +2849,17 @@
 	)
 	(global_label "ESC6_POWER"
 		(shape input)
-		(at 252.73 73.66 180)
+		(at 257.81 73.66 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 0.9 0.9)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "3ae100a1-f013-46ac-a55a-06e22f54b4a4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 241.9147 73.66 0)
+			(at 268.6253 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2979,7 +2867,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
@@ -3033,17 +2921,17 @@
 	)
 	(global_label "ESC5_POWER"
 		(shape input)
-		(at 222.25 73.66 180)
+		(at 227.33 73.66 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 0.9 0.9)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "6303811e-db76-4b87-8379-a7c869b62ab4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 211.4347 73.66 0)
+			(at 238.1453 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3051,7 +2939,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
@@ -3105,17 +2993,17 @@
 	)
 	(global_label "ESC3_POWER"
 		(shape input)
-		(at 223.52 52.07 180)
+		(at 228.6 52.07 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 0.9 0.9)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "67ab4c0a-3fef-43d0-b8f3-845aca37c088")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 212.7047 52.07 0)
+			(at 239.4153 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3123,7 +3011,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
@@ -3249,7 +3137,7 @@
 	)
 	(global_label "ESC7_POWER"
 		(shape input)
-		(at 58.42 165.1 0)
+		(at 57.15 165.1 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3259,7 +3147,7 @@
 		)
 		(uuid "80ffee01-137b-4fd8-a8c0-6bd3d610c236")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 73.6817 165.1 0)
+			(at 72.4117 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3273,17 +3161,17 @@
 	)
 	(global_label "ESC2_POWER"
 		(shape input)
-		(at 251.46 34.29 180)
+		(at 256.54 34.29 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 0.9 0.9)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "837d2bd6-a183-4cc4-8563-4905cd7f4b6a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 240.6447 34.29 0)
+			(at 267.3553 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3291,23 +3179,23 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
 	(global_label "ESC4_POWER"
 		(shape input)
-		(at 252.73 52.07 180)
+		(at 257.81 52.07 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 0.9 0.9)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "88f4d8d8-ef76-4713-8b4c-14567482f5c6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 241.9147 52.07 0)
+			(at 268.6253 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3315,7 +3203,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
@@ -3753,17 +3641,17 @@
 	)
 	(global_label "ESC1_POWER"
 		(shape input)
-		(at 224.79 34.29 180)
+		(at 229.87 34.29 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 0.9 0.9)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "ccf8a3da-cdc4-4914-a703-512c1f8cd749")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 213.9747 34.29 0)
+			(at 240.6853 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3771,7 +3659,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
@@ -3825,17 +3713,17 @@
 	)
 	(global_label "ESC8_POWER"
 		(shape input)
-		(at 252.73 92.71 180)
+		(at 257.81 92.71 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 0.9 0.9)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "ea147cfe-d814-4712-9c68-5a208592ba39")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 241.9147 92.71 0)
+			(at 268.6253 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3843,7 +3731,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
@@ -3955,7 +3843,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "046578b2-f612-4c2e-b590-60d757c8263e")
-		(property "Reference" "R39"
+		(property "Reference" "R25"
 			(at 243.84 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4015,6 +3903,12 @@
 			(uuid "47c232eb-6780-491d-8ee8-bb05348f30a6")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R25")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R39")
@@ -4035,7 +3929,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1ac999d4-8765-430a-b165-60d649dea6ac")
-		(property "Reference" "D4"
+		(property "Reference" "D2"
 			(at 45.72 46.9901 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4097,6 +3991,12 @@
 			(uuid "c817e06f-28e8-442d-8ca8-458e3934f718")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "D2")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "D4")
@@ -4116,7 +4016,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1c21f25b-228f-4084-87ce-cb4b3d6105bb")
-		(property "Reference" "R19"
+		(property "Reference" "R9"
 			(at 32.004 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4178,6 +4078,12 @@
 			(uuid "e21d2de3-555c-4c37-9ca1-7d7827d808f4")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R9")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R19")
@@ -4197,7 +4103,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "22dd4ad0-4c62-4928-b36a-32a0af9b59ee")
-		(property "Reference" "Q17"
+		(property "Reference" "Q7"
 			(at 146.05 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -4295,6 +4201,12 @@
 			(uuid "c6078665-2cc2-4635-9d89-9f964a916d29")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "Q7")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "Q17")
@@ -4314,7 +4226,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3fae5db3-9fa6-446a-9363-374292cb71d5")
-		(property "Reference" "R24"
+		(property "Reference" "R10"
 			(at 32.004 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4376,6 +4288,12 @@
 			(uuid "f6014db3-1aa6-482f-b9eb-26ff3581bece")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R10")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R24")
@@ -4395,7 +4313,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "433277ea-f89b-495d-ba98-14f00ee71207")
-		(property "Reference" "Q15"
+		(property "Reference" "Q5"
 			(at 146.05 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -4493,6 +4411,12 @@
 			(uuid "7eeba289-da7f-4629-a97c-e2df554ddaee")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "Q5")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "Q15")
@@ -4513,7 +4437,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4374064a-1599-4ac9-8326-edbcd0abf691")
-		(property "Reference" "J7"
+		(property "Reference" "J11"
 			(at 224.155 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4576,6 +4500,12 @@
 			(uuid "79c4c1e6-3b0a-4f90-8180-c82019219e0c")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "J11")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "J7")
@@ -4596,7 +4526,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "43aafd28-04da-4852-af0c-851b76745335")
-		(property "Reference" "D5"
+		(property "Reference" "D4"
 			(at 45.72 116.8401 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4658,6 +4588,12 @@
 			(uuid "1cdcfbb1-5e36-4f56-bc7f-077dbde37777")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "D4")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "D5")
@@ -4677,7 +4613,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "45b68228-01ab-491c-87cf-a9e24ed1ef42")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR040"
 			(at 234.95 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -4736,6 +4672,12 @@
 			(uuid "d071efae-a0fc-466e-9ee1-95d6b2bba418")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "#PWR040")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "#PWR043")
@@ -4756,7 +4698,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "48716195-7859-42f0-a04e-900b47955831")
-		(property "Reference" "D7"
+		(property "Reference" "D6"
 			(at 107.95 82.5501 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4818,6 +4760,12 @@
 			(uuid "64a56bf8-a2a8-48a6-ae91-9ea159c69960")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "D6")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "D7")
@@ -4838,7 +4786,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "48f43c43-bac5-427c-8db6-756cf37402a5")
-		(property "Reference" "R38"
+		(property "Reference" "R23"
 			(at 118.11 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4860,7 +4808,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 117.348 49.53 90)
 			(hide yes)
 			(show_name no)
@@ -4900,6 +4848,12 @@
 			(uuid "cfc5b274-ff2c-481c-8dd2-be0d947b3f17")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R23")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R38")
@@ -4919,7 +4873,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5017efcb-7729-4cb4-b7f0-3fdf38f29e85")
-		(property "Reference" "Q12"
+		(property "Reference" "Q1"
 			(at 83.82 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -5017,6 +4971,12 @@
 			(uuid "2c616272-fbc6-4769-b006-924c7d73d085")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "Q1")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "Q12")
@@ -5036,7 +4996,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "50870537-cfc3-44e2-a3ca-492e399f7d7c")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR047"
 			(at 264.16 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -5095,6 +5055,12 @@
 			(uuid "19f7e7b7-40bd-447f-9a14-2b5945b32e7d")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "#PWR047")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "#PWR048")
@@ -5115,7 +5081,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "519b156c-d10e-47cc-b59f-833fe5c05ceb")
-		(property "Reference" "R31"
+		(property "Reference" "R20"
 			(at 116.84 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5137,7 +5103,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 116.078 85.09 90)
 			(hide yes)
 			(show_name no)
@@ -5177,6 +5143,12 @@
 			(uuid "1b30535d-d8f5-4091-a1e7-db38b6e81fa5")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R20")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R31")
@@ -5197,7 +5169,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "53cc503f-8b23-4ba2-a819-9108692c128a")
-		(property "Reference" "J2"
+		(property "Reference" "J12"
 			(at 225.425 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5260,6 +5232,12 @@
 			(uuid "5250c96b-4cf4-48b0-8023-c66a2fcca64c")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "J12")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "J2")
@@ -5279,7 +5257,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "54e56019-b7b1-4ba8-a6eb-cda5294c1980")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR045"
 			(at 264.16 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -5338,6 +5316,12 @@
 			(uuid "0f4374dd-8562-43df-be17-59e686430597")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "#PWR045")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "#PWR044")
@@ -5358,7 +5342,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "59be59cb-5876-479c-88d1-5ff72da29a17")
-		(property "Reference" "J6"
+		(property "Reference" "J14"
 			(at 253.365 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5421,6 +5405,12 @@
 			(uuid "9146f605-8a6b-49ed-8767-e6c4ca1be15c")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "J14")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "J6")
@@ -5440,7 +5430,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5b61f8ec-4e4f-4eb0-b0ee-dd938f784b69")
-		(property "Reference" "Q10"
+		(property "Reference" "Q2"
 			(at 83.82 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -5538,6 +5528,12 @@
 			(uuid "0a66b5ac-adc1-466e-b68e-eaee13068bcc")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "Q2")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "Q10")
@@ -5558,7 +5554,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5f49bdca-4ab6-45c6-a71d-02a6a61d69b7")
-		(property "Reference" "J9"
+		(property "Reference" "J15"
 			(at 253.365 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5621,6 +5617,12 @@
 			(uuid "513d2b36-3775-4c6c-bafa-b1081fbe48ab")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "J15")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "J9")
@@ -5640,7 +5642,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "64467133-fab2-4680-b02d-30eecb083fbb")
-		(property "Reference" "Q16"
+		(property "Reference" "Q6"
 			(at 146.05 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -5738,6 +5740,12 @@
 			(uuid "0017d9dc-e6f4-4440-ad06-38655e2b4059")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "Q6")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "Q16")
@@ -5758,7 +5766,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "652b9b2f-23fc-4c76-9888-60b12be41422")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR038"
 			(at 218.44 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -5816,6 +5824,12 @@
 			(uuid "2887903a-6fc0-463f-b767-48cdcac097a5")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "#PWR038")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "#PWR029")
@@ -5835,7 +5849,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "66dbba03-1590-4853-94c1-12c1d365966a")
-		(property "Reference" "#PWR049"
+		(property "Reference" "#PWR042"
 			(at 236.22 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -5894,6 +5908,12 @@
 			(uuid "234cf43b-9ee4-4da4-87f0-dd579a00a90a")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "#PWR042")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "#PWR049")
@@ -5914,7 +5934,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6c3450cf-90eb-4e3b-9b0b-c2b5b32b88ba")
-		(property "Reference" "D10"
+		(property "Reference" "D9"
 			(at 109.22 46.9901 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5976,6 +5996,12 @@
 			(uuid "9c210927-3456-492d-baf7-a1f912828781")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "D9")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "D10")
@@ -5995,7 +6021,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "73fe8fd9-9523-4113-bdce-ca65af6ebbe6")
-		(property "Reference" "#PWR050"
+		(property "Reference" "#PWR044"
 			(at 262.89 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -6054,6 +6080,12 @@
 			(uuid "08740245-3b41-4e44-b98e-bd559ca53279")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "#PWR044")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "#PWR050")
@@ -6073,7 +6105,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "741796a4-226c-4312-9c61-9987371b937b")
-		(property "Reference" "R28"
+		(property "Reference" "R11"
 			(at 32.004 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6135,6 +6167,12 @@
 			(uuid "becc29f6-2c44-47ec-b5f7-95f5ef86e7be")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R11")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R28")
@@ -6154,7 +6192,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "774fe5f0-7220-4702-b9c9-e3de4aecf4a5")
-		(property "Reference" "#PWR047"
+		(property "Reference" "#PWR041"
 			(at 234.95 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -6213,6 +6251,12 @@
 			(uuid "139bc812-232c-4960-85a9-546c4decfd99")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "#PWR041")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "#PWR047")
@@ -6233,7 +6277,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "783a090a-b742-4225-94a6-755f5ff03811")
-		(property "Reference" "D9"
+		(property "Reference" "D8"
 			(at 107.95 151.1301 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6295,6 +6339,12 @@
 			(uuid "be6dacde-dffc-4cca-b406-62df02c84c78")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "D8")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "D9")
@@ -6315,7 +6365,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "79615d45-1a45-491a-ba49-cb5053e48c97")
-		(property "Reference" "R33"
+		(property "Reference" "R21"
 			(at 116.84 118.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6337,7 +6387,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 116.078 119.38 90)
 			(hide yes)
 			(show_name no)
@@ -6377,6 +6427,12 @@
 			(uuid "bab5d36b-73e5-4506-85ad-c3c5afe2b63f")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R21")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R33")
@@ -6396,7 +6452,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7ecacb10-ccbc-4b66-aaf8-192c08a6e8a2")
-		(property "Reference" "R34"
+		(property "Reference" "R18"
 			(at 94.234 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6458,6 +6514,12 @@
 			(uuid "4a0073c8-bc61-454f-a725-1b8be5abd7aa")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R18")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R34")
@@ -6478,7 +6540,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8f61e232-4653-4916-a10b-3826b68a4bf7")
-		(property "Reference" "R27"
+		(property "Reference" "R14"
 			(at 54.61 118.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6500,7 +6562,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 53.848 119.38 90)
 			(hide yes)
 			(show_name no)
@@ -6540,6 +6602,12 @@
 			(uuid "73caedad-107a-4d52-ad52-ed4936543e52")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R14")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R27")
@@ -6559,7 +6627,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "937629f0-9613-4198-b1ee-629a0d42ca71")
-		(property "Reference" "Q18"
+		(property "Reference" "Q8"
 			(at 147.32 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -6657,6 +6725,12 @@
 			(uuid "2ed8abec-c662-47ef-bac8-e89cd66c588e")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "Q8")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "Q18")
@@ -6677,7 +6751,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "945debee-c363-45ba-9e88-9375befdff51")
-		(property "Reference" "J5"
+		(property "Reference" "J9"
 			(at 222.885 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6740,6 +6814,12 @@
 			(uuid "071b25f8-8950-4692-b6c3-5c4f0ef244c8")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "J9")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "J5")
@@ -6760,7 +6840,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "95babbf2-f0c7-471d-9fd8-800518345da8")
-		(property "Reference" "R35"
+		(property "Reference" "R22"
 			(at 116.84 152.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6782,7 +6862,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 116.078 153.67 90)
 			(hide yes)
 			(show_name no)
@@ -6822,6 +6902,12 @@
 			(uuid "6bdd09b4-4e9f-4b85-b4f4-df96c6d911fc")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R22")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R35")
@@ -6841,7 +6927,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9607ed3c-6048-45e5-a32e-a16d6e15339c")
-		(property "Reference" "Q14"
+		(property "Reference" "Q4"
 			(at 83.82 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -6939,6 +7025,12 @@
 			(uuid "1612dae1-febf-4975-b919-934830dc9c67")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "Q4")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "Q14")
@@ -6959,7 +7051,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9f2ec6cb-7179-468e-94e5-fd636637d974")
-		(property "Reference" "R23"
+		(property "Reference" "R12"
 			(at 54.61 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6981,7 +7073,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 53.848 49.53 90)
 			(hide yes)
 			(show_name no)
@@ -7021,6 +7113,12 @@
 			(uuid "ca5e48db-e853-4369-8564-e2991e2b5f24")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R12")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R23")
@@ -7041,7 +7139,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9fef01e9-7349-4c78-affc-59dc99a1cf3b")
-		(property "Reference" "#PWR072"
+		(property "Reference" "#PWR043"
 			(at 237.49 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -7099,6 +7197,12 @@
 			(uuid "e568f525-a9a7-4625-8d5f-35a012d2e98d")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "#PWR043")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "#PWR072")
@@ -7118,7 +7222,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a2ed31cf-8af7-4826-8871-e5a35ef6b6ed")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR046"
 			(at 264.16 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -7177,6 +7281,12 @@
 			(uuid "393628b4-90ee-42e2-9313-6c2840920aa6")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "#PWR046")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "#PWR045")
@@ -7197,7 +7307,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a4858475-4833-4f31-ae26-95f2fdb61719")
-		(property "Reference" "R29"
+		(property "Reference" "R15"
 			(at 54.61 152.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7219,7 +7329,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 53.848 153.67 90)
 			(hide yes)
 			(show_name no)
@@ -7259,6 +7369,12 @@
 			(uuid "bd3ce776-0303-4063-bf33-efe59f30f5b5")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R15")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R29")
@@ -7278,7 +7394,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aa41fc83-5f04-4c14-b6be-74da20b17a46")
-		(property "Reference" "R32"
+		(property "Reference" "R17"
 			(at 94.234 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7340,6 +7456,12 @@
 			(uuid "bca22f2d-9391-43a2-8163-d93f2670d0f9")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R17")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R32")
@@ -7360,7 +7482,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aee62924-6b04-45e1-8bd8-37ce1297c822")
-		(property "Reference" "R20"
+		(property "Reference" "R13"
 			(at 54.61 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7382,7 +7504,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 53.848 85.09 90)
 			(hide yes)
 			(show_name no)
@@ -7422,6 +7544,12 @@
 			(uuid "a1806a00-9844-40ad-ba95-b60dbdba4fe6")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R13")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R20")
@@ -7442,7 +7570,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aff10bb9-ec40-44f4-867a-4c606ad38f83")
-		(property "Reference" "R12"
+		(property "Reference" "R24"
 			(at 240.03 138.4299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7504,6 +7632,12 @@
 			(uuid "e8548795-d848-4ed7-b06d-8603487b80ee")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R24")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R12")
@@ -7524,7 +7658,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c280cfc5-9d08-42a9-a4f5-fa0e63e7ac23")
-		(property "Reference" "D8"
+		(property "Reference" "D7"
 			(at 107.95 116.8401 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7586,6 +7720,12 @@
 			(uuid "46f40694-5dec-4ccf-8e86-6584a59cadfe")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "D7")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "D8")
@@ -7606,7 +7746,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c9a20533-617e-431d-8f62-458c5db3d1c5")
-		(property "Reference" "J4"
+		(property "Reference" "J13"
 			(at 252.095 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7669,6 +7809,12 @@
 			(uuid "cd6c9699-f1d1-4ac9-b304-0cdc2f076654")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "J13")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "J4")
@@ -7688,7 +7834,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cc1f74d9-093f-400c-abac-fb0d446922df")
-		(property "Reference" "R30"
+		(property "Reference" "R16"
 			(at 94.234 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7750,6 +7896,12 @@
 			(uuid "14f67af4-39b1-4a08-88b7-0fadb3f7fb37")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R16")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R30")
@@ -7769,7 +7921,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d7d5e700-13d5-40b7-94d1-50a034366e1f")
-		(property "Reference" "Q13"
+		(property "Reference" "Q3"
 			(at 83.82 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -7867,6 +8019,12 @@
 			(uuid "ab7717d2-94ea-4ebe-8d40-06b752623762")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "Q3")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "Q13")
@@ -7887,7 +8045,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dbec6c85-24de-4516-bde4-b5af062a7243")
-		(property "Reference" "J8"
+		(property "Reference" "J16"
 			(at 253.365 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7950,6 +8108,12 @@
 			(uuid "2979cd21-2122-45c4-939f-9373e8fa7773")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "J16")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "J8")
@@ -7970,7 +8134,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ded0516d-b609-4761-918a-57eae97f4a9a")
-		(property "Reference" "J3"
+		(property "Reference" "J10"
 			(at 224.155 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8033,6 +8197,12 @@
 			(uuid "b71d6fb1-8667-4afd-a541-15cea5b872b5")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "J10")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "J3")
@@ -8053,7 +8223,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e44c025a-a23a-4ef8-8520-02178ecf855d")
-		(property "Reference" "D6"
+		(property "Reference" "D5"
 			(at 45.72 151.1301 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8115,6 +8285,12 @@
 			(uuid "21aae4ff-276e-4b33-85a7-0f4d91cfa995")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "D5")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "D6")
@@ -8134,7 +8310,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e7e5b8ae-424a-4ea7-9be1-3c17587e142e")
-		(property "Reference" "R36"
+		(property "Reference" "R19"
 			(at 95.504 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8196,6 +8372,12 @@
 			(uuid "d065fb24-e47d-42aa-9158-b5cdfd053ff8")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R19")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R36")
@@ -8278,6 +8460,12 @@
 			(uuid "d5c57365-91c8-43e5-9737-dad5e9edc958")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "D3")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "D3")
@@ -8297,7 +8485,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f57132c2-695a-4a11-a001-7b05677bfb29")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR039"
 			(at 233.68 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -8356,6 +8544,12 @@
 			(uuid "762a9bf1-4d8c-47e0-8563-991c1efceb28")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "#PWR039")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "#PWR046")
@@ -8375,7 +8569,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fdf80dc5-808c-4a1e-9094-2d5cdda719ed")
-		(property "Reference" "R22"
+		(property "Reference" "R8"
 			(at 32.004 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8437,6 +8631,12 @@
 			(uuid "685ce159-0e0b-4d15-b407-9a00b183fa1c")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "R8")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "R22")
@@ -8457,7 +8657,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ffce74d3-12c3-423f-97c0-c5d7169c9904")
-		(property "Reference" "Q19"
+		(property "Reference" "Q9"
 			(at 224.79 134.6199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8555,6 +8755,12 @@
 			(uuid "8657161c-9c27-409a-9421-1bebad51bdc4")
 		)
 		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
+					(reference "Q9")
+					(unit 1)
+				)
+			)
 			(project "switchingcircuit"
 				(path "/68ad1eba-4656-42dc-b8d8-9d4c05a660f5"
 					(reference "Q19")
@@ -8568,5 +8774,4 @@
 			(page "1")
 		)
 	)
-	(embedded_fonts no)
 )
