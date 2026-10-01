@@ -669,7 +669,7 @@
         "uuid": "5994ccea-9772-4fca-b7c4-ed77d5189564"
       }
     ],
-    "used_designators": "D2,D11,#PWR27-28,#PWR36-39,#PWR42,#PWR51,Q1-2,A2,J19-21,#FLG7-9,C21,U2,U5",
+    "used_designators": "D2,D11,D13,#PWR27-28,#PWR36-39,#PWR42,#PWR51,#PWR81-83,Q1-2,Q10,A2,J19-21,R8,R40-41,#FLG7-9,C21,C24-25,U2,U5",
     "variants": []
   },
   "sheets": [
@@ -704,6 +704,10 @@
     [
       "3d91b569-5517-44fd-9597-1a74987dd528",
       "Logic converter, TFT"
+    ],
+    [
+      "cb4e82a0-ba5d-4e96-bbd8-8e26b979ebab",
+      "solenoid"
     ]
   ],
   "text_variables": {},
