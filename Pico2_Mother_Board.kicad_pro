@@ -603,42 +603,12 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
-        },
-        {
-          "group_by": false,
-          "label": "Sim.Pins",
-          "name": "Sim.Pins",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Sim.Type",
-          "name": "Sim.Type",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Sim.Device",
-          "name": "Sim.Device",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Description",
-          "name": "Description",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "#",
-          "name": "${ITEM_NUMBER}",
-          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "",
+      "name": "Default Editing",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -699,13 +669,17 @@
         "uuid": "5994ccea-9772-4fca-b7c4-ed77d5189564"
       }
     ],
-    "used_designators": "D1-11,#PWR1-76,Q1-11,A1-2,J1-21,R1-28,#FLG1-9,C1-21,U1-6,FB1,J_BNO1,J_VN1,TP1,PICO2\\-USB1,R_ACT1,R_LINK1,USB\\-ESD1,USBC\\-DEVICE1,Y1",
+    "used_designators": "D2,D11,D13,#PWR27-28,#PWR36-39,#PWR42,#PWR51,#PWR81-83,Q1-2,Q10,A2,J19-21,R8,R40-41,#FLG7-9,C21,C24-25,U2,U5",
     "variants": []
   },
   "sheets": [
     [
       "5994ccea-9772-4fca-b7c4-ed77d5189564",
       "Pico2_Mother_Board"
+    ],
+    [
+      "6768967f-055f-4429-b1a2-4c989fce1aff",
+      "Ethernet"
     ],
     [
       "c0572467-d5eb-4154-9564-4f345b769a8e",
@@ -730,6 +704,10 @@
     [
       "3d91b569-5517-44fd-9597-1a74987dd528",
       "Logic converter, TFT"
+    ],
+    [
+      "cb4e82a0-ba5d-4e96-bbd8-8e26b979ebab",
+      "solenoid"
     ]
   ],
   "text_variables": {},
