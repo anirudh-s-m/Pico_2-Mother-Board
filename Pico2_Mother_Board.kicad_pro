@@ -669,17 +669,13 @@
         "uuid": "5994ccea-9772-4fca-b7c4-ed77d5189564"
       }
     ],
-    "used_designators": "D2,D11,D13,#PWR27-28,#PWR36-39,#PWR42,#PWR51,#PWR81-83,Q1-2,Q10,A2,J19-21,R8,R40-41,#FLG7-9,C21,C24-25,U2,U5",
+    "used_designators": "D1-13,#PWR1-83,Q1-13,A1-2,J1-24,R1-32,R40-41,#FLG1-10,C1-25,U1-6,F1,FB1,J_BNO1,J_VN1,TP1,PICO2\\-USB1,R_ACT1,R_LINK1,USB\\-ESD1,USBC\\-DEVICE1,Y1",
     "variants": []
   },
   "sheets": [
     [
       "5994ccea-9772-4fca-b7c4-ed77d5189564",
       "Pico2_Mother_Board"
-    ],
-    [
-      "6768967f-055f-4429-b1a2-4c989fce1aff",
-      "Ethernet"
     ],
     [
       "c0572467-d5eb-4154-9564-4f345b769a8e",
