@@ -1663,6 +1663,16 @@
 	)
 	(wire
 		(pts
+			(xy 201.93 77.47) (xy 200.66 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81ab61d3-c760-43be-ba16-e41809fd569b")
+	)
+	(wire
+		(pts
 			(xy 152.4 77.47) (xy 152.4 82.55)
 		)
 		(stroke
@@ -1730,6 +1740,16 @@
 			(type default)
 		)
 		(uuid "f85fe9a8-4053-4b77-8edf-1ab18582e384")
+	)
+	(label "Get the footprint mapped properly here for the mosfets"
+		(at 128.27 138.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "376d13aa-1093-40ca-84d5-35c08b27b8ff")
 	)
 	(global_label "BATT1"
 		(shape input)
@@ -1829,7 +1849,7 @@
 	)
 	(global_label "BATT2"
 		(shape input)
-		(at 200.66 77.47 0)
+		(at 200.66 80.01 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1839,7 +1859,7 @@
 		)
 		(uuid "dff6e98d-b52e-40df-9cd5-76fb557e5bc1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 209.1485 77.47 0)
+			(at 209.1485 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2998,7 +3018,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 200.66 80.01 0)
+		(at 201.93 77.47 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3009,7 +3029,7 @@
 		(fields_autoplaced yes)
 		(uuid "9bf5985a-1a6f-47cb-a5f4-5981f710935a")
 		(property "Reference" "#PWR034"
-			(at 200.66 86.36 0)
+			(at 201.93 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3020,17 +3040,18 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 200.66 85.09 0)
+			(at 204.47 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 200.66 80.01 0)
+			(at 201.93 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3041,7 +3062,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 80.01 0)
+			(at 201.93 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3052,7 +3073,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 200.66 80.01 0)
+			(at 201.93 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

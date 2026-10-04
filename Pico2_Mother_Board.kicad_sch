@@ -5840,16 +5840,6 @@
 		)
 		(uuid "45c5f852-3575-4c98-8121-f47d253da19b")
 	)
-	(text "Solenoid\n"
-		(exclude_from_sim no)
-		(at 150.114 112.014 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-			)
-		)
-		(uuid "4a56a08b-3f5e-47ea-a24b-903247cc8ae2")
-	)
 	(text "BATTERY CHECKER(BCu)\n"
 		(exclude_from_sim no)
 		(at 217.17 45.466 0)
@@ -6009,10 +5999,6 @@
 	(no_connect
 		(at 156.21 119.38)
 		(uuid "7a5d3196-7840-42d6-b415-8e0a4f0b609f")
-	)
-	(no_connect
-		(at 156.21 111.76)
-		(uuid "7ac7c599-14a5-4fe6-9785-be7b25113f97")
 	)
 	(no_connect
 		(at 74.93 175.26)
@@ -6848,6 +6834,30 @@
 		(uuid "46791fd7-7662-4817-b3e9-6d48749a22e5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 109.0772 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "VALVE1_EN"
+		(shape input)
+		(at 156.21 111.76 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "46b9efd3-6974-4eb3-a5d7-315992fc33ab")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 143.1253 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

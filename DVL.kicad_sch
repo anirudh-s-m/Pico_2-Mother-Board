@@ -1471,6 +1471,16 @@
 		)
 		(uuid "db393120-6526-4d73-b18e-8d076066876c")
 	)
+	(label "datasheet check"
+		(at 180.34 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0fdfc8f9-bdc8-4143-b0ed-7772dc76ba95")
+	)
 	(global_label "DVL_TX"
 		(shape input)
 		(at 147.32 96.52 180)
@@ -1573,13 +1583,13 @@
 		(fields_autoplaced yes)
 		(effects
 			(font
-				(size 0.7 0.7)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "d1d1739d-1b7c-452c-a233-da6564c5cd5a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 197.2721 96.52 0)
+			(at 204.8546 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1621,13 +1631,13 @@
 		(fields_autoplaced yes)
 		(effects
 			(font
-				(size 0.7 0.7)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "f818cb7a-f00c-4644-ab65-c95b7ea01df9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 197.1054 106.68 0)
+			(at 204.5522 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1811,17 +1821,17 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.75 0.75)
+					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Value" "0.1u"
-			(at 189.738 85.598 90)
+			(at 191.008 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.75 0.75)
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -2430,7 +2440,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.75 0.75)
+					(size 1.27 1.27)
 				)
 			)
 		)

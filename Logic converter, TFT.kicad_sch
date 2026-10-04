@@ -1083,6 +1083,16 @@
 		)
 		(uuid "ff581fe9-a1aa-419e-819a-3e723d233358")
 	)
+	(label "??"
+		(at 143.51 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4280d95a-11a8-43a2-a1c5-12089289cacb")
+	)
 	(global_label "ARDUINO_TX"
 		(shape input)
 		(at 184.15 97.79 0)
@@ -1275,7 +1285,7 @@
 			)
 		)
 	)
-	(global_label "3V3_VDD"
+	(global_label "3V3"
 		(shape input)
 		(at 135.89 80.01 90)
 		(fields_autoplaced yes)
@@ -1287,7 +1297,7 @@
 		)
 		(uuid "a311ff32-aec1-4fac-a466-58d099b02496")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 135.89 72.152 90)
+			(at 135.89 75.4091 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
