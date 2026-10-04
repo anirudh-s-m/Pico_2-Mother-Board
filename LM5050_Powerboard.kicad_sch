@@ -1731,7 +1731,7 @@
 		)
 		(uuid "f85fe9a8-4053-4b77-8edf-1ab18582e384")
 	)
-	(global_label "Pin1"
+	(global_label "BATT1"
 		(shape input)
 		(at 114.3 77.47 180)
 		(fields_autoplaced yes)
@@ -1741,9 +1741,9 @@
 			)
 			(justify right)
 		)
-		(uuid "9523e462-d0da-4ae0-a46f-377bc2f72e1a")
+		(uuid "0b0da549-7e88-46f3-923e-d4cf37c1f170")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 107.0815 77.47 0)
+			(at 105.8115 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1755,7 +1755,31 @@
 			)
 		)
 	)
-	(global_label "Pin2"
+	(global_label "BATT1"
+		(shape input)
+		(at 82.55 76.2 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1f12353a-e57f-4112-b875-8f1a00cf7ef1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 74.0615 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "BATT2"
 		(shape input)
 		(at 176.53 77.47 0)
 		(fields_autoplaced yes)
@@ -1765,9 +1789,9 @@
 			)
 			(justify left)
 		)
-		(uuid "c4defe28-04d0-462d-97b1-d9c0d3a49ff9")
+		(uuid "66d43e59-6c21-4c23-a28a-6ec3bbec7fd6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 183.7485 77.47 0)
+			(at 185.0185 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1779,9 +1803,9 @@
 			)
 		)
 	)
-	(global_label "Pin1"
+	(global_label "BATTERY+"
 		(shape input)
-		(at 82.55 76.2 180)
+		(at 142.24 105.41 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1789,9 +1813,9 @@
 			)
 			(justify right)
 		)
-		(uuid "d84b516a-e2b0-4e92-b7ea-9f51c7a1e98d")
+		(uuid "a85af50f-da48-425e-9683-421722af8a49")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 75.3315 76.2 0)
+			(at 129.881 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1803,7 +1827,7 @@
 			)
 		)
 	)
-	(global_label "Pin2"
+	(global_label "BATT2"
 		(shape input)
 		(at 200.66 77.47 0)
 		(fields_autoplaced yes)
@@ -1815,7 +1839,7 @@
 		)
 		(uuid "dff6e98d-b52e-40df-9cd5-76fb557e5bc1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 207.8785 77.47 0)
+			(at 209.1485 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
