@@ -699,13 +699,17 @@
         "uuid": "5994ccea-9772-4fca-b7c4-ed77d5189564"
       }
     ],
-    "used_designators": "#PWR44,#PWR48,J24,SW1",
+    "used_designators": "U7-8,#PWR17-22,C18-20,J10,R2,R8-11,R13",
     "variants": []
   },
   "sheets": [
     [
       "5994ccea-9772-4fca-b7c4-ed77d5189564",
       "Pico2_Mother_Board"
+    ],
+    [
+      "b0ce26a1-5aa5-4543-a83f-00b539df4722",
+      "SD_Card"
     ],
     [
       "c0572467-d5eb-4154-9564-4f345b769a8e",
