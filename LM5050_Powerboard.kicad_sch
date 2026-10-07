@@ -1741,16 +1741,6 @@
 		)
 		(uuid "f85fe9a8-4053-4b77-8edf-1ab18582e384")
 	)
-	(label "Get the footprint mapped properly here for the mosfets"
-		(at 128.27 138.43 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "376d13aa-1093-40ca-84d5-35c08b27b8ff")
-	)
 	(global_label "BATT1"
 		(shape input)
 		(at 114.3 77.47 180)

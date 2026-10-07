@@ -1083,29 +1083,19 @@
 		)
 		(uuid "ff581fe9-a1aa-419e-819a-3e723d233358")
 	)
-	(label "??"
-		(at 143.51 74.93 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4280d95a-11a8-43a2-a1c5-12089289cacb")
-	)
 	(global_label "ARDUINO_TX"
 		(shape input)
 		(at 184.15 97.79 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "07ffaae6-9649-40cf-ad50-9174f5740945")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 194.3225 97.79 0)
+			(at 198.5048 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1117,19 +1107,43 @@
 			)
 		)
 	)
-	(global_label "3V3_VDD"
+	(global_label "5V_IN"
+		(shape input)
+		(at 140.97 80.01 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "09d8f044-3e74-4918-aaea-d63a3871e51e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 140.97 71.8238 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "3V3"
 		(shape input)
 		(at 128.27 88.9 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 1.27 1.27)
 			)
 			(justify right)
 		)
 		(uuid "0f62189e-b6e4-40b4-97ad-0a2d0cf25dea")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 120.412 88.9 0)
+			(at 121.7772 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1141,43 +1155,19 @@
 			)
 		)
 	)
-	(global_label "VBUS"
-		(shape input)
-		(at 140.97 80.01 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 0.9 0.9)
-			)
-			(justify left)
-		)
-		(uuid "2c0210d2-368e-4202-b029-7145a41430ef")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 140.97 74.4233 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "PICO_TX"
 		(shape input)
 		(at 128.27 93.98 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 1.27 1.27)
 			)
 			(justify right)
 		)
 		(uuid "324959e5-2a01-4bd7-b2e3-2b80bd8ad92a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 120.7547 93.98 0)
+			(at 117.6648 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1195,13 +1185,13 @@
 		(fields_autoplaced yes)
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "3afe0d73-249b-4c7d-8cbf-c459cfec9748")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 194.5368 95.25 0)
+			(at 198.8072 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1213,19 +1203,19 @@
 			)
 		)
 	)
-	(global_label "VBUS"
+	(global_label "5V_IN"
 		(shape input)
 		(at 184.15 90.17 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "47bf72a6-651f-44fc-9fff-5b55bf595447")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 189.7367 90.17 0)
+			(at 192.3362 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1243,13 +1233,13 @@
 		(fields_autoplaced yes)
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "812aa065-540f-4efd-9ab1-007dbf03a39c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 158.7625 99.06 0)
+			(at 162.9448 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1267,13 +1257,13 @@
 		(fields_autoplaced yes)
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 1.27 1.27)
 			)
 			(justify right)
 		)
 		(uuid "813370a3-c7b7-472a-bc31-1a371f953f06")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 120.5404 99.06 0)
+			(at 117.3624 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1291,13 +1281,13 @@
 		(fields_autoplaced yes)
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "a311ff32-aec1-4fac-a466-58d099b02496")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 135.89 75.4091 90)
+			(at 135.89 73.5172 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1315,13 +1305,13 @@
 		(fields_autoplaced yes)
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "f6b5104c-d6c8-4ba1-a9c6-6682f4550f6a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 158.9768 93.98 0)
+			(at 163.2472 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -958,7 +958,7 @@
 			)
 		)
 	)
-	(global_label "SD_DISPLAY_MOSI"
+	(global_label "SD_MOSI"
 		(shape input)
 		(at 110.49 100.33 180)
 		(fields_autoplaced yes)
@@ -970,7 +970,7 @@
 		)
 		(uuid "32ba8310-7cea-4dc4-a0a7-acb22a67a954")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 90.9343 100.33 0)
+			(at 99.4615 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1150,7 +1150,7 @@
 			)
 		)
 	)
-	(global_label "SD_DISPLAY_MISO"
+	(global_label "SD_MISO"
 		(shape input)
 		(at 97.79 110.49 180)
 		(fields_autoplaced yes)
@@ -1162,7 +1162,7 @@
 		)
 		(uuid "d0320f1f-db27-44b1-80dd-bc4d61a31b82")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 78.2343 110.49 0)
+			(at 86.7615 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1174,7 +1174,7 @@
 			)
 		)
 	)
-	(global_label "SD_DISPLAY_CLK"
+	(global_label "SD_SCK"
 		(shape input)
 		(at 144.78 105.41 180)
 		(fields_autoplaced yes)
@@ -1186,7 +1186,7 @@
 		)
 		(uuid "ecca4bd0-1a8f-4828-9988-3ed0a26b9574")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 126.2524 105.41 0)
+			(at 134.5982 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
