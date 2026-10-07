@@ -1481,6 +1481,30 @@
 		)
 		(uuid "0fdfc8f9-bdc8-4143-b0ed-7772dc76ba95")
 	)
+	(global_label "3V3"
+		(shape input)
+		(at 130.81 88.9 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "00217760-4de3-4e24-8008-b07bc7c73411")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 130.81 82.4072 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "DVL_TX"
 		(shape input)
 		(at 147.32 96.52 180)
@@ -2288,6 +2312,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 130.81 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "92436bfb-7b31-461c-be91-fed378c92244")
+		(property "Reference" "#PWR062"
+			(at 130.81 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 130.81 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 130.81 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 130.81 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "20c981ed-9c98-4094-9ed1-8bcad7e299dc")
+		)
+		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/38022369-e1fe-4430-be23-b9dd31bcbcae"
+					(reference "#PWR062")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Interface_UART:MAX3232")
 		(at 167.64 93.98 0)
 		(unit 1)
@@ -2484,6 +2586,88 @@
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/38022369-e1fe-4430-be23-b9dd31bcbcae"
 					(reference "#PWR050")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 130.81 92.71 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eb4a11fc-6834-4f0b-abeb-aa61d0d2ef36")
+		(property "Reference" "C22"
+			(at 134.62 91.4399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100nF"
+			(at 134.62 93.9799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 129.8448 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 130.81 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "51e654c1-dc41-4885-8538-16ce6cc1aa40")
+		)
+		(pin "2"
+			(uuid "75d0939e-fc09-41f1-b8fe-dbadd9b1f884")
+		)
+		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/38022369-e1fe-4430-be23-b9dd31bcbcae"
+					(reference "C22")
 					(unit 1)
 				)
 			)

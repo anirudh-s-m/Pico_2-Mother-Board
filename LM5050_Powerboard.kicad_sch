@@ -1823,7 +1823,7 @@
 			)
 		)
 	)
-	(global_label "BATTERY+"
+	(global_label "VBAT_RAW"
 		(shape input)
 		(at 142.24 105.41 180)
 		(fields_autoplaced yes)
@@ -1835,7 +1835,7 @@
 		)
 		(uuid "a85af50f-da48-425e-9683-421722af8a49")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 129.881 105.41 0)
+			(at 130.0624 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
