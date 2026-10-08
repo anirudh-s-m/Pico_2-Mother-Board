@@ -227,129 +227,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:TestPoint"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.762)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "TP"
-				(at 0 6.858 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TestPoint"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "test point"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "test point tp"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Pin* Test*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TestPoint_0_1"
-				(circle
-					(center 0 3.302)
-					(radius 0.762)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "TestPoint_1_1"
-				(pin passive line
-					(at 0 0 90)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -1384,10 +1261,6 @@
 		(uuid "8915c261-5274-4cf4-a6ae-3f4f41b90e0b")
 	)
 	(no_connect
-		(at 147.32 101.6)
-		(uuid "afc9d8f1-47df-4b19-8f30-0e880f99526e")
-	)
-	(no_connect
 		(at 147.32 111.76)
 		(uuid "ca38f003-888a-4235-b30c-fe54f64aa303")
 	)
@@ -1430,6 +1303,16 @@
 			(type default)
 		)
 		(uuid "7606ffdd-f460-4521-9199-7fbf8836259e")
+	)
+	(wire
+		(pts
+			(xy 134.62 101.6) (xy 147.32 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b937c12-9182-41e4-a102-a6787ce4f1de")
 	)
 	(wire
 		(pts
@@ -1511,13 +1394,13 @@
 		(fields_autoplaced yes)
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 1.27 1.27)
 			)
 			(justify right)
 		)
 		(uuid "0b060c77-7cea-4790-a681-ac5557eff09d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 140.5762 96.52 0)
+			(at 137.8034 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1535,13 +1418,13 @@
 		(fields_autoplaced yes)
 		(effects
 			(font
-				(size 0.7 0.7)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "29ee2eb5-541b-4fb6-a9e8-543c83ca9b57")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 122.1754 74.93 0)
+			(at 129.6222 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1559,13 +1442,13 @@
 		(fields_autoplaced yes)
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 1.27 1.27)
 			)
 			(justify right)
 		)
 		(uuid "378dfb19-a3f5-4670-b7c4-0d1666277274")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 140.3619 106.68 0)
+			(at 137.501 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1583,13 +1466,13 @@
 		(fields_autoplaced yes)
 		(effects
 			(font
-				(size 0.7 0.7)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "85ab06e7-9f0d-467a-834f-fe1a0ad1faa1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 122.3421 72.39 0)
+			(at 129.9246 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1751,8 +1634,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 187.96 96.52 0)
+		(lib_id "power:GND")
+		(at 134.62 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1760,31 +1643,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "1fe8a3e7-fe58-4ff8-b291-a3ed92874a29")
-		(property "Reference" "TP1"
-			(at 184.912 98.298 0)
+		(fields_autoplaced yes)
+		(uuid "21193332-49cc-494e-b437-58e8500ac89a")
+		(property "Reference" "#PWR063"
+			(at 134.62 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "TestPoint"
-			(at 188.976 98.298 0)
+		(property "Value" "GND"
+			(at 134.62 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Plated_Hole_D2.0mm"
-			(at 193.04 96.52 0)
+		(property "Footprint" ""
+			(at 134.62 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1795,7 +1678,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 96.52 0)
+			(at 134.62 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1805,8 +1688,8 @@
 				)
 			)
 		)
-		(property "Description" "test point"
-			(at 187.96 96.52 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 134.62 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1817,12 +1700,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "6911ba8b-e021-402a-8b80-961ce5ef74b5")
+			(uuid "e0a0ba31-0c1a-4269-812d-1c2fde6c9879")
 		)
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/38022369-e1fe-4430-be23-b9dd31bcbcae"
-					(reference "TP1")
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)

@@ -834,6 +834,14 @@
 		(color 0 0 0 0)
 		(uuid "f4d73e89-25ce-4ec5-842f-14d66ca951d0")
 	)
+	(no_connect
+		(at 144.78 118.11)
+		(uuid "0bbe5a6f-a51c-4d1e-8381-608086989f51")
+	)
+	(no_connect
+		(at 144.78 115.57)
+		(uuid "6bf6b12d-c8f5-4d9f-95b0-5e47f8ffab3d")
+	)
 	(wire
 		(pts
 			(xy 119.38 97.79) (xy 121.92 97.79)
