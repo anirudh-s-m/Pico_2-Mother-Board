@@ -1022,22 +1022,10 @@
 		)
 	)
 	(junction
-		(at 128.27 73.66)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c9a3a14f-d42a-418d-a98d-af6487a2fa59")
-	)
-	(junction
 		(at 151.13 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cfc9f500-4a0b-426b-84d5-93dfefe50b9f")
-	)
-	(junction
-		(at 116.84 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ec0d14c8-4da7-465a-b798-f9d5f0aef7cf")
 	)
 	(no_connect
 		(at 168.91 93.98)
@@ -1093,26 +1081,6 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 57.15) (xy 128.27 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "338a9b1e-893e-4337-a566-bfe3a3d23949")
-	)
-	(wire
-		(pts
-			(xy 128.27 64.77) (xy 128.27 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3fe9de65-b378-4e8e-a27d-32ba0919699b")
-	)
-	(wire
-		(pts
 			(xy 168.91 62.23) (xy 168.91 63.5)
 		)
 		(stroke
@@ -1120,16 +1088,6 @@
 			(type default)
 		)
 		(uuid "46ef7181-23e4-4585-a873-a1652275c066")
-	)
-	(wire
-		(pts
-			(xy 114.3 76.2) (xy 116.84 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4ef622bc-32d5-433f-aa45-9a7bcc6916bf")
 	)
 	(wire
 		(pts
@@ -1163,36 +1121,6 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 64.77) (xy 116.84 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8697ff4e-9222-4e39-b5fe-d62c6a99aa23")
-	)
-	(wire
-		(pts
-			(xy 128.27 73.66) (xy 133.35 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "87eeadb9-49cd-4306-a8a4-9b9ca85a9237")
-	)
-	(wire
-		(pts
-			(xy 125.73 73.66) (xy 128.27 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "93afb7e1-7bd1-4ede-9ad5-8dd0afa2ade6")
-	)
-	(wire
-		(pts
 			(xy 111.76 78.74) (xy 133.35 78.74)
 		)
 		(stroke
@@ -1220,26 +1148,6 @@
 			(type default)
 		)
 		(uuid "d478aa31-ca29-4d5f-94de-5815ec28627d")
-	)
-	(wire
-		(pts
-			(xy 116.84 76.2) (xy 133.35 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e1baed0c-5d60-4fb8-b4e8-502d1a063a56")
-	)
-	(wire
-		(pts
-			(xy 116.84 57.15) (xy 116.84 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f8d39a99-2d67-4f46-bfe8-65af986cf396")
 	)
 	(global_label "ESC6_PWM"
 		(shape input)
@@ -1289,30 +1197,6 @@
 			)
 		)
 	)
-	(global_label "3V3"
-		(shape input)
-		(at 116.84 53.34 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "202bb808-4e3f-441e-bd4b-a60e0db482dc")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 116.84 46.8472 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "ESC1_PWM"
 		(shape input)
 		(at 168.91 73.66 0)
@@ -1339,7 +1223,7 @@
 	)
 	(global_label "I2C1_SDA"
 		(shape input)
-		(at 114.3 76.2 180)
+		(at 133.35 76.2 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1349,7 +1233,7 @@
 		)
 		(uuid "6755e459-1472-489d-b355-2d70992db0f4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 102.4853 76.2 0)
+			(at 121.5353 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1433,30 +1317,6 @@
 			)
 		)
 	)
-	(global_label "3V3"
-		(shape input)
-		(at 128.27 53.34 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "cc980e5e-0324-4188-aa72-66c26856f930")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 128.27 46.8472 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "ESC5_PWM"
 		(shape input)
 		(at 168.91 83.82 0)
@@ -1483,7 +1343,7 @@
 	)
 	(global_label "I2C1_SCL"
 		(shape input)
-		(at 125.73 73.66 180)
+		(at 133.35 73.66 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1493,7 +1353,7 @@
 		)
 		(uuid "dbdf4108-c755-41cf-8dba-cd1a54ec85e1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 113.9758 73.66 0)
+			(at 121.5958 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1946,85 +1806,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 128.27 60.96 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "894c74a4-84e0-48eb-8aa4-2ec3c51bdc79")
-		(property "Reference" "R402"
-			(at 130.81 60.198 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "2.2k"
-			(at 133.35 60.198 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 130.048 60.96 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 128.27 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 128.27 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "3c9fb2e6-66fd-4221-84d3-53414dc90eef")
-		)
-		(pin "1"
-			(uuid "55c923a6-6586-4b6e-87dc-d1bbbd24b1ac")
-		)
-		(instances
-			(project "Pico2_Mother_Board"
-				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/be82c186-7a8b-4804-8fbf-bc44e669c81d"
-					(reference "R402")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 133.35 109.22 270)
 		(unit 1)
@@ -2417,85 +2198,6 @@
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/be82c186-7a8b-4804-8fbf-bc44e669c81d"
 					(reference "#PWR0408")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 116.84 60.96 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a153b309-98b3-4ec4-8910-e155725ff46b")
-		(property "Reference" "R401"
-			(at 119.38 60.198 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "2.2k"
-			(at 121.92 60.198 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 118.618 60.96 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 116.84 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 116.84 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "e56d6373-008a-4168-acb1-76e5f2c62bdc")
-		)
-		(pin "1"
-			(uuid "dbb2545e-a9ae-4fec-8b9e-5ea85c9a65e7")
-		)
-		(instances
-			(project "Pico2_Mother_Board"
-				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/be82c186-7a8b-4804-8fbf-bc44e669c81d"
-					(reference "R401")
 					(unit 1)
 				)
 			)

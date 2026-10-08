@@ -2257,7 +2257,7 @@
 				)
 			)
 		)
-		(property "Value" "Q_NMOS_DSG"
+		(property "Value" "IRFS7730-7PPBF"
 			(at 160.02 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2830,7 +2830,7 @@
 				)
 			)
 		)
-		(property "Value" "Q_NMOS_DSG"
+		(property "Value" "IRFS7730-7PPBF"
 			(at 130.81 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
