@@ -1626,6 +1626,16 @@
 	)
 	(wire
 		(pts
+			(xy 200.66 80.01) (xy 203.2 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c1179ac-6195-4ea3-94ad-c6268ae836ae")
+	)
+	(wire
+		(pts
 			(xy 165.1 77.47) (xy 167.64 77.47)
 		)
 		(stroke
@@ -1713,6 +1723,16 @@
 			(type default)
 		)
 		(uuid "4d5ae2cc-17dd-454f-bbd2-5488a232c157")
+	)
+	(wire
+		(pts
+			(xy 80.01 76.2) (xy 82.55 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e889a6f-b305-4a82-8c49-5245e4ceec53")
 	)
 	(wire
 		(pts
@@ -1914,7 +1934,7 @@
 	)
 	(global_label "BATT1"
 		(shape input)
-		(at 82.55 76.2 180)
+		(at 80.01 76.2 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1924,7 +1944,7 @@
 		)
 		(uuid "1f12353a-e57f-4112-b875-8f1a00cf7ef1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 74.0615 76.2 0)
+			(at 71.5215 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2010,7 +2030,7 @@
 	)
 	(global_label "BATT2"
 		(shape input)
-		(at 200.66 80.01 0)
+		(at 203.2 80.01 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2020,7 +2040,7 @@
 		)
 		(uuid "dff6e98d-b52e-40df-9cd5-76fb557e5bc1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 209.1485 80.01 0)
+			(at 211.6885 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2068,7 +2088,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "03d85e1c-06f4-4cca-b5d7-0275d17243be")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR0207"
 			(at 160.02 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -2128,7 +2148,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/f0952104-0ed5-4979-99b6-8efe532fd3db"
-					(reference "#PWR032")
+					(reference "#PWR0207")
 					(unit 1)
 				)
 			)
@@ -2146,7 +2166,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0d8ff04a-3c54-4872-bc7d-a2c486af074d")
-		(property "Reference" "J17"
+		(property "Reference" "J203"
 			(at 149.86 131.4449 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2210,7 +2230,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/f0952104-0ed5-4979-99b6-8efe532fd3db"
-					(reference "J17")
+					(reference "J203")
 					(unit 1)
 				)
 			)
@@ -2227,7 +2247,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1e0f6318-6012-4a83-b04a-a38ccd6ee956")
-		(property "Reference" "Q12"
+		(property "Reference" "Q202"
 			(at 160.02 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2292,7 +2312,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/f0952104-0ed5-4979-99b6-8efe532fd3db"
-					(reference "Q12")
+					(reference "Q202")
 					(unit 1)
 				)
 			)
@@ -2310,7 +2330,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "276e22e4-39e0-4915-9236-a6ec2e37d9c3")
-		(property "Reference" "U2"
+		(property "Reference" "U202"
 			(at 157.8767 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2386,7 +2406,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/f0952104-0ed5-4979-99b6-8efe532fd3db"
-					(reference "U2")
+					(reference "U202")
 					(unit 1)
 				)
 			)
@@ -2404,7 +2424,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3de34323-1138-4b26-89b6-3e7691d79dee")
-		(property "Reference" "J16"
+		(property "Reference" "J201"
 			(at 88.9 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2468,7 +2488,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/f0952104-0ed5-4979-99b6-8efe532fd3db"
-					(reference "J16")
+					(reference "J201")
 					(unit 1)
 				)
 			)
@@ -2486,7 +2506,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "42d6367f-18f9-42aa-9745-76a3146c4ba5")
-		(property "Reference" "#FLG06"
+		(property "Reference" "#FLG0202"
 			(at 173.99 75.565 0)
 			(hide yes)
 			(show_name no)
@@ -2546,7 +2566,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/f0952104-0ed5-4979-99b6-8efe532fd3db"
-					(reference "#FLG06")
+					(reference "#FLG0202")
 					(unit 1)
 				)
 			)
@@ -2564,7 +2584,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "43112ceb-e3c4-4d5c-9812-99c47fe6a85a")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR0205"
 			(at 114.3 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -2624,7 +2644,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/f0952104-0ed5-4979-99b6-8efe532fd3db"
-					(reference "#PWR028")
+					(reference "#PWR0205")
 					(unit 1)
 				)
 			)
@@ -2642,7 +2662,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5189c9c0-8676-49d0-86e2-d8941d6f6acf")
-		(property "Reference" "TP8"
+		(property "Reference" "TP201"
 			(at 93.98 91.9479 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2703,7 +2723,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/f0952104-0ed5-4979-99b6-8efe532fd3db"
-					(reference "TP8")
+					(reference "TP201")
 					(unit 1)
 				)
 			)
@@ -2721,7 +2741,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5bb19a68-b8a8-4dfc-afc3-ab47bce60ecb")
-		(property "Reference" "TP9"
+		(property "Reference" "TP202"
 			(at 201.93 93.2179 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2782,7 +2802,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/f0952104-0ed5-4979-99b6-8efe532fd3db"
-					(reference "TP9")
+					(reference "TP202")
 					(unit 1)
 				)
 			)
@@ -2800,7 +2820,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6131737c-ecd4-4e58-92c6-794e95563abc")
-		(property "Reference" "Q11"
+		(property "Reference" "Q201"
 			(at 130.81 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2865,7 +2885,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/f0952104-0ed5-4979-99b6-8efe532fd3db"
-					(reference "Q11")
+					(reference "Q201")
 					(unit 1)
 				)
 			)
@@ -2883,7 +2903,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "63d5cc37-8390-4285-9097-48095aeb5bfd")
-		(property "Reference" "#FLG05"
+		(property "Reference" "#FLG0201"
 			(at 116.84 75.565 0)
 			(hide yes)
 			(show_name no)
@@ -2943,7 +2963,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/f0952104-0ed5-4979-99b6-8efe532fd3db"
-					(reference "#FLG05")
+					(reference "#FLG0201")
 					(unit 1)
 				)
 			)
@@ -2961,7 +2981,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "64be92a2-20b5-44ec-b392-c62edb667835")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR0201"
 			(at 144.78 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -3021,7 +3041,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/f0952104-0ed5-4979-99b6-8efe532fd3db"
-					(reference "#PWR030")
+					(reference "#PWR0201")
 					(unit 1)
 				)
 			)
@@ -3039,7 +3059,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "719df383-50cf-4f20-98c6-bc0c8002125c")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR0208"
 			(at 148.59 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -3099,7 +3119,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/f0952104-0ed5-4979-99b6-8efe532fd3db"
-					(reference "#PWR031")
+					(reference "#PWR0208")
 					(unit 1)
 				)
 			)
@@ -3117,7 +3137,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "784deed4-1d08-461d-a295-8352d3daac40")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR0203"
 			(at 82.55 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -3177,7 +3197,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/f0952104-0ed5-4979-99b6-8efe532fd3db"
-					(reference "#PWR027")
+					(reference "#PWR0203")
 					(unit 1)
 				)
 			)
@@ -3195,7 +3215,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7bd43257-6537-475f-acf2-1b3b96874987")
-		(property "Reference" "U1"
+		(property "Reference" "U201"
 			(at 132.9533 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3271,7 +3291,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/f0952104-0ed5-4979-99b6-8efe532fd3db"
-					(reference "U1")
+					(reference "U201")
 					(unit 1)
 				)
 			)
@@ -3289,7 +3309,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "85591a3c-f413-4690-a3e0-2f4879552325")
-		(property "Reference" "C9"
+		(property "Reference" "C201"
 			(at 148.59 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3353,7 +3373,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/f0952104-0ed5-4979-99b6-8efe532fd3db"
-					(reference "C9")
+					(reference "C201")
 					(unit 1)
 				)
 			)
@@ -3371,7 +3391,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9bf5985a-1a6f-47cb-a5f4-5981f710935a")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR0202"
 			(at 201.93 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -3432,7 +3452,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/f0952104-0ed5-4979-99b6-8efe532fd3db"
-					(reference "#PWR034")
+					(reference "#PWR0202")
 					(unit 1)
 				)
 			)
@@ -3451,7 +3471,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a07e66cf-5c5d-4283-9eea-e3aa8feccbe9")
-		(property "Reference" "D12"
+		(property "Reference" "D201"
 			(at 173.99 79.6924 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3515,7 +3535,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/f0952104-0ed5-4979-99b6-8efe532fd3db"
-					(reference "D12")
+					(reference "D201")
 					(unit 1)
 				)
 			)
@@ -3533,7 +3553,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a62ac50d-7ce4-476f-b0e0-9eb174284c6a")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR0206"
 			(at 130.81 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -3593,7 +3613,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/f0952104-0ed5-4979-99b6-8efe532fd3db"
-					(reference "#PWR029")
+					(reference "#PWR0206")
 					(unit 1)
 				)
 			)
@@ -3611,7 +3631,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bab6da57-9ed8-4786-9058-46d870983803")
-		(property "Reference" "D11"
+		(property "Reference" "D202"
 			(at 116.84 80.9624 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3675,7 +3695,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/f0952104-0ed5-4979-99b6-8efe532fd3db"
-					(reference "D11")
+					(reference "D202")
 					(unit 1)
 				)
 			)
@@ -3693,7 +3713,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dc79e693-ad77-4719-ab18-1baebe9c620f")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR0204"
 			(at 176.53 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -3753,7 +3773,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/f0952104-0ed5-4979-99b6-8efe532fd3db"
-					(reference "#PWR033")
+					(reference "#PWR0204")
 					(unit 1)
 				)
 			)
@@ -3771,7 +3791,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ead58116-9a1f-40d7-a2fe-fd035a648b7d")
-		(property "Reference" "J18"
+		(property "Reference" "J202"
 			(at 196.215 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3833,7 +3853,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/f0952104-0ed5-4979-99b6-8efe532fd3db"
-					(reference "J18")
+					(reference "J202")
 					(unit 1)
 				)
 			)
