@@ -1,0 +1,18 @@
+.BVR-Z-R0005-1.0 :1 ;Isabellenhutte 0.5m, 4026 SMD Resistor +/-1% 5W - BVR-Z-R0005-1.0
+BVRZR000510
+*STM R
+*NGS
+*PLB 1="1" 2="2" 3="3" 4="4"
+*MXP 4
+*DFN BVR-Z-R0005-1.0
+~!Manufacturer_Name (Isabellenhutte)
+~!Manufacturer_Part_Number (BVR-Z-R0005-1.0)
+~!Mouser Part Number (-)
+~!Mouser Price/Stock (-)
+~!Arrow Part Number (-)
+~!Arrow Price/Stock (-)
+~!Link Datasheet (https://www.isabellenhuetteusa.com/wp-content/uploads/2020/05/BVR.pdf)
+~!Height (3.02mm)
+~!3D_Model (BVR-Z-R0005-1.0)
+BVR-Z-R0005-1.0
+1.1!U 2.1!U 3.1!U 4.1!U 

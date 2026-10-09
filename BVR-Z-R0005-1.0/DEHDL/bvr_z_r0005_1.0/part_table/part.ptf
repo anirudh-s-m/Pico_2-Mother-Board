@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'BVR_Z_R0005_1.0'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Isabellenhutte", "BVR-Z-R0005-1.0" (!) = "", "BVRZR000510", "Other", "", "", "", "", "Isabellenhutte 0.5m, 4026 SMD Resistor +/-1% 5W - BVR-Z-R0005-1.0", "https://www.isabellenhuetteusa.com/wp-content/uploads/2020/05/BVR.pdf", "3.02 mm"
+END_PART
+
+END.

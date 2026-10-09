@@ -1020,7 +1020,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transistor_FET:Q_NMOS_DSG"
+		(symbol "Tiburon:IRFS7730-7P"
 			(pin_names
 				(offset 0)
 				(hide yes)
@@ -1041,7 +1041,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "Q_NMOS_DSG"
+			(property "Value" "IRFS7730-7P"
 				(at 5.08 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1052,7 +1052,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "IRFS7730-7PPBF:DPAK127P1524X483-8N"
 				(at 5.08 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1074,7 +1074,7 @@
 					)
 				)
 			)
-			(property "Description" "N-MOSFET transistor, drain/source/gate"
+			(property "Description" "N-MOSFET 75 V 240 A, D2PAK-7"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1096,7 +1096,7 @@
 					)
 				)
 			)
-			(symbol "Q_NMOS_DSG_0_1"
+			(symbol "IRFS7730-7P_0_1"
 				(polyline
 					(pts
 						(xy 0.254 1.905) (xy 0.254 -1.905)
@@ -1263,11 +1263,11 @@
 					)
 				)
 			)
-			(symbol "Q_NMOS_DSG_1_1"
-				(pin passive line
-					(at 2.54 5.08 270)
+			(symbol "IRFS7730-7P_1_1"
+				(pin input line
+					(at -5.08 0 0)
 					(length 2.54)
-					(name "D"
+					(name "G"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1300,10 +1300,11 @@
 						)
 					)
 				)
-				(pin input line
-					(at -5.08 0 0)
+				(pin passive line
+					(at 2.54 -5.08 90)
 					(length 2.54)
-					(name "G"
+					(hide yes)
+					(name "S"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1311,6 +1312,100 @@
 						)
 					)
 					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(hide yes)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(hide yes)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(hide yes)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(hide yes)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2077,6 +2172,104 @@
 		)
 	)
 	(symbol
+		(lib_id "Tiburon:IRFS7730-7P")
+		(at 130.81 80.01 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "014ac33c-22b2-4996-a720-cca133b9e2cc")
+		(property "Reference" "Q202"
+			(at 130.81 71.12 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "IRFS7730-7P"
+			(at 130.81 73.66 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "IRFS7730-7PPBF:DPAK127P1524X483-8N"
+			(at 133.35 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "N-MOSFET 75 V 240 A, D2PAK-7"
+			(at 130.81 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "2539abb4-97ae-4987-bc63-594bc0bc6c1c")
+		)
+		(pin "1"
+			(uuid "68867ffd-6741-40fa-bffe-98881c98bb66")
+		)
+		(pin "7"
+			(uuid "7d190256-57a8-4b2a-864c-5b82c5e6b708")
+		)
+		(pin "4"
+			(uuid "1673ac5d-c8fc-44d8-988f-8fefc89ae5f0")
+		)
+		(pin "3"
+			(uuid "ed57fd43-add4-47ef-adde-513a9dd60bf3")
+		)
+		(pin "8"
+			(uuid "ae60e067-753b-45f4-b14a-ba55af72e873")
+		)
+		(pin "6"
+			(uuid "bfa8f28f-e54b-447f-bd34-2f85158a26b5")
+		)
+		(pin "2"
+			(uuid "05272845-75f5-4cae-9d71-03def32c73ee")
+		)
+		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/f0952104-0ed5-4979-99b6-8efe532fd3db"
+					(reference "Q202")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 160.02 105.41 0)
 		(unit 1)
@@ -2231,88 +2424,6 @@
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/f0952104-0ed5-4979-99b6-8efe532fd3db"
 					(reference "J203")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_FET:Q_NMOS_DSG")
-		(at 160.02 80.01 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1e0f6318-6012-4a83-b04a-a38ccd6ee956")
-		(property "Reference" "Q202"
-			(at 160.02 71.12 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "IRFS7730-7PPBF"
-			(at 160.02 73.66 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "IRFS7730-7PPBF:DPAK127P1524X483-8N"
-			(at 157.48 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 160.02 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "N-MOSFET transistor, drain/source/gate"
-			(at 160.02 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bb48845a-cb13-440f-a1cf-a614443af87d")
-		)
-		(pin "3"
-			(uuid "30b59f93-5fdc-40d5-897a-6858d39cb46e")
-		)
-		(pin "2"
-			(uuid "586d544c-bb09-4e4d-a15a-cee1f29d547c")
-		)
-		(instances
-			(project "Pico2_Mother_Board"
-				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/f0952104-0ed5-4979-99b6-8efe532fd3db"
-					(reference "Q202")
 					(unit 1)
 				)
 			)
@@ -2684,7 +2795,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
 			(at 96.52 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -2763,7 +2874,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
 			(at 204.47 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -2803,89 +2914,6 @@
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/f0952104-0ed5-4979-99b6-8efe532fd3db"
 					(reference "TP202")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_FET:Q_NMOS_DSG")
-		(at 130.81 80.01 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6131737c-ecd4-4e58-92c6-794e95563abc")
-		(property "Reference" "Q201"
-			(at 130.81 71.12 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "IRFS7730-7PPBF"
-			(at 130.81 73.66 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "IRFS7730-7PPBF:DPAK127P1524X483-8N"
-			(at 133.35 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 130.81 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "N-MOSFET transistor, drain/source/gate"
-			(at 130.81 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "203a1c27-15c5-46c6-ba20-0fd0c8d4a717")
-		)
-		(pin "3"
-			(uuid "d651f945-cb58-4052-ab75-e30f5622ff2b")
-		)
-		(pin "2"
-			(uuid "392f5619-7fe7-4da9-a3f4-901e7a2234ab")
-		)
-		(instances
-			(project "Pico2_Mother_Board"
-				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/f0952104-0ed5-4979-99b6-8efe532fd3db"
-					(reference "Q201")
 					(unit 1)
 				)
 			)
@@ -3331,7 +3359,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_8x10"
 			(at 143.8148 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3696,6 +3724,104 @@
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/f0952104-0ed5-4979-99b6-8efe532fd3db"
 					(reference "D202")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Tiburon:IRFS7730-7P")
+		(at 160.02 80.01 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bf018134-0ae0-4463-a5e1-1154316825c0")
+		(property "Reference" "Q203"
+			(at 160.02 71.12 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "IRFS7730-7P"
+			(at 160.02 73.66 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "IRFS7730-7PPBF:DPAK127P1524X483-8N"
+			(at 157.48 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "N-MOSFET 75 V 240 A, D2PAK-7"
+			(at 160.02 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "a00bc0f0-f6a2-4afd-841b-1f8a48591eaf")
+		)
+		(pin "1"
+			(uuid "1e519912-c72d-43ca-8ea0-2cd8c041ad85")
+		)
+		(pin "7"
+			(uuid "593432f8-c95b-4cb2-817a-ad01627b0c2e")
+		)
+		(pin "4"
+			(uuid "ede3ba1c-2ede-4375-b581-228f26368314")
+		)
+		(pin "3"
+			(uuid "505ed4aa-651c-4a95-a255-7d658cd9ac19")
+		)
+		(pin "8"
+			(uuid "f84f1370-277f-4860-9adf-8bdb52afc27f")
+		)
+		(pin "6"
+			(uuid "09113ef7-c664-4b04-b19e-c38dd1f2260e")
+		)
+		(pin "2"
+			(uuid "04ce4678-5a53-4474-9fb8-5fc0b0d81c94")
+		)
+		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/f0952104-0ed5-4979-99b6-8efe532fd3db"
+					(reference "Q203")
 					(unit 1)
 				)
 			)
