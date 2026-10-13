@@ -492,7 +492,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:C"
+		(symbol "Device:C_Polarized"
 			(pin_numbers
 				(hide yes)
 			)
@@ -515,7 +515,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "C"
+			(property "Value" "C_Polarized"
 				(at 0.635 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -548,7 +548,7 @@
 					)
 				)
 			)
-			(property "Description" "Unpolarized capacitor"
+			(property "Description" "Polarized capacitor"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -570,7 +570,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "C_*"
+			(property "ki_fp_filters" "CP_*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -581,13 +581,12 @@
 					)
 				)
 			)
-			(symbol "C_0_1"
-				(polyline
-					(pts
-						(xy -2.032 0.762) (xy 2.032 0.762)
-					)
+			(symbol "C_Polarized_0_1"
+				(rectangle
+					(start -2.286 0.508)
+					(end 2.286 1.016)
 					(stroke
-						(width 0.508)
+						(width 0)
 						(type default)
 					)
 					(fill
@@ -596,18 +595,41 @@
 				)
 				(polyline
 					(pts
-						(xy -2.032 -0.762) (xy 2.032 -0.762)
+						(xy -1.778 2.286) (xy -0.762 2.286)
 					)
 					(stroke
-						(width 0.508)
+						(width 0)
 						(type default)
 					)
 					(fill
 						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.794) (xy -1.27 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 2.286 -0.508)
+					(end -2.286 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
 					)
 				)
 			)
-			(symbol "C_1_1"
+			(symbol "C_Polarized_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 2.794)
@@ -1387,25 +1409,6 @@
 						)
 					)
 					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(hide yes)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2250,9 +2253,6 @@
 		)
 		(pin "3"
 			(uuid "ed57fd43-add4-47ef-adde-513a9dd60bf3")
-		)
-		(pin "8"
-			(uuid "ae60e067-753b-45f4-b14a-ba55af72e873")
 		)
 		(pin "6"
 			(uuid "bfa8f28f-e54b-447f-bd34-2f85158a26b5")
@@ -3326,7 +3326,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "Device:C_Polarized")
 		(at 144.78 77.47 180)
 		(unit 1)
 		(body_style 1)
@@ -3348,7 +3348,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "100uF 50V"
 			(at 148.59 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3381,7 +3381,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "Polarized capacitor"
 			(at 144.78 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -3808,9 +3808,6 @@
 		)
 		(pin "3"
 			(uuid "505ed4aa-651c-4a95-a255-7d658cd9ac19")
-		)
-		(pin "8"
-			(uuid "f84f1370-277f-4860-9adf-8bdb52afc27f")
 		)
 		(pin "6"
 			(uuid "09113ef7-c664-4b04-b19e-c38dd1f2260e")

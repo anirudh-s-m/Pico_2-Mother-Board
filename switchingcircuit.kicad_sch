@@ -186,189 +186,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:Conn_01x02_Socket"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x02_Socket"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x02, script generated"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x02_Socket_1_1"
-				(polyline
-					(pts
-						(xy -1.27 0) (xy -0.508 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -2.54) (xy -0.508 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -0.508)
-					(mid -0.5058 0)
-					(end 0 0.508)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -3.048)
-					(mid -0.5058 -2.54)
-					(end 0 -2.032)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector:Conn_01x03_Pin"
 			(pin_names
 				(offset 1.016)
@@ -1198,170 +1015,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Switch:SW_Push"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "SW"
-				(at 1.27 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "SW_Push"
-				(at 0 -1.524 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Push button switch, generic, two pins"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "switch normally-open pushbutton push-button"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SW_Push_0_1"
-				(circle
-					(center -2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.27) (xy 0 3.048)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.27) (xy -2.54 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Transistor_BJT:BC846"
 			(pin_names
 				(offset 0)
@@ -1605,8 +1258,9 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transistor_FET:IRF4905"
+		(symbol "Transistor_FET:Q_PMOS_GDS"
 			(pin_names
+				(offset 0)
 				(hide yes)
 			)
 			(exclude_from_sim no)
@@ -1625,7 +1279,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "IRF4905"
+			(property "Value" "Q_PMOS_GDS"
 				(at 5.08 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1636,21 +1290,8 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
-				(at 5.08 -1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(justify left)
-				)
-			)
-			(property "Datasheet" "http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a4015355e32165197c"
-				(at 5.08 -3.81 0)
+			(property "Footprint" ""
+				(at 5.08 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1658,10 +1299,9 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Description" "-74A Id, -55V Vds, Single P-Channel HEXFET Power MOSFET, 20mOhm Ron, TO-220AB"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1672,7 +1312,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "Single P-Channel HEXFET Power MOSFET"
+			(property "Description" "P-MOSFET transistor, gate/drain/source"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1683,7 +1323,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "TO?220*"
+			(property "ki_keywords" "transistor PMOS P-MOS P-MOSFET"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1694,7 +1334,7 @@
 					)
 				)
 			)
-			(symbol "IRF4905_0_1"
+			(symbol "Q_PMOS_GDS_0_1"
 				(polyline
 					(pts
 						(xy 0.254 1.905) (xy 0.254 -1.905)
@@ -1838,7 +1478,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.794 -0.508) (xy 2.921 -0.381) (xy 3.683 -0.381) (xy 3.81 -0.254)
+						(xy 2.921 -0.381) (xy 3.683 -0.381)
 					)
 					(stroke
 						(width 0)
@@ -1861,7 +1501,7 @@
 					)
 				)
 			)
-			(symbol "IRF4905_1_1"
+			(symbol "Q_PMOS_GDS_1_1"
 				(pin input line
 					(at -5.08 0 0)
 					(length 2.54)
@@ -2257,10 +1897,10 @@
 		(uuid "634db71c-ea55-4ce9-8c72-d4c4eaefd24c")
 	)
 	(junction
-		(at 173.99 125.73)
+		(at 176.53 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "63e823a9-e51c-4207-917c-bc18f90d9cc9")
+		(uuid "655a5023-6403-4882-aa00-957bb3e5fad2")
 	)
 	(junction
 		(at 50.8 170.18)
@@ -2440,6 +2080,16 @@
 	)
 	(wire
 		(pts
+			(xy 176.53 125.73) (xy 186.69 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0fee4ea1-c1f2-4153-8791-5bad6e96e2dd")
+	)
+	(wire
+		(pts
 			(xy 109.22 115.57) (xy 116.84 115.57)
 		)
 		(stroke
@@ -2460,7 +2110,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 128.27) (xy 176.53 128.27)
+			(xy 171.45 128.27) (xy 186.69 128.27)
 		)
 		(stroke
 			(width 0)
@@ -2547,16 +2197,6 @@
 			(type default)
 		)
 		(uuid "1cea5319-03ca-42bd-a115-593ade7af1ee")
-	)
-	(wire
-		(pts
-			(xy 157.48 125.73) (xy 161.29 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e06f6ac-1bbf-4f17-8b0b-38fd1e3788a9")
 	)
 	(wire
 		(pts
@@ -2900,16 +2540,6 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 125.73) (xy 176.53 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "67e3d0a0-9870-400c-815b-e179b6c2b68c")
-	)
-	(wire
-		(pts
 			(xy 118.11 82.55) (xy 118.11 80.01)
 		)
 		(stroke
@@ -3037,6 +2667,16 @@
 			(type default)
 		)
 		(uuid "7f808643-303d-47ab-9897-cfdbd91a1be0")
+	)
+	(wire
+		(pts
+			(xy 166.37 125.73) (xy 176.53 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "811c3a31-1d23-4d0d-bf48-50b726f3cd38")
 	)
 	(wire
 		(pts
@@ -3327,16 +2967,6 @@
 			(type default)
 		)
 		(uuid "c2317c71-cdb8-4a29-a814-ebf77c116a79")
-	)
-	(wire
-		(pts
-			(xy 171.45 125.73) (xy 173.99 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c336b607-d469-44e9-bc93-3c647d9e3f8f")
 	)
 	(wire
 		(pts
@@ -4142,17 +3772,17 @@
 	)
 	(global_label "5V"
 		(shape input)
-		(at 157.48 125.73 180)
+		(at 166.37 123.19 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "a6d5eb30-3a4b-41b1-a8f4-695e169ab948")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 152.1967 125.73 0)
+			(at 171.6533 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4160,7 +3790,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
@@ -4358,7 +3988,7 @@
 	)
 	(global_label "5V_IN"
 		(shape input)
-		(at 176.53 125.73 90)
+		(at 184.15 125.73 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4368,7 +3998,7 @@
 		)
 		(uuid "ee90f9ba-edc6-4e07-9e4a-d4db08a21bc2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 176.53 117.5438 90)
+			(at 184.15 117.5438 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5224,8 +4854,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 166.37 125.73 0)
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 161.29 123.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5235,7 +4865,7 @@
 		(dnp no)
 		(uuid "2112e0ee-9f13-4f12-ba9a-620f50309b3b")
 		(property "Reference" "SW301"
-			(at 166.37 119.126 0)
+			(at 161.29 116.586 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5244,8 +4874,8 @@
 				)
 			)
 		)
-		(property "Value" "KILL SWITCH"
-			(at 166.37 121.666 0)
+		(property "Value" "KILL SW"
+			(at 161.29 119.126 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5255,7 +4885,7 @@
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
-			(at 166.37 120.65 0)
+			(at 161.29 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5266,7 +4896,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 166.37 120.65 0)
+			(at 161.29 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5276,8 +4906,8 @@
 				)
 			)
 		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 166.37 125.73 0)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 161.29 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6209,7 +5839,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:IRF4905")
+		(lib_id "Transistor_FET:Q_PMOS_GDS")
 		(at 55.88 132.08 270)
 		(unit 1)
 		(body_style 1)
@@ -6253,7 +5883,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a4015355e32165197c"
+		(property "Datasheet" "~"
 			(at 52.07 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -6265,7 +5895,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "-74A Id, -55V Vds, Single P-Channel HEXFET Power MOSFET, 20mOhm Ron, TO-220AB"
+		(property "Description" "P-MOSFET transistor, gate/drain/source"
 			(at 55.88 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -6467,7 +6097,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:IRF4905")
+		(lib_id "Transistor_FET:Q_PMOS_GDS")
 		(at 118.11 97.79 270)
 		(unit 1)
 		(body_style 1)
@@ -6511,7 +6141,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a4015355e32165197c"
+		(property "Datasheet" "~"
 			(at 114.3 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -6523,7 +6153,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "-74A Id, -55V Vds, Single P-Channel HEXFET Power MOSFET, 20mOhm Ron, TO-220AB"
+		(property "Description" "P-MOSFET transistor, gate/drain/source"
 			(at 118.11 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -6899,8 +6529,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x02_Socket")
-		(at 181.61 125.73 0)
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 191.77 125.73 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6908,10 +6539,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "4555b773-e526-43a1-9d03-41e01c6aa3fc")
 		(property "Reference" "J313"
-			(at 182.88 125.7299 0)
+			(at 198.12 125.984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6921,8 +6551,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "kill switch 5v supply"
-			(at 182.88 128.2699 0)
+		(property "Value" "5V BUCK IN"
+			(at 203.2 123.444 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6933,7 +6563,7 @@
 			)
 		)
 		(property "Footprint" "Connector_AMASS:AMASS_XT30PW-M_1x02_P2.50mm_Horizontal"
-			(at 181.61 125.73 0)
+			(at 191.77 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6944,7 +6574,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 181.61 125.73 0)
+			(at 191.77 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6955,7 +6585,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 181.61 125.73 0)
+			(at 191.77 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6981,7 +6611,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:IRF4905")
+		(lib_id "Transistor_FET:Q_PMOS_GDS")
 		(at 119.38 62.23 270)
 		(unit 1)
 		(body_style 1)
@@ -7025,7 +6655,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a4015355e32165197c"
+		(property "Datasheet" "~"
 			(at 115.57 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -7037,7 +6667,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "-74A Id, -55V Vds, Single P-Channel HEXFET Power MOSFET, 20mOhm Ron, TO-220AB"
+		(property "Description" "P-MOSFET transistor, gate/drain/source"
 			(at 119.38 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -7240,7 +6870,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:IRF4905")
+		(lib_id "Transistor_FET:Q_PMOS_GDS")
 		(at 55.88 166.37 270)
 		(unit 1)
 		(body_style 1)
@@ -7284,7 +6914,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a4015355e32165197c"
+		(property "Datasheet" "~"
 			(at 52.07 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -7296,7 +6926,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "-74A Id, -55V Vds, Single P-Channel HEXFET Power MOSFET, 20mOhm Ron, TO-220AB"
+		(property "Description" "P-MOSFET transistor, gate/drain/source"
 			(at 55.88 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -7822,7 +7452,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 173.99 125.73 0)
+		(at 176.53 125.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7833,7 +7463,7 @@
 		(fields_autoplaced yes)
 		(uuid "7925cd3c-b938-453b-9993-1bf6e06b805e")
 		(property "Reference" "#FLG0301"
-			(at 173.99 123.825 0)
+			(at 176.53 123.825 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7844,7 +7474,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 173.99 120.65 0)
+			(at 176.53 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7854,7 +7484,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 173.99 125.73 0)
+			(at 176.53 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7865,7 +7495,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 125.73 0)
+			(at 176.53 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7876,7 +7506,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 173.99 125.73 0)
+			(at 176.53 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7978,7 +7608,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:IRF4905")
+		(lib_id "Transistor_FET:Q_PMOS_GDS")
 		(at 55.88 62.23 270)
 		(unit 1)
 		(body_style 1)
@@ -8022,7 +7652,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a4015355e32165197c"
+		(property "Datasheet" "~"
 			(at 52.07 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -8034,7 +7664,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "-74A Id, -55V Vds, Single P-Channel HEXFET Power MOSFET, 20mOhm Ron, TO-220AB"
+		(property "Description" "P-MOSFET transistor, gate/drain/source"
 			(at 55.88 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -8159,7 +7789,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:IRF4905")
+		(lib_id "Transistor_FET:Q_PMOS_GDS")
 		(at 118.11 132.08 270)
 		(unit 1)
 		(body_style 1)
@@ -8203,7 +7833,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a4015355e32165197c"
+		(property "Datasheet" "~"
 			(at 114.3 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -8215,7 +7845,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "-74A Id, -55V Vds, Single P-Channel HEXFET Power MOSFET, 20mOhm Ron, TO-220AB"
+		(property "Description" "P-MOSFET transistor, gate/drain/source"
 			(at 118.11 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -9766,7 +9396,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:IRF4905")
+		(lib_id "Transistor_FET:Q_PMOS_GDS")
 		(at 55.88 97.79 270)
 		(unit 1)
 		(body_style 1)
@@ -9810,7 +9440,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a4015355e32165197c"
+		(property "Datasheet" "~"
 			(at 52.07 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -9822,7 +9452,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "-74A Id, -55V Vds, Single P-Channel HEXFET Power MOSFET, 20mOhm Ron, TO-220AB"
+		(property "Description" "P-MOSFET transistor, gate/drain/source"
 			(at 55.88 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -11073,7 +10703,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:IRF4905")
+		(lib_id "Transistor_FET:Q_PMOS_GDS")
 		(at 118.11 166.37 270)
 		(unit 1)
 		(body_style 1)
@@ -11117,7 +10747,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a4015355e32165197c"
+		(property "Datasheet" "~"
 			(at 114.3 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -11129,7 +10759,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "-74A Id, -55V Vds, Single P-Channel HEXFET Power MOSFET, 20mOhm Ron, TO-220AB"
+		(property "Description" "P-MOSFET transistor, gate/drain/source"
 			(at 118.11 166.37 0)
 			(hide yes)
 			(show_name no)
