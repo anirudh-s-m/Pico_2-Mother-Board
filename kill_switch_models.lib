@@ -1,0 +1,20 @@
+* SPICE models for the MOSFET kill switch (approximate, for simulation only)
+* Use in KiCad: Symbol Properties -> Simulation Model -> "SPICE model from file"
+* -> pick this file -> choose the model name -> set the pin mapping noted below.
+
+* IRF4905  P-channel MOSFET  (-55 V, ~20 mOhm, Qg ~120 nC)
+* SPICE node order: Drain Gate Source
+* KiCad IRF4905 pins: 1 = Gate, 2 = Drain, 3 = Source
+.model IRF4905 VDMOS(pchan Vto=-3.2 Kp=25 Rs=4m Rd=8m Rg=1 Lambda=0.01
++ Cgs=3.0n Cgdmax=2.2n Cgdmin=0.25n a=0.5 Cjo=1.6n m=0.5 Is=2p N=1.1 Rb=4m Vds=-55)
+
+* 12 V zener (0.5 W class)
+* SPICE node order: Anode Cathode
+* KiCad D_Zener pins: 1 = K (cathode), 2 = A (anode)
+.model DZ12 D(Is=5n Rs=2 BV=12 IBV=5m N=1.5 Cjo=150p)
+
+* 2N2222 NPN (standard model)
+* SPICE node order: Collector Base Emitter
+.model 2N2222 NPN(IS=14.34f XTI=3 EG=1.11 VAF=74.03 BF=255.9 NE=1.307 ISE=14.34f
++ IKF=.2847 XTB=1.5 BR=6.092 NC=2 ISC=0 IKR=0 RC=1 CJC=7.306p MJC=.3416 VJC=.75
++ FC=.5 CJE=22.01p MJE=.377 VJE=.75 TR=46.91n TF=411.1p ITF=.6 VTF=1.7 XTF=3 RB=10)
