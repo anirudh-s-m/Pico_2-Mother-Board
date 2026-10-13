@@ -186,6 +186,129 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:D"
 			(pin_numbers
 				(hide yes)
@@ -1371,6 +1494,30 @@
 	)
 	(global_label "VALVE1_DRV"
 		(shape input)
+		(at 151.13 77.47 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.9 0.9)
+			)
+			(justify right)
+		)
+		(uuid "52efe748-42e7-4b1d-92f7-811886d6d2a4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 141.0434 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "VALVE1_DRV"
+		(shape input)
 		(at 157.48 63.5 0)
 		(fields_autoplaced yes)
 		(effects
@@ -1390,6 +1537,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "VALVE1_EN"
+		(shape input)
+		(at 166.37 77.47 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.9 0.9)
+			)
+			(justify right)
+		)
+		(uuid "a43ce47c-3944-48a8-8f7e-6a998b0ffff6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 157.0976 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -1429,7 +1600,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "12a7254e-6372-4dbc-9223-6dce840dac2e")
-		(property "Reference" "#PWR056"
+		(property "Reference" "#PWR0801"
 			(at 138.43 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -1489,7 +1660,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/cb4e82a0-ba5d-4e96-bbd8-8e26b979ebab"
-					(reference "#PWR056")
+					(reference "#PWR0801")
 					(unit 1)
 				)
 			)
@@ -1513,7 +1684,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2df3a370-62da-4c06-bb7d-38bddc3d5a5c")
-		(property "Reference" "F1"
+		(property "Reference" "F801"
 			(at 95.25 54.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1524,7 +1695,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1A"
+		(property "Value" "2A"
 			(at 95.25 57.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1535,7 +1706,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
 			(at 90.932 55.88 90)
 			(hide yes)
 			(show_name no)
@@ -1577,13 +1748,92 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/cb4e82a0-ba5d-4e96-bbd8-8e26b979ebab"
-					(reference "F1")
+					(reference "F801")
 					(unit 1)
 				)
 			)
 			(project "solenoid"
 				(path "/bc372773-9366-4a2d-ba70-8668f3dcaba3"
 					(reference "F1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 166.37 77.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4ecd0159-ca00-43f9-b59d-cece026a0fef")
+		(property "Reference" "TP802"
+			(at 168.91 72.8979 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 168.91 75.4379 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 171.45 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 166.37 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "14d49b8c-be33-4a4a-ae82-615d64fbb404")
+		)
+		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/cb4e82a0-ba5d-4e96-bbd8-8e26b979ebab"
+					(reference "TP802")
 					(unit 1)
 				)
 			)
@@ -1601,7 +1851,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5920ecc8-62fb-4dc6-94b0-d62430e411cb")
-		(property "Reference" "R29"
+		(property "Reference" "R802"
 			(at 135.89 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1621,7 +1871,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 135.89 57.658 90)
 			(hide yes)
 			(show_name no)
@@ -1663,13 +1913,92 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/cb4e82a0-ba5d-4e96-bbd8-8e26b979ebab"
-					(reference "R29")
+					(reference "R802")
 					(unit 1)
 				)
 			)
 			(project "solenoid"
 				(path "/bc372773-9366-4a2d-ba70-8668f3dcaba3"
 					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 151.13 77.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "98479135-c2cc-4566-97a3-0f865ff93be0")
+		(property "Reference" "TP801"
+			(at 153.67 72.8979 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 153.67 75.4379 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 156.21 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 151.13 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cba59a37-52f7-4770-b299-14c5b3757cd4")
+		)
+		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/cb4e82a0-ba5d-4e96-bbd8-8e26b979ebab"
+					(reference "TP801")
 					(unit 1)
 				)
 			)
@@ -1687,7 +2016,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9ef64178-6e4b-4124-b09f-4e3426616a2f")
-		(property "Reference" "D13"
+		(property "Reference" "D801"
 			(at 102.87 64.7699 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1773,7 +2102,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/cb4e82a0-ba5d-4e96-bbd8-8e26b979ebab"
-					(reference "D13")
+					(reference "D801")
 					(unit 1)
 				)
 			)
@@ -1797,7 +2126,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ab74d662-f880-42fb-a359-e95a59f573d4")
-		(property "Reference" "J21"
+		(property "Reference" "J801"
 			(at 85.725 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1817,7 +2146,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
 			(at 85.09 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -1859,7 +2188,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/cb4e82a0-ba5d-4e96-bbd8-8e26b979ebab"
-					(reference "J21")
+					(reference "J801")
 					(unit 1)
 				)
 			)
@@ -1883,7 +2212,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e7ac283b-40c2-4e5c-b001-2b702ecbd0ed")
-		(property "Reference" "Q13"
+		(property "Reference" "Q801"
 			(at 147.32 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1948,7 +2277,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/cb4e82a0-ba5d-4e96-bbd8-8e26b979ebab"
-					(reference "Q13")
+					(reference "Q801")
 					(unit 1)
 				)
 			)
@@ -1972,7 +2301,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f9dee2b3-d90d-4e8e-a32a-ad8114ef926b")
-		(property "Reference" "R30"
+		(property "Reference" "R801"
 			(at 156.21 48.26 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1992,7 +2321,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 156.21 56.388 90)
 			(hide yes)
 			(show_name no)
@@ -2034,7 +2363,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/cb4e82a0-ba5d-4e96-bbd8-8e26b979ebab"
-					(reference "R30")
+					(reference "R801")
 					(unit 1)
 				)
 			)

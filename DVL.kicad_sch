@@ -227,129 +227,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:TestPoint"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.762)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "TP"
-				(at 0 6.858 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TestPoint"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "test point"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "test point tp"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Pin* Test*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TestPoint_0_1"
-				(circle
-					(center 0 3.302)
-					(radius 0.762)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "TestPoint_1_1"
-				(pin passive line
-					(at 0 0 90)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -1259,145 +1136,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+3V3"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+3V3"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+3V3\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+3V3_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+3V3_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -1523,10 +1261,6 @@
 		(uuid "8915c261-5274-4cf4-a6ae-3f4f41b90e0b")
 	)
 	(no_connect
-		(at 147.32 101.6)
-		(uuid "afc9d8f1-47df-4b19-8f30-0e880f99526e")
-	)
-	(no_connect
 		(at 147.32 111.76)
 		(uuid "ca38f003-888a-4235-b30c-fe54f64aa303")
 	)
@@ -1572,6 +1306,16 @@
 	)
 	(wire
 		(pts
+			(xy 134.62 101.6) (xy 147.32 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b937c12-9182-41e4-a102-a6787ce4f1de")
+	)
+	(wire
+		(pts
 			(xy 187.96 71.12) (xy 191.77 71.12)
 		)
 		(stroke
@@ -1610,19 +1354,43 @@
 		)
 		(uuid "db393120-6526-4d73-b18e-8d076066876c")
 	)
+	(global_label "3V3"
+		(shape input)
+		(at 130.81 88.9 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "00217760-4de3-4e24-8008-b07bc7c73411")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 130.81 82.4072 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "DVL_TX"
 		(shape input)
 		(at 147.32 96.52 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 1.27 1.27)
 			)
 			(justify right)
 		)
 		(uuid "0b060c77-7cea-4790-a681-ac5557eff09d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 140.5762 96.52 0)
+			(at 137.8034 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1640,13 +1408,13 @@
 		(fields_autoplaced yes)
 		(effects
 			(font
-				(size 0.7 0.7)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "29ee2eb5-541b-4fb6-a9e8-543c83ca9b57")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 122.1754 74.93 0)
+			(at 129.6222 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1664,13 +1432,13 @@
 		(fields_autoplaced yes)
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 1.27 1.27)
 			)
 			(justify right)
 		)
 		(uuid "378dfb19-a3f5-4670-b7c4-0d1666277274")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 140.3619 106.68 0)
+			(at 137.501 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1688,13 +1456,13 @@
 		(fields_autoplaced yes)
 		(effects
 			(font
-				(size 0.7 0.7)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "85ab06e7-9f0d-467a-834f-fe1a0ad1faa1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 122.3421 72.39 0)
+			(at 129.9246 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1712,13 +1480,37 @@
 		(fields_autoplaced yes)
 		(effects
 			(font
-				(size 0.7 0.7)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "d1d1739d-1b7c-452c-a233-da6564c5cd5a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 197.2721 96.52 0)
+			(at 204.8546 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape input)
+		(at 167.64 63.5 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "eabc5f12-9e3b-43cd-9afa-e037840caecb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 167.64 57.0072 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1736,13 +1528,13 @@
 		(fields_autoplaced yes)
 		(effects
 			(font
-				(size 0.7 0.7)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "f818cb7a-f00c-4644-ab65-c95b7ea01df9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 197.1054 106.68 0)
+			(at 204.5522 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1765,7 +1557,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "015c84aa-aebf-4a32-befa-bde93b62c76e")
-		(property "Reference" "#PWR051"
+		(property "Reference" "#PWR0603"
 			(at 195.58 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -1825,15 +1617,15 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/38022369-e1fe-4430-be23-b9dd31bcbcae"
-					(reference "#PWR051")
+					(reference "#PWR0603")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 187.96 96.52 0)
+		(lib_id "power:GND")
+		(at 134.62 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1841,31 +1633,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "1fe8a3e7-fe58-4ff8-b291-a3ed92874a29")
-		(property "Reference" "TP1"
-			(at 184.912 98.298 0)
+		(fields_autoplaced yes)
+		(uuid "21193332-49cc-494e-b437-58e8500ac89a")
+		(property "Reference" "#PWR0605"
+			(at 134.62 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "TestPoint"
-			(at 188.976 98.298 0)
+		(property "Value" "GND"
+			(at 134.62 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Plated_Hole_D2.0mm"
-			(at 193.04 96.52 0)
+		(property "Footprint" ""
+			(at 134.62 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1876,7 +1668,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 96.52 0)
+			(at 134.62 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1886,8 +1678,8 @@
 				)
 			)
 		)
-		(property "Description" "test point"
-			(at 187.96 96.52 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 134.62 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1898,12 +1690,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "6911ba8b-e021-402a-8b80-961ce5ef74b5")
+			(uuid "e0a0ba31-0c1a-4269-812d-1c2fde6c9879")
 		)
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/38022369-e1fe-4430-be23-b9dd31bcbcae"
-					(reference "TP1")
+					(reference "#PWR0605")
 					(unit 1)
 				)
 			)
@@ -1920,23 +1712,23 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "40cf1390-0d7d-4602-896c-5b695348a3ce")
-		(property "Reference" "C13"
+		(property "Reference" "C603"
 			(at 189.738 84.582 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.75 0.75)
+					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Value" "0.1u"
-			(at 189.738 85.598 90)
+			(at 191.008 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.75 0.75)
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -1982,7 +1774,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/38022369-e1fe-4430-be23-b9dd31bcbcae"
-					(reference "C13")
+					(reference "C603")
 					(unit 1)
 				)
 			)
@@ -2000,7 +1792,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "517ac2c0-587e-4bb1-b4e2-f82fe669f2aa")
-		(property "Reference" "C12"
+		(property "Reference" "C602"
 			(at 195.58 73.6599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2064,7 +1856,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/38022369-e1fe-4430-be23-b9dd31bcbcae"
-					(reference "C12")
+					(reference "C602")
 					(unit 1)
 				)
 			)
@@ -2082,7 +1874,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5fc07aaf-0044-4b7a-9b6e-87ccb6fde9a8")
-		(property "Reference" "J19"
+		(property "Reference" "J601"
 			(at 108.585 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2147,7 +1939,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/38022369-e1fe-4430-be23-b9dd31bcbcae"
-					(reference "J19")
+					(reference "J601")
 					(unit 1)
 				)
 			)
@@ -2165,7 +1957,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "62367057-9e0d-4dad-8c9b-230c2907a299")
-		(property "Reference" "#PWR049"
+		(property "Reference" "#PWR0606"
 			(at 167.64 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -2225,7 +2017,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/38022369-e1fe-4430-be23-b9dd31bcbcae"
-					(reference "#PWR049")
+					(reference "#PWR0606")
 					(unit 1)
 				)
 			)
@@ -2242,7 +2034,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7d5586f4-91f2-4716-9478-1c43f3074ff4")
-		(property "Reference" "C14"
+		(property "Reference" "C604"
 			(at 189.484 89.662 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2304,7 +2096,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/38022369-e1fe-4430-be23-b9dd31bcbcae"
-					(reference "C14")
+					(reference "C604")
 					(unit 1)
 				)
 			)
@@ -2322,7 +2114,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "82175377-6214-4e8c-a52e-9dc3b0b7e765")
-		(property "Reference" "C11"
+		(property "Reference" "C601"
 			(at 143.51 73.6599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2386,15 +2178,15 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/38022369-e1fe-4430-be23-b9dd31bcbcae"
-					(reference "C11")
+					(reference "C601")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 167.64 63.5 0)
+		(lib_id "power:GND")
+		(at 130.81 96.52 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2403,9 +2195,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b271677d-27bf-4a9e-933e-be0d313feaa0")
-		(property "Reference" "#PWR048"
-			(at 167.64 67.31 0)
+		(uuid "92436bfb-7b31-461c-be91-fed378c92244")
+		(property "Reference" "#PWR0604"
+			(at 130.81 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2415,8 +2207,8 @@
 				)
 			)
 		)
-		(property "Value" "+3V3"
-			(at 167.64 58.42 0)
+		(property "Value" "GND"
+			(at 130.81 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2426,7 +2218,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 167.64 63.5 0)
+			(at 130.81 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2437,7 +2229,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 167.64 63.5 0)
+			(at 130.81 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2447,8 +2239,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 167.64 63.5 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 130.81 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2459,12 +2251,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "236a3779-57e8-4bf2-9020-b47f1c78ed6b")
+			(uuid "20c981ed-9c98-4094-9ed1-8bcad7e299dc")
 		)
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/38022369-e1fe-4430-be23-b9dd31bcbcae"
-					(reference "#PWR048")
+					(reference "#PWR0604")
 					(unit 1)
 				)
 			)
@@ -2482,7 +2274,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c7b38734-c5f6-4208-8611-8482bc2a825b")
-		(property "Reference" "U4"
+		(property "Reference" "U601"
 			(at 169.7833 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2589,7 +2381,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/38022369-e1fe-4430-be23-b9dd31bcbcae"
-					(reference "U4")
+					(reference "U601")
 					(unit 1)
 				)
 			)
@@ -2606,7 +2398,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e19e78c5-f49e-4f44-bfed-07f399b28e33")
-		(property "Reference" "#PWR050"
+		(property "Reference" "#PWR0602"
 			(at 195.58 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -2623,7 +2415,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.75 0.75)
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -2666,7 +2458,89 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/38022369-e1fe-4430-be23-b9dd31bcbcae"
-					(reference "#PWR050")
+					(reference "#PWR0602")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 130.81 92.71 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eb4a11fc-6834-4f0b-abeb-aa61d0d2ef36")
+		(property "Reference" "C605"
+			(at 134.62 91.4399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100nF"
+			(at 134.62 93.9799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 129.8448 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 130.81 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "51e654c1-dc41-4885-8538-16ce6cc1aa40")
+		)
+		(pin "2"
+			(uuid "75d0939e-fc09-41f1-b8fe-dbadd9b1f884")
+		)
+		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/38022369-e1fe-4430-be23-b9dd31bcbcae"
+					(reference "C605")
 					(unit 1)
 				)
 			)
@@ -2684,7 +2558,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f51de736-af93-420e-8053-3733541e93cc")
-		(property "Reference" "#PWR047"
+		(property "Reference" "#PWR0601"
 			(at 113.03 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -2744,7 +2618,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/38022369-e1fe-4430-be23-b9dd31bcbcae"
-					(reference "#PWR047")
+					(reference "#PWR0601")
 					(unit 1)
 				)
 			)

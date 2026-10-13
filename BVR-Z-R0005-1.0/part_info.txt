@@ -1,0 +1,9 @@
+Manufacturer=Isabellenhütte
+PartNumber=BVR-Z-R0005-1.0
+PartCategory=Resistor
+PackageCategory=Other
+PinCount=4
+Version=1.3
+Released=2024-10-15 12:05:21
+Downloaded=2026-10-09 20:01:23
+3D=Y
