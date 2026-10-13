@@ -141,7 +141,7 @@
 		(units
 			(unit
 				(name "A")
-				(pins "1" "4" "8" "2" "3" "5" "6" "7")
+				(pins "1" "4" "2" "3" "5" "6" "7")
 			)
 		)
 		(attr smd)
@@ -7138,7 +7138,7 @@
 				)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "100uF 50V"
 			(at 0 5.2 0)
 			(layer "F.Fab")
 			(uuid "0e6bb886-5061-4745-bb36-a418c899fee2")
@@ -7160,7 +7160,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "Polarized capacitor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7183,7 +7183,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "CP_*")
 		(path "/f0952104-0ed5-4979-99b6-8efe532fd3db/85591a3c-f413-4690-a3e0-2f4879552325")
 		(sheetname "/LM5050 Powerboard/")
 		(sheetfile "LM5050_Powerboard.kicad_sch")
@@ -9317,7 +9317,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a4015355e32165197c"
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9328,7 +9328,7 @@
 				)
 			)
 		)
-		(property "Description" "-74A Id, -55V Vds, Single P-Channel HEXFET Power MOSFET, 20mOhm Ron, TO-220AB"
+		(property "Description" "P-MOSFET transistor, gate/drain/source"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9351,7 +9351,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "TO?220*")
 		(path "/44087076-a4eb-481e-99b5-31dea1d785f7/f0896231-f6e8-4eb1-a45d-3f87d2ee88ee")
 		(sheetname "/Switching Circuit/")
 		(sheetfile "switchingcircuit.kicad_sch")
@@ -11960,7 +11959,7 @@
 				)
 			)
 		)
-		(property "Value" "KILL SWITCH"
+		(property "Value" "KILL SW"
 			(at 1.25 4.6 0)
 			(layer "F.Fab")
 			(uuid "063e0ae6-71f2-4e64-900a-7ef870b132fe")
@@ -11982,7 +11981,7 @@
 				)
 			)
 		)
-		(property "Description" "Push button switch, generic, two pins"
+		(property "Description" "Generic connector, single row, 01x02, script generated"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12005,6 +12004,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/44087076-a4eb-481e-99b5-31dea1d785f7/2112e0ee-9f13-4f12-ba9a-620f50309b3b")
 		(sheetname "/Switching Circuit/")
 		(sheetfile "switchingcircuit.kicad_sch")
@@ -12201,7 +12201,7 @@
 			(remove_unused_layers no)
 			(roundrect_rratio 0.147059)
 			(net "5V")
-			(pinfunction "1_1")
+			(pinfunction "Pin_1_1")
 			(pintype "passive")
 			(uuid "9c0e8722-befe-4dcd-907e-5d4d6f12e590")
 		)
@@ -12212,7 +12212,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "5V_IN")
-			(pinfunction "2_2")
+			(pinfunction "Pin_2_2")
 			(pintype "passive")
 			(uuid "2a3758b3-7604-4ecf-b30c-e3dafaf905f0")
 		)
@@ -16114,7 +16114,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a4015355e32165197c"
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16125,7 +16125,7 @@
 				)
 			)
 		)
-		(property "Description" "-74A Id, -55V Vds, Single P-Channel HEXFET Power MOSFET, 20mOhm Ron, TO-220AB"
+		(property "Description" "P-MOSFET transistor, gate/drain/source"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16148,7 +16148,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "TO?220*")
 		(path "/44087076-a4eb-481e-99b5-31dea1d785f7/476923a8-0758-43aa-9b3a-fce5883f20e0")
 		(sheetname "/Switching Circuit/")
 		(sheetfile "switchingcircuit.kicad_sch")
@@ -18182,7 +18181,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a4015355e32165197c"
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18193,7 +18192,7 @@
 				)
 			)
 		)
-		(property "Description" "-74A Id, -55V Vds, Single P-Channel HEXFET Power MOSFET, 20mOhm Ron, TO-220AB"
+		(property "Description" "P-MOSFET transistor, gate/drain/source"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18216,7 +18215,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "TO?220*")
 		(path "/44087076-a4eb-481e-99b5-31dea1d785f7/876acf32-d928-46c5-a1a8-9e8c6de4653f")
 		(sheetname "/Switching Circuit/")
 		(sheetfile "switchingcircuit.kicad_sch")
@@ -18687,7 +18685,7 @@
 		(units
 			(unit
 				(name "A")
-				(pins "1" "4" "8" "2" "3" "5" "6" "7")
+				(pins "1" "4" "2" "3" "5" "6" "7")
 			)
 		)
 		(attr smd)
@@ -25706,7 +25704,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a4015355e32165197c"
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -25717,7 +25715,7 @@
 				)
 			)
 		)
-		(property "Description" "-74A Id, -55V Vds, Single P-Channel HEXFET Power MOSFET, 20mOhm Ron, TO-220AB"
+		(property "Description" "P-MOSFET transistor, gate/drain/source"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -25740,7 +25738,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "TO?220*")
 		(path "/44087076-a4eb-481e-99b5-31dea1d785f7/4032922c-3972-47c2-8053-ec6e0b1a5bbc")
 		(sheetname "/Switching Circuit/")
 		(sheetfile "switchingcircuit.kicad_sch")
@@ -26185,7 +26182,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a4015355e32165197c"
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -26196,7 +26193,7 @@
 				)
 			)
 		)
-		(property "Description" "-74A Id, -55V Vds, Single P-Channel HEXFET Power MOSFET, 20mOhm Ron, TO-220AB"
+		(property "Description" "P-MOSFET transistor, gate/drain/source"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -26219,7 +26216,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "TO?220*")
 		(path "/44087076-a4eb-481e-99b5-31dea1d785f7/56aef72b-ad6b-441a-86d5-d16a1cef8b1a")
 		(sheetname "/Switching Circuit/")
 		(sheetfile "switchingcircuit.kicad_sch")
@@ -28233,7 +28229,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a4015355e32165197c"
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -28244,7 +28240,7 @@
 				)
 			)
 		)
-		(property "Description" "-74A Id, -55V Vds, Single P-Channel HEXFET Power MOSFET, 20mOhm Ron, TO-220AB"
+		(property "Description" "P-MOSFET transistor, gate/drain/source"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -28267,7 +28263,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "TO?220*")
 		(path "/44087076-a4eb-481e-99b5-31dea1d785f7/85690f38-acc7-466d-a866-8595363ebd6d")
 		(sheetname "/Switching Circuit/")
 		(sheetfile "switchingcircuit.kicad_sch")
@@ -30191,7 +30186,7 @@
 				)
 			)
 		)
-		(property "Value" "kill switch 5v supply"
+		(property "Value" "5V BUCK IN"
 			(at -2.5 3.5 0)
 			(layer "F.Fab")
 			(uuid "2dd7e0b9-9074-4394-901a-33eb86befd34")
@@ -31472,7 +31467,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a4015355e32165197c"
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -31483,7 +31478,7 @@
 				)
 			)
 		)
-		(property "Description" "-74A Id, -55V Vds, Single P-Channel HEXFET Power MOSFET, 20mOhm Ron, TO-220AB"
+		(property "Description" "P-MOSFET transistor, gate/drain/source"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -31506,7 +31501,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "TO?220*")
 		(path "/44087076-a4eb-481e-99b5-31dea1d785f7/cece4a92-0ee3-42e0-95c1-946b113f578e")
 		(sheetname "/Switching Circuit/")
 		(sheetfile "switchingcircuit.kicad_sch")
@@ -32073,7 +32067,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a4015355e32165197c"
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -32084,7 +32078,7 @@
 				)
 			)
 		)
-		(property "Description" "-74A Id, -55V Vds, Single P-Channel HEXFET Power MOSFET, 20mOhm Ron, TO-220AB"
+		(property "Description" "P-MOSFET transistor, gate/drain/source"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -32107,7 +32101,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "TO?220*")
 		(path "/44087076-a4eb-481e-99b5-31dea1d785f7/3671b116-5322-41e9-b57d-f4b6cea89c04")
 		(sheetname "/Switching Circuit/")
 		(sheetfile "switchingcircuit.kicad_sch")
