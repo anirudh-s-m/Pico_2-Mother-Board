@@ -8313,7 +8313,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "KiCad:BVRZR000510"
+		(property "Footprint" "BVR:BVRZR000510"
 			(at 197.612 143.51 90)
 			(hide yes)
 			(show_name no)
@@ -12301,7 +12301,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "Logic converter, TFT.kicad_sch"
+		(property "Sheetfile" "Logic_converter.kicad_sch"
 			(at 15.24 151.7146 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -6,3 +6,5 @@
 *.kicad_pcb-bak
 *.kicad_prl
 fp-info-cache
+*.rpt
+*.bak
