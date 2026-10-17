@@ -2907,8 +2907,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x02_Pin")
-		(at 146.05 133.35 90)
+		(lib_id "Connector:Conn_01x02_Socket")
+		(at 146.05 133.35 270)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2929,7 +2930,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x02_Pin"
+		(property "Value" "Conn_01x02_Socket"
 			(at 149.86 133.9849 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2940,7 +2941,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_AMASS:AMASS_XT90PW-M_1x02_P10.90mm_Horizontal"
+		(property "Footprint" "Connector_AMASS:AMASS_XT30PW-F_1x02_P2.50mm_Horizontal"
 			(at 146.05 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -3323,8 +3324,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x02_Socket")
+		(lib_id "Connector:Conn_01x02_Pin")
 		(at 87.63 76.2 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3345,7 +3347,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x02_Socket"
+		(property "Value" "Conn_01x02_Pin"
 			(at 88.9 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3356,7 +3358,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_AMASS:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal"
+		(property "Footprint" "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal"
 			(at 87.63 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -5341,8 +5343,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x02_Socket")
+		(lib_id "Connector:Conn_01x02_Pin")
 		(at 195.58 80.01 180)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5362,7 +5365,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x02_Socket"
+		(property "Value" "Conn_01x02_Pin"
 			(at 196.215 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5372,7 +5375,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_AMASS:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal"
+		(property "Footprint" "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal"
 			(at 195.58 80.01 0)
 			(hide yes)
 			(show_name no)
