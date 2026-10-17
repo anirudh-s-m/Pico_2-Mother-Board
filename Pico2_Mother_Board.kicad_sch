@@ -5106,7 +5106,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 31.75) (xy 176.53 31.75)
+			(xy 177.8 34.29) (xy 176.53 34.29)
 		)
 		(stroke
 			(width 0)
@@ -6035,7 +6035,7 @@
 	)
 	(global_label "5V_IN"
 		(shape input)
-		(at 176.53 26.67 90)
+		(at 176.53 31.75 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6045,7 +6045,7 @@
 		)
 		(uuid "9281e98f-dd0e-44bf-bbfa-2485d159c755")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 176.53 18.4838 90)
+			(at 176.53 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7200,7 +7200,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "1k"
 			(at 250.19 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8204,7 +8204,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 177.8 31.75 0)
+		(at 177.8 34.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8214,7 +8214,7 @@
 		(dnp no)
 		(uuid "4226f36f-b949-4416-81f9-5055a550eb55")
 		(property "Reference" "#PWR0105"
-			(at 177.8 38.1 0)
+			(at 177.8 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8225,7 +8225,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 181.356 33.274 0)
+			(at 181.356 35.814 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8235,7 +8235,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 177.8 31.75 0)
+			(at 177.8 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8246,7 +8246,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 177.8 31.75 0)
+			(at 177.8 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8257,7 +8257,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 177.8 31.75 0)
+			(at 177.8 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8868,7 +8868,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "6.8k"
 			(at 136.398 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12066,7 +12066,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
-		(at 171.45 29.21 0)
+		(at 171.45 31.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12076,7 +12076,7 @@
 		(dnp no)
 		(uuid "f612751c-ee96-44ed-b889-5f3547f1df8a")
 		(property "Reference" "J102"
-			(at 167.386 28.956 0)
+			(at 167.386 31.496 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12086,7 +12086,7 @@
 			)
 		)
 		(property "Value" "Conn_01x03_Pin"
-			(at 167.894 33.02 0)
+			(at 167.894 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12096,7 +12096,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 171.45 29.21 0)
+			(at 171.45 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12107,7 +12107,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 171.45 29.21 0)
+			(at 171.45 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12118,7 +12118,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 171.45 29.21 0)
+			(at 171.45 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

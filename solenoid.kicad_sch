@@ -1695,7 +1695,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2A"
+		(property "Value" "2A 32V"
 			(at 95.25 57.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2222,7 +2222,7 @@
 				)
 			)
 		)
-		(property "Value" "Q_NMOS_GDS"
+		(property "Value" "IRLB8721"
 			(at 147.32 69.85 90)
 			(show_name no)
 			(do_not_autoplace no)
