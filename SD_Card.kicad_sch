@@ -834,14 +834,6 @@
 		(color 0 0 0 0)
 		(uuid "b0ea5f72-e6c6-430b-a627-0925249e53ac")
 	)
-	(no_connect
-		(at 144.78 118.11)
-		(uuid "0bbe5a6f-a51c-4d1e-8381-608086989f51")
-	)
-	(no_connect
-		(at 144.78 115.57)
-		(uuid "6bf6b12d-c8f5-4d9f-95b0-5e47f8ffab3d")
-	)
 	(wire
 		(pts
 			(xy 133.35 113.03) (xy 134.62 113.03)
@@ -2213,6 +2205,109 @@
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/b0ce26a1-5aa5-4543-a83f-00b539df4722"
 					(reference "#PWR0704")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "SD_DET"
+		(shape passive)
+		(at 144.78 115.57 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7020382e-440b-4b32-8264-d7fce087401f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 144.78 115.57 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 144.78 118.11 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "acf13dd2-caa4-4de3-ab1a-e0511bd22963")
+		(property "Reference" "#PWR0705"
+			(at 138.43 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 140.97 118.11 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 144.78 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 144.78 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1597ee23-f020-4184-8da4-68113d78c84f")
+		)
+		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/b0ce26a1-5aa5-4543-a83f-00b539df4722"
+					(reference "#PWR0705")
 					(unit 1)
 				)
 			)
