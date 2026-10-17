@@ -4709,28 +4709,4 @@
 			)
 		)
 	)
-	(global_label "PCA_OE"
-		(shape passive)
-		(at 130.81 81.28 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "679eb55a-9cc8-42e8-9bf1-787c0223030e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 130.81 81.28 270)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 )

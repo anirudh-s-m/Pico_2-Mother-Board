@@ -4871,6 +4871,10 @@
 		(uuid "0e39f09f-ed59-47f4-b3a4-1e21b8576a0b")
 	)
 	(no_connect
+		(at 100.33 152.4)
+		(uuid "e06d4d61-edf5-4a97-91c9-5c6d01b3454d")
+	)
+	(no_connect
 		(at 100.33 111.76)
 		(uuid "50719f57-abf1-42a5-9686-4caacf189ad7")
 	)
@@ -14747,30 +14751,6 @@
 					(reference "D106")
 					(unit 1)
 				)
-			)
-		)
-	)
-	(global_label "PCA_OE"
-		(shape passive)
-		(at 100.33 152.4 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "aa318515-d750-418c-a40b-9dc3dbe5e5bf")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 100.33 152.4 180)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
