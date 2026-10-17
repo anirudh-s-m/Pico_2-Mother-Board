@@ -11731,7 +11731,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "330uF 16V"
+		(property "Value" "470uF 16V polymer"
 			(at 205.74 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11944,87 +11944,6 @@
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
 					(reference "C302")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 20.32 22.86 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "6bb2814a-748f-4a5a-b44d-428937059c86")
-		(property "Reference" "R320"
-			(at 22.86 21.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "DNP"
-			(at 22.86 24.13 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 20.32 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 20.32 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 20.32 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "40ea317f-dd06-4ca2-849b-aa1b48e7d15c")
-		)
-		(pin "2"
-			(uuid "d28afc67-9abc-45c1-af53-ed0cdb7357ef")
-		)
-		(instances
-			(project "Pico2_Mother_Board"
-				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/44087076-a4eb-481e-99b5-31dea1d785f7"
-					(reference "R320")
 					(unit 1)
 				)
 			)
@@ -12475,54 +12394,6 @@
 		(uuid "c8fa25eb-d4e0-4665-870f-15cdb77d9645")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 123.19 168.91 180)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "BJT_Ic"
-		(shape passive)
-		(at 20.32 19.05 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6c1d9927-dc53-4bc6-84f9-e188d7273ba4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 20.32 19.05 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "BATTERY+"
-		(shape passive)
-		(at 20.32 26.67 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6a2397f9-4b81-4648-b861-7b3874c442f6")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 20.32 26.67 270)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
