@@ -4871,6 +4871,14 @@
 		(uuid "0e39f09f-ed59-47f4-b3a4-1e21b8576a0b")
 	)
 	(no_connect
+		(at 64.77 36.83)
+		(uuid "d1c59efc-11f9-47eb-8e59-64ad2d15f656")
+	)
+	(no_connect
+		(at 146.05 121.92)
+		(uuid "69281db1-99fe-4e29-9a73-91d7fc1dc487")
+	)
+	(no_connect
 		(at 100.33 152.4)
 		(uuid "e06d4d61-edf5-4a97-91c9-5c6d01b3454d")
 	)
@@ -14751,54 +14759,6 @@
 					(reference "D106")
 					(unit 1)
 				)
-			)
-		)
-	)
-	(global_label "BNO_INT"
-		(shape passive)
-		(at 146.05 121.92 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6565523e-169a-4b8a-b79d-00dd87cecfbf")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 146.05 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "BNO_INT"
-		(shape passive)
-		(at 64.77 36.83 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "9bd3132e-f228-43e1-8235-ffa0408dc7a3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 64.77 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
