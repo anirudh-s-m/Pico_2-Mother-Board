@@ -4,4 +4,5 @@
 	(lib (name "ESC_supply") (type "KiCad") (uri "${KIPRJMOD}/esc_supply.pretty") (options "") (descr ""))
 	(lib (name "BVR") (type "KiCad") (uri "${KIPRJMOD}/BVR-Z-R0005-1.0/KiCad") (options "") (descr ""))
 	(lib (name "IRFS7730-7PPBF") (type "KiCad") (uri "${KIPRJMOD}/IRFS7730-7PPBF.pretty") (options "") (descr ""))
+	(lib (name "Tiburon") (type "KiCad") (uri "${KIPRJMOD}/Tiburon.pretty") (options "") (descr ""))
 )

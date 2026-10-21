@@ -2457,7 +2457,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "3A 32V slow-blow"
+		(property "Value" "3A time-lag"
 			(at 149.098 56.896 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2468,7 +2468,29 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_1812_4532Metric"
+		(property "Footprint" "Tiburon:FUSC6127X294N"
+			(at 133.35 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Littelfuse"
+			(at 133.35 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0452003.MRL"
 			(at 133.35 53.34 0)
 			(hide yes)
 			(show_name no)

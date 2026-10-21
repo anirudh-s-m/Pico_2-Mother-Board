@@ -11998,7 +11998,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470uF 16V polymer"
+		(property "Value" "470uF 10V polymer"
 			(at 243.332 148.082 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12009,7 +12009,29 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_8x10"
+		(property "Footprint" "Tiburon:CAPAE830X870N"
+			(at 256.54 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 256.54 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "875115252003"
 			(at 256.54 146.05 0)
 			(hide yes)
 			(show_name no)
