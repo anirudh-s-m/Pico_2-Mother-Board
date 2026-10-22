@@ -1056,7 +1056,7 @@
 	)
 	(global_label "3V3"
 		(shape passive)
-		(at 20.32 21.59 90)
+		(at 218.44 92.71 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1066,7 +1066,7 @@
 		)
 		(uuid "8cc07975-3a43-4c2f-9b20-b766ff5ee608")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 20.32 21.59 90)
+			(at 218.44 92.71 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1200,17 +1200,17 @@
 	)
 	(global_label "SD_DET"
 		(shape passive)
-		(at 20.32 29.21 90)
+		(at 218.44 100.33 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "d9ea1592-e9e1-48b7-ad3e-6a305b23792f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 20.32 29.21 270)
+			(at 218.44 109.0376 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1807,7 +1807,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 20.32 25.4 0)
+		(at 218.44 96.52 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1817,7 +1817,7 @@
 		(dnp no)
 		(uuid "666a17ad-3131-43da-9d37-67e849336596")
 		(property "Reference" "R701"
-			(at 22.86 24.13 0)
+			(at 220.98 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1828,7 +1828,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 22.86 26.67 0)
+			(at 220.98 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1839,7 +1839,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 20.32 25.4 0)
+			(at 218.44 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1850,7 +1850,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 20.32 25.4 0)
+			(at 218.44 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1861,7 +1861,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 20.32 25.4 0)
+			(at 218.44 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
