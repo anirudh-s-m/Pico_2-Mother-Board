@@ -1055,6 +1055,30 @@
 		)
 	)
 	(global_label "3V3"
+		(shape passive)
+		(at 20.32 21.59 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8cc07975-3a43-4c2f-9b20-b766ff5ee608")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 20.32 21.59 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "3V3"
 		(shape input)
 		(at 204.47 97.79 90)
 		(fields_autoplaced yes)
@@ -1163,6 +1187,30 @@
 		(uuid "d0320f1f-db27-44b1-80dd-bc4d61a31b82")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 86.7615 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SD_DET"
+		(shape passive)
+		(at 20.32 29.21 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d9ea1592-e9e1-48b7-ad3e-6a305b23792f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 20.32 29.21 270)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1336,7 +1384,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2516d3cf-382d-403d-8460-d0674e148e72")
-		(property "Reference" "R703"
+		(property "Reference" "R704"
 			(at 113.284 103.378 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1400,7 +1448,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/b0ce26a1-5aa5-4543-a83f-00b539df4722"
-					(reference "R703")
+					(reference "R704")
 					(unit 1)
 				)
 			)
@@ -1417,7 +1465,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2ec3d7bb-3fd7-4a97-bc6e-53e19e92ff76")
-		(property "Reference" "R705"
+		(property "Reference" "R706"
 			(at 104.394 113.538 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1481,7 +1529,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/b0ce26a1-5aa5-4543-a83f-00b539df4722"
-					(reference "R705")
+					(reference "R706")
 					(unit 1)
 				)
 			)
@@ -1605,7 +1653,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6070e567-2626-4b14-b1a7-16433c4ee81c")
-		(property "Reference" "R702"
+		(property "Reference" "R703"
 			(at 122.174 100.838 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1669,7 +1717,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/b0ce26a1-5aa5-4543-a83f-00b539df4722"
-					(reference "R702")
+					(reference "R703")
 					(unit 1)
 				)
 			)
@@ -1752,6 +1800,87 @@
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/b0ce26a1-5aa5-4543-a83f-00b539df4722"
 					(reference "C702")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 20.32 25.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "666a17ad-3131-43da-9d37-67e849336596")
+		(property "Reference" "R701"
+			(at 22.86 24.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 22.86 26.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+			(at 20.32 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 20.32 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 20.32 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9c701ab0-b7ed-4040-973b-5064091e5929")
+		)
+		(pin "2"
+			(uuid "662d25e4-0ba5-40a9-a99d-809fa75f5bf7")
+		)
+		(instances
+			(project "Pico2_Mother_Board"
+				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/b0ce26a1-5aa5-4543-a83f-00b539df4722"
+					(reference "R701")
 					(unit 1)
 				)
 			)
@@ -1927,7 +2056,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d2cb5562-fbbd-4a7e-ab09-7b2e2d65776e")
-		(property "Reference" "R701"
+		(property "Reference" "R702"
 			(at 138.43 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1989,7 +2118,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/b0ce26a1-5aa5-4543-a83f-00b539df4722"
-					(reference "R701")
+					(reference "R702")
 					(unit 1)
 				)
 			)
@@ -2167,7 +2296,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f0039896-811d-45f5-b969-ab92dac870a2")
-		(property "Reference" "R704"
+		(property "Reference" "R705"
 			(at 138.176 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2229,7 +2358,7 @@
 		(instances
 			(project "Pico2_Mother_Board"
 				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/b0ce26a1-5aa5-4543-a83f-00b539df4722"
-					(reference "R704")
+					(reference "R705")
 					(unit 1)
 				)
 			)
@@ -2310,135 +2439,6 @@
 					(reference "#PWR0705")
 					(unit 1)
 				)
-			)
-		)
-	)
-	(global_label "3V3"
-		(shape passive)
-		(at 20.32 21.59 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8cc07975-3a43-4c2f-9b20-b766ff5ee608")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 20.32 21.59 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 20.32 25.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "666a17ad-3131-43da-9d37-67e849336596")
-		(property "Reference" "R706"
-			(at 22.86 24.13 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 22.86 26.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 20.32 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 20.32 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 20.32 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9c701ab0-b7ed-4040-973b-5064091e5929")
-		)
-		(pin "2"
-			(uuid "662d25e4-0ba5-40a9-a99d-809fa75f5bf7")
-		)
-		(instances
-			(project "Pico2_Mother_Board"
-				(path "/5994ccea-9772-4fca-b7c4-ed77d5189564/b0ce26a1-5aa5-4543-a83f-00b539df4722"
-					(reference "R706")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(global_label "SD_DET"
-		(shape passive)
-		(at 20.32 29.21 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d9ea1592-e9e1-48b7-ad3e-6a305b23792f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 20.32 29.21 270)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
