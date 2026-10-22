@@ -22,7 +22,7 @@ Team Tiburon (NIT Rourkela) AUV training mainboard, a cut-down version of the ST
 | 5 | `Logic_converter.kicad_sch` | TXS0102 UART level shifter to the Arduino Mega |
 | 6 | `DVL.kicad_sch` | MAX3232 RS-232 to the DVL |
 | 7 | `SD_Card.kicad_sch` | microSD, SPI mode |
-| 8 | `solenoid.kicad_sch` | Solenoid low-side driver |
+| 8 | `Solenoid_PiPower.kicad_sch` | Solenoid low-side driver, and Pi power option A (USB-C port from 5V_IN); option B (fused BATTERY+ tap) is on the LM5050 sheet |
 
 ## Project libraries
 

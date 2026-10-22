@@ -16393,7 +16393,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "cb4e82a0-ba5d-4e96-bbd8-8e26b979ebab")
-		(property "Sheetname" "solenoid"
+		(property "Sheetname" "Solenoid and Pi Power"
 			(at 15.24 177.0884 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16404,7 +16404,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "solenoid.kicad_sch"
+		(property "Sheetfile" "Solenoid_PiPower.kicad_sch"
 			(at 15.24 188.5446 0)
 			(show_name no)
 			(do_not_autoplace no)
