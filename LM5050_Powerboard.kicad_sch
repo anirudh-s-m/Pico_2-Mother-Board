@@ -3451,8 +3451,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Socket")
-		(at 146.05 133.35 90)
-		(mirror x)
+		(at 148.59 133.35 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3473,7 +3472,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x02_Socket"
+		(property "Value" "TO 5V BUCK"
 			(at 149.86 133.9849 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3949,8 +3948,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 87.63 76.2 0)
-		(mirror y)
+		(at 87.63 78.74 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3970,7 +3968,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x02_Pin"
+		(property "Value" "BATT 1 IN"
 			(at 78.232 79.502 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6058,7 +6056,8 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Socket")
-		(at 96.52 45.72 0)
+		(at 96.52 48.26 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6078,7 +6077,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "PI_BUCK_IN"
+		(property "Value" "TO PI BUCK"
 			(at 99.06 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7027,8 +7026,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 195.58 80.01 0)
-		(mirror x)
+		(at 195.58 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7048,7 +7046,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x02_Pin"
+		(property "Value" "BATT 2 IN"
 			(at 196.215 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)

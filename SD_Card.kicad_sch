@@ -1557,7 +1557,7 @@
 				)
 			)
 		)
-		(property "Value" "Micro_SD_Card_Det_Hirose_DM3AT"
+		(property "Value" "SD CARD"
 			(at 168.275 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)

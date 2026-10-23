@@ -5363,7 +5363,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x02_Pin"
+		(property "Value" "ESC3 POWER"
 			(at 64.77 106.0449 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5374,7 +5374,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "ESC_supply:esc_supply"
+		(property "Footprint" "esc_supply:esc_supply"
 			(at 60.96 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -5445,7 +5445,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x02_Pin"
+		(property "Value" "ESC4 POWER"
 			(at 127 106.0449 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5456,7 +5456,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "ESC_supply:esc_supply"
+		(property "Footprint" "esc_supply:esc_supply"
 			(at 123.19 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -5692,7 +5692,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x02_Pin"
+		(property "Value" "ESC1 POWER"
 			(at 64.77 70.4849 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5703,7 +5703,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "ESC_supply:esc_supply"
+		(property "Footprint" "esc_supply:esc_supply"
 			(at 60.96 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -6099,7 +6099,7 @@
 				)
 			)
 		)
-		(property "Value" "KILL SW"
+		(property "Value" "KILL SWITCH"
 			(at 161.29 119.126 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6430,7 +6430,7 @@
 				)
 			)
 		)
-		(property "Value" "SolderJumper_2_Open"
+		(property "Value" "ESC8 5V"
 			(at 270.256 94.742 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6668,7 +6668,7 @@
 				)
 			)
 		)
-		(property "Value" "SolderJumper_2_Open"
+		(property "Value" "ESC2 5V"
 			(at 267.208 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7257,7 +7257,7 @@
 				)
 			)
 		)
-		(property "Value" "SolderJumper_2_Open"
+		(property "Value" "ESC7 5V"
 			(at 240.792 94.996 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7914,8 +7914,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 191.77 125.73 0)
-		(mirror y)
+		(at 191.77 128.27 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7935,7 +7934,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "5V BUCK IN"
+		(property "Value" "FROM 5V BUCK"
 			(at 203.2 123.444 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8273,7 +8272,7 @@
 				)
 			)
 		)
-		(property "Value" "SolderJumper_2_Open"
+		(property "Value" "ESC1 5V"
 			(at 240.538 37.084 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8766,7 +8765,7 @@
 				)
 			)
 		)
-		(property "Value" "SolderJumper_2_Open"
+		(property "Value" "ESC4 5V"
 			(at 268.986 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9342,7 +9341,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x03_Pin"
+		(property "Value" "ESC2 SIGNAL"
 			(at 249.555 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9522,7 +9521,7 @@
 				)
 			)
 		)
-		(property "Value" "SolderJumper_2_Open"
+		(property "Value" "ESC6 5V"
 			(at 268.224 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9768,7 +9767,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x02_Pin"
+		(property "Value" "ESC2 POWER"
 			(at 128.27 70.4849 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9779,7 +9778,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "ESC_supply:esc_supply"
+		(property "Footprint" "esc_supply:esc_supply"
 			(at 124.46 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -9850,7 +9849,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x02_Pin"
+		(property "Value" "ESC5 POWER"
 			(at 64.77 140.3349 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9861,7 +9860,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "ESC_supply:esc_supply"
+		(property "Footprint" "esc_supply:esc_supply"
 			(at 60.96 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -10096,7 +10095,7 @@
 				)
 			)
 		)
-		(property "Value" "SolderJumper_2_Open"
+		(property "Value" "ESC5 5V"
 			(at 239.014 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10497,7 +10496,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x03_Pin"
+		(property "Value" "ESC1 SIGNAL"
 			(at 222.885 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10760,7 +10759,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x03_Pin"
+		(property "Value" "ESC6 SIGNAL"
 			(at 250.825 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11014,7 +11013,7 @@
 				)
 			)
 		)
-		(property "Value" "SolderJumper_2_Open"
+		(property "Value" "ESC3 5V"
 			(at 240.03 54.864 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11094,7 +11093,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x03_Pin"
+		(property "Value" "ESC4 SIGNAL"
 			(at 250.825 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11183,7 +11182,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x03_Pin"
+		(property "Value" "ESC3 SIGNAL"
 			(at 221.615 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11529,7 +11528,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x03_Pin"
+		(property "Value" "ESC8 SIGNAL"
 			(at 250.825 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11618,7 +11617,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x03_Pin"
+		(property "Value" "ESC5 SIGNAL"
 			(at 220.345 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11785,7 +11784,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x03_Pin"
+		(property "Value" "ESC7 SIGNAL"
 			(at 221.615 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12037,7 +12036,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x02_Pin"
+		(property "Value" "ESC6 POWER"
 			(at 127 140.3349 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12048,7 +12047,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "ESC_supply:esc_supply"
+		(property "Footprint" "esc_supply:esc_supply"
 			(at 123.19 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -12119,7 +12118,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x02_Pin"
+		(property "Value" "ESC7 POWER"
 			(at 64.77 174.6249 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12130,7 +12129,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "ESC_supply:esc_supply"
+		(property "Footprint" "esc_supply:esc_supply"
 			(at 60.96 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -13342,7 +13341,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x02_Pin"
+		(property "Value" "ESC8 POWER"
 			(at 127 174.6249 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13353,7 +13352,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "ESC_supply:esc_supply"
+		(property "Footprint" "esc_supply:esc_supply"
 			(at 123.19 173.99 0)
 			(hide yes)
 			(show_name no)

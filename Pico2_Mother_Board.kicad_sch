@@ -8664,7 +8664,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x03_Pin"
+		(property "Value" "SERVO 3"
 			(at 86.995 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12393,7 +12393,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x03_Pin"
+		(property "Value" "SERVO 1"
 			(at 86.995 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12476,7 +12476,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x03_Pin"
+		(property "Value" "LEAK SENSOR"
 			(at 121.285 19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13819,7 +13819,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x03_Pin"
+		(property "Value" "SERVO 2"
 			(at 86.995 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15517,7 +15517,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "RESET"
 			(at 95.25 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15755,7 +15755,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x03_Pin"
+		(property "Value" "PRESSURE"
 			(at 167.894 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)

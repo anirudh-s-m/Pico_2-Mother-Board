@@ -1681,7 +1681,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x04_Pin"
+		(property "Value" "ARDUINO"
 			(at 179.705 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
