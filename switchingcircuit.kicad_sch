@@ -5342,7 +5342,8 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 60.96 105.41 90)
+		(at 63.5 105.41 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5353,7 +5354,7 @@
 		(fields_autoplaced yes)
 		(uuid "0417b3f1-3205-449b-965e-b5929b07b093")
 		(property "Reference" "J311"
-			(at 64.77 103.5049 90)
+			(at 67.31 103.5049 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5364,7 +5365,7 @@
 			)
 		)
 		(property "Value" "ESC3 POWER"
-			(at 64.77 106.0449 90)
+			(at 67.31 106.0449 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5374,7 +5375,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "esc_supply:esc_supply"
+		(property "Footprint" "Connector_AMASS:AMASS_XT60-F_1x02_P7.20mm_Vertical"
 			(at 60.96 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -5424,7 +5425,8 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 123.19 105.41 90)
+		(at 125.73 105.41 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5435,7 +5437,7 @@
 		(fields_autoplaced yes)
 		(uuid "05238ab6-edb0-4e83-aa19-819ee03540b0")
 		(property "Reference" "J312"
-			(at 127 103.5049 90)
+			(at 129.54 103.5049 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5446,7 +5448,7 @@
 			)
 		)
 		(property "Value" "ESC4 POWER"
-			(at 127 106.0449 90)
+			(at 129.54 106.0449 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5456,7 +5458,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "esc_supply:esc_supply"
+		(property "Footprint" "Connector_AMASS:AMASS_XT60-F_1x02_P7.20mm_Vertical"
 			(at 123.19 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -5671,7 +5673,8 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 60.96 69.85 90)
+		(at 63.5 69.85 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5682,7 +5685,7 @@
 		(fields_autoplaced yes)
 		(uuid "0ce7b4ac-0c5f-454e-8b3d-0ae1bdc09b87")
 		(property "Reference" "J305"
-			(at 64.77 67.9449 90)
+			(at 67.31 67.9449 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5693,7 +5696,7 @@
 			)
 		)
 		(property "Value" "ESC1 POWER"
-			(at 64.77 70.4849 90)
+			(at 67.31 70.4849 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5703,7 +5706,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "esc_supply:esc_supply"
+		(property "Footprint" "Connector_AMASS:AMASS_XT60-F_1x02_P7.20mm_Vertical"
 			(at 60.96 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -9322,6 +9325,7 @@
 	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
 		(at 248.92 34.29 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9351,7 +9355,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
 			(at 248.92 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -9746,7 +9750,8 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 124.46 69.85 90)
+		(at 127 69.85 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9757,7 +9762,7 @@
 		(fields_autoplaced yes)
 		(uuid "965ba7e8-3674-4ae3-bf9d-8324b9164022")
 		(property "Reference" "J306"
-			(at 128.27 67.9449 90)
+			(at 130.81 67.9449 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9768,7 +9773,7 @@
 			)
 		)
 		(property "Value" "ESC2 POWER"
-			(at 128.27 70.4849 90)
+			(at 130.81 70.4849 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9778,7 +9783,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "esc_supply:esc_supply"
+		(property "Footprint" "Connector_AMASS:AMASS_XT60-F_1x02_P7.20mm_Vertical"
 			(at 124.46 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -9828,7 +9833,8 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 60.96 139.7 90)
+		(at 63.5 139.7 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9839,7 +9845,7 @@
 		(fields_autoplaced yes)
 		(uuid "9801c9e4-e7f4-45eb-9da5-4fd7cf305f02")
 		(property "Reference" "J314"
-			(at 64.77 137.7949 90)
+			(at 67.31 137.7949 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9850,7 +9856,7 @@
 			)
 		)
 		(property "Value" "ESC5 POWER"
-			(at 64.77 140.3349 90)
+			(at 67.31 140.3349 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9860,7 +9866,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "esc_supply:esc_supply"
+		(property "Footprint" "Connector_AMASS:AMASS_XT60-F_1x02_P7.20mm_Vertical"
 			(at 60.96 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -10477,6 +10483,7 @@
 	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
 		(at 222.25 34.29 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10506,7 +10513,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
 			(at 222.25 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -10740,6 +10747,7 @@
 	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
 		(at 250.19 73.66 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10769,7 +10777,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
 			(at 250.19 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -11074,6 +11082,7 @@
 	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
 		(at 250.19 52.07 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11103,7 +11112,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
 			(at 250.19 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -11163,6 +11172,7 @@
 	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
 		(at 220.98 52.07 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11192,7 +11202,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
 			(at 220.98 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -11509,6 +11519,7 @@
 	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
 		(at 250.19 92.71 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11538,7 +11549,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
 			(at 250.19 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -11598,6 +11609,7 @@
 	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
 		(at 219.71 73.66 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11627,7 +11639,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
 			(at 219.71 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -11765,6 +11777,7 @@
 	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
 		(at 220.98 92.71 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11794,7 +11807,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
 			(at 220.98 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -12015,7 +12028,8 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 123.19 139.7 90)
+		(at 125.73 139.7 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12026,7 +12040,7 @@
 		(fields_autoplaced yes)
 		(uuid "e068640c-7af9-4eb5-9615-6dbdd9cd5e51")
 		(property "Reference" "J315"
-			(at 127 137.7949 90)
+			(at 129.54 137.7949 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12037,7 +12051,7 @@
 			)
 		)
 		(property "Value" "ESC6 POWER"
-			(at 127 140.3349 90)
+			(at 129.54 140.3349 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12047,7 +12061,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "esc_supply:esc_supply"
+		(property "Footprint" "Connector_AMASS:AMASS_XT60-F_1x02_P7.20mm_Vertical"
 			(at 123.19 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -12097,7 +12111,8 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 60.96 173.99 90)
+		(at 63.5 173.99 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12108,7 +12123,7 @@
 		(fields_autoplaced yes)
 		(uuid "e08de072-dd18-4cad-9e8a-f96868390f0a")
 		(property "Reference" "J316"
-			(at 64.77 172.0849 90)
+			(at 67.31 172.0849 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12119,7 +12134,7 @@
 			)
 		)
 		(property "Value" "ESC7 POWER"
-			(at 64.77 174.6249 90)
+			(at 67.31 174.6249 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12129,7 +12144,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "esc_supply:esc_supply"
+		(property "Footprint" "Connector_AMASS:AMASS_XT60-F_1x02_P7.20mm_Vertical"
 			(at 60.96 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -13320,7 +13335,8 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 123.19 173.99 90)
+		(at 125.73 173.99 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13331,7 +13347,7 @@
 		(fields_autoplaced yes)
 		(uuid "feb2eed5-7a65-4555-a9b9-9c6c65399537")
 		(property "Reference" "J317"
-			(at 127 172.0849 90)
+			(at 129.54 172.0849 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13342,7 +13358,7 @@
 			)
 		)
 		(property "Value" "ESC8 POWER"
-			(at 127 174.6249 90)
+			(at 129.54 174.6249 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13352,7 +13368,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "esc_supply:esc_supply"
+		(property "Footprint" "Connector_AMASS:AMASS_XT60-F_1x02_P7.20mm_Vertical"
 			(at 123.19 173.99 0)
 			(hide yes)
 			(show_name no)
