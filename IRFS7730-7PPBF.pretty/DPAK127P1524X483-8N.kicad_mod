@@ -540,6 +540,30 @@
 		(solder_mask_margin 0.102)
 		(uuid "52023feb-3e59-4b23-8fc5-6f94c9b61671")
 	)
+	(pad "" smd rect
+		(at 2.02 -2.6)
+		(size 3.3 4.3)
+		(layers "F.Paste")
+		(uuid "351fa0ca-82a7-43dd-a66d-11654efab5b5")
+	)
+	(pad "" smd rect
+		(at 6.12 -2.6)
+		(size 3.3 4.3)
+		(layers "F.Paste")
+		(uuid "4e3b60a8-00d6-42b3-b6cc-d99bc803fbea")
+	)
+	(pad "" smd rect
+		(at 2.02 2.6)
+		(size 3.3 4.3)
+		(layers "F.Paste")
+		(uuid "2755ec3e-fed7-475d-9568-8df64317e2db")
+	)
+	(pad "" smd rect
+		(at 6.12 2.6)
+		(size 3.3 4.3)
+		(layers "F.Paste")
+		(uuid "0f0ff5a5-ee33-4662-9b1d-12b78517c7fb")
+	)
 	(pad "5" smd roundrect
 		(at -6.4 1.27)
 		(size 3.78 0.99)
