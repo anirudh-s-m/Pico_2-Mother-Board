@@ -3588,7 +3588,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:TSSOP-28_4.4x9.7mm_P0.65mm"
+		(property "Footprint" "Tiburon:TSSOP-28_4.4x9.7mm_P0.65mm_2oz"
 			(at 151.765 116.205 0)
 			(hide yes)
 			(show_name no)

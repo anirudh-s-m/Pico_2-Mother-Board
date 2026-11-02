@@ -3872,13 +3872,9 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Mechanical:MountingHole_Pad"
-			(pin_numbers
-				(hide yes)
-			)
+		(symbol "Mechanical:MountingHole"
 			(pin_names
 				(offset 1.016)
-				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom no)
@@ -3886,7 +3882,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "H"
-				(at 0 6.35 0)
+				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -3895,8 +3891,8 @@
 					)
 				)
 			)
-			(property "Value" "MountingHole_Pad"
-				(at 0 4.445 0)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -3927,7 +3923,7 @@
 					)
 				)
 			)
-			(property "Description" "Mounting Hole with connection"
+			(property "Description" "Mounting Hole without connection"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3949,7 +3945,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "MountingHole*Pad*"
+			(property "ki_fp_filters" "MountingHole*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3960,9 +3956,9 @@
 					)
 				)
 			)
-			(symbol "MountingHole_Pad_0_1"
+			(symbol "MountingHole_0_1"
 				(circle
-					(center 0 1.27)
+					(center 0 0)
 					(radius 1.27)
 					(stroke
 						(width 1.27)
@@ -3970,26 +3966,6 @@
 					)
 					(fill
 						(type none)
-					)
-				)
-			)
-			(symbol "MountingHole_Pad_1_1"
-				(pin input line
-					(at 0 -2.54 90)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
 					)
 				)
 			)
@@ -5200,24 +5176,12 @@
 		(uuid "50719f57-abf1-42a5-9686-4caacf189ad7")
 	)
 	(no_connect
-		(at 101.6 196.85)
-		(uuid "5743c9e8-c843-4264-b82e-709cface6b41")
-	)
-	(no_connect
-		(at 88.9 196.85)
-		(uuid "57e3eb0a-f996-4691-9493-01f1abe0f733")
-	)
-	(no_connect
 		(at 34.29 39.37)
 		(uuid "7e48db87-2454-4663-befc-6d6dded79855")
 	)
 	(no_connect
 		(at 64.77 24.13)
 		(uuid "807f0d6c-b297-4f5e-ae2e-89c62bb4e15e")
-	)
-	(no_connect
-		(at 76.2 196.85)
-		(uuid "b2154eb4-d025-41b1-9b2c-3406eef0016e")
 	)
 	(no_connect
 		(at 254 59.69)
@@ -5234,10 +5198,6 @@
 	(no_connect
 		(at 64.77 36.83)
 		(uuid "d1c59efc-11f9-47eb-8e59-64ad2d15f656")
-	)
-	(no_connect
-		(at 113.03 196.85)
-		(uuid "f563bc3c-2980-4ece-abb1-efb2ebe2ea7f")
 	)
 	(wire
 		(pts
@@ -8565,7 +8525,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
+		(lib_id "Mechanical:MountingHole")
 		(at 113.03 194.31 0)
 		(unit 1)
 		(body_style 1)
@@ -8586,7 +8546,7 @@
 				)
 			)
 		)
-		(property "Value" "MountingHole_Pad"
+		(property "Value" "MountingHole"
 			(at 115.57 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -8629,9 +8589,6 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "1"
-			(uuid "df2cb862-2560-42a2-8010-168ed5ab80be")
 		)
 		(instances
 			(project "Pico2_Mother_Board"
@@ -9519,7 +9476,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:TSSOP-10_3x3mm_P0.5mm"
+		(property "Footprint" "Tiburon:TSSOP-10_3x3mm_P0.5mm_2oz"
 			(at 250.19 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -10705,7 +10662,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
+		(lib_id "Mechanical:MountingHole")
 		(at 76.2 194.31 0)
 		(unit 1)
 		(body_style 1)
@@ -10726,7 +10683,7 @@
 				)
 			)
 		)
-		(property "Value" "MountingHole_Pad"
+		(property "Value" "MountingHole"
 			(at 78.74 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -10769,9 +10726,6 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "1"
-			(uuid "5ba2ccf6-edc1-4575-9cf6-0e6396cc7ba5")
 		)
 		(instances
 			(project "Pico2_Mother_Board"
@@ -11581,7 +11535,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
+		(lib_id "Mechanical:MountingHole")
 		(at 101.6 194.31 0)
 		(unit 1)
 		(body_style 1)
@@ -11602,7 +11556,7 @@
 				)
 			)
 		)
-		(property "Value" "MountingHole_Pad"
+		(property "Value" "MountingHole"
 			(at 104.14 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -11645,9 +11599,6 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "1"
-			(uuid "e9fae6ec-6d06-4829-8986-da14d30c0f2d")
 		)
 		(instances
 			(project "Pico2_Mother_Board"
@@ -13487,7 +13438,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
+		(lib_id "Mechanical:MountingHole")
 		(at 88.9 194.31 0)
 		(unit 1)
 		(body_style 1)
@@ -13508,7 +13459,7 @@
 				)
 			)
 		)
-		(property "Value" "MountingHole_Pad"
+		(property "Value" "MountingHole"
 			(at 91.44 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -13551,9 +13502,6 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "1"
-			(uuid "738b3b6d-35a1-4c58-beb2-9da70e7b3da1")
 		)
 		(instances
 			(project "Pico2_Mother_Board"
