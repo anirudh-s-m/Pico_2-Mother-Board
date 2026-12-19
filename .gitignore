@@ -9,3 +9,6 @@ fp-info-cache
 *.rpt
 *.bak
 _autosave-*
+
+# Altium import leftovers and stray KiCad files
+Imported */
